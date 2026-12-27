@@ -1,0 +1,27 @@
+---
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% assign summary = page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
+<title>{{ page.title | escape }} | Powell Phurailatpam</title>
+<meta name="description" content="{{ summary | escape }}">
+<meta name="author" content="Powell Phurailatpam">
+<link rel="canonical" href="https://powellphurailatpam.github.io{{ page.url }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ summary | escape }}">
+<meta property="og:url" content="https://powellphurailatpam.github.io{{ page.url }}">
+<meta property="og:image" content="https://powellphurailatpam.github.io/desk.webp">
+{% if page.date %}<meta property="og:type" content="article"><meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% else %}<meta property="og:type" content="website">{% endif %}
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/blog.css">
+</head><body id="top"><a class="skip" href="#main">Skip to content</a><div class="wrap">
+<header><a class="brand" href="/" aria-label="Powell Phurailatpam home"><svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 23 11 30 3 27 13 37 10 29 17 40 20 29 23 37 30 27 27 30 37 23 29 20 40 17 29 10 37 13 27 3 30 11 23 0 20 11 17 3 10 13 13 10 3 17 11Z"/></svg>PP</a>
+<nav><a href="/#work">Writing</a><a href="/blog/" aria-current="page">Blog</a><a href="/#video">Video</a><a href="/archive.html">Archive</a><a href="/#client">Clients</a><a href="/#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn dark" href="/Powell_Phurailatpam_Content.pdf" download><svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download resume</a></header>
+<main id="main">{{ content }}</main>
+<footer id="contact"><h2>Get in touch</h2><p>I’m open to full-time roles and freelance projects across time zones. Tell me about the role or send a brief with your audience, topic, and deadline.</p><div class="row"><a class="text" href="mailto:powellph21@gmail.com">powellph21@gmail.com</a><div class="actions"><button id="copy" class="btn" aria-live="polite">Copy email</button><a class="btn" href="https://www.linkedin.com/in/powell-phurailatpam/" target="_blank" rel="noopener">LinkedIn</a><a href="#top" class="btn">Back to top</a></div></div></footer>
+</div>
+<script>
+const copy=document.getElementById('copy');
+copy.onclick=async()=>{try{await navigator.clipboard.writeText('powellph21@gmail.com');copy.textContent='Email copied'}catch{const r=document.createRange();r.selectNodeContents(document.querySelector('a[href^="mailto:"]'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);copy.textContent='Email selected'}setTimeout(()=>copy.textContent='Copy email',2400)};
+</script></body></html>

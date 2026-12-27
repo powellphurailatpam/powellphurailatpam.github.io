@@ -1,0 +1,24 @@
+---
+layout: powell
+title: Blog
+description: Writing by Powell Phurailatpam on PC gaming, digital privacy and how AI is changing search.
+---
+<section class="archive">
+<h1>Blog<span>.</span></h1>
+<p>I write about PC gaming, online privacy and the way people use search. I’m particularly interested in the things you can test for yourself.</p>
+{% if site.posts.size > 0 %}
+<div class="copy feed">
+{% for post in site.posts %}
+<article>
+<div class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time> <b>•</b> {% include reading-time.html body=post.content %}</div>
+<h2><a class="text" href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+<p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 200 | escape }}</p>
+</article>
+{% endfor %}
+</div>
+{% endif %}
+</section>
+<section><div class="row"><h2>Selected client work</h2><a class="btn" href="/archive.html">Browse all 27 articles</a></div>
+<div class="grid"><a href="https://stealthkits.net/blog/digital-privacy/how-to-game-privately/" class="card" target="_blank" rel="noopener" style="--bg:#fedfc9;--x:0%;--y:0%"><div class="art"><div class="print"></div></div><div class="meta">Stealth Kit <b>•</b> Gaming</div><h3>How to Game Privately and Safely in 2026</h3><p>A practical look at what your gaming profiles, voice chats, and streams can reveal about you.</p></a>
+<a href="https://stealthkits.net/blog/digital-privacy/how-to-test-vpn/" class="card" target="_blank" rel="noopener" style="--bg:#dce8dd;--x:50%;--y:0%"><div class="art"><div class="print"></div></div><div class="meta">Stealth Kit <b>•</b> Privacy</div><h3>How to Check Whether Your VPN Is Working</h3><p>Compare your connection before and after you switch on a VPN, then learn to spot common leaks.</p></a>
+<a class="card" href="https://www.resultfirst.com/blog/ai-seo/how-llms-are-reshaping-search-behavior/" target="_blank" rel="noopener" style="--bg:#fedfc9;--x:0%;--y:50%"><div class="art"><div class="print"></div></div><div class="meta">ResultFirst <b>•</b> AI search</div><h3>How Language Models Are Changing Search Behavior</h3><p>What changes for SEO teams when a reader asks a follow-up question instead of running a new search?</p></a></div></section>
