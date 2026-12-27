@@ -3,7 +3,7 @@ layout: article
 title: "How to Set Up Google Search Console for a GitHub Pages Website"
 seo_title: "How to Set Up Google Search Console for GitHub Pages"
 permalink: /blog/google-search-console-github-pages/
-date: 2026-12-27 00:00:00 +0530
+date: 2026-12-27 20:10:00 +0530
 description: "Verify your GitHub Pages site in Google Search Console using an HTML tag, check the live deployment, submit a sitemap and find your first search queries."
 image: /assets/google-search-console-github-pages.webp
 image_alt: "A magnifying glass over a verified webpage connected to three pages in a sitemap"
