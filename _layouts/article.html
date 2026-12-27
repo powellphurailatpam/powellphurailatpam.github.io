@@ -5,6 +5,7 @@ layout: powell
 <a class="text" href="/blog/">← All posts</a>
 <h1>{{ page.title | escape }}</h1>
 <div class="meta">Powell Phurailatpam <b>•</b> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time> <b>•</b> {% include reading-time.html body=content %}</div>
+{% if page.image %}<img class="feature" width="1280" height="640" src="{{ page.image }}" alt="{{ page.image_alt | escape }}">{% endif %}
 <div class="prose">{{ content }}</div>
 <a class="btn" href="/blog/">More writing</a>
 </article>

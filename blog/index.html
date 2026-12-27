@@ -10,6 +10,7 @@ description: Writing by Powell Phurailatpam on PC gaming, digital privacy and ho
 <div class="copy feed">
 {% for post in site.posts %}
 <article>
+{% if post.image %}<a href="{{ post.url }}" aria-label="{{ post.title | escape }}"><img class="feature" width="1280" height="640" src="{{ post.image }}" alt="{{ post.image_alt | escape }}"></a>{% endif %}
 <div class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time> <b>•</b> {% include reading-time.html body=post.content %}</div>
 <h2><a class="text" href="{{ post.url }}">{{ post.title | escape }}</a></h2>
 <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 200 | escape }}</p>
