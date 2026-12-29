@@ -1,6 +1,18 @@
 ---
 layout: powell
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | default: page.excerpt | strip_html | normalize_whitespace | jsonify }},
+  "mainEntityOfPage": {{ page.url | prepend: 'https://powellphurailatpam.github.io' | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  {% if page.image %}"image": {{ page.image | prepend: 'https://powellphurailatpam.github.io' | jsonify }},{% endif %}
+  "author": {"@type": "Person", "name": "Powell Phurailatpam", "url": "https://powellphurailatpam.github.io/"}
+}
+</script>
 <article class="post">
 <a class="text" href="/blog/">← All posts</a>
 <h1>{{ page.title | escape }}</h1>
