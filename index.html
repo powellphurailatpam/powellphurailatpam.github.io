@@ -50,7 +50,7 @@
 {% assign latest = site.posts.first %}
 {% if latest %}
 <a class="card" href="{{ latest.url }}">
-<div class="cover"><img src="{{ latest.image | default: '/desk.webp' }}" alt="{{ latest.image_alt | escape }}" width="1280" height="640" style="height:auto"></div>
+<div class="cover"><img src="{{ latest.image | default: '/desk.webp' }}" alt="{{ latest.image_alt | escape }}" width="1280" height="640" style="height:100%;object-fit:cover"></div>
 <div class="meta">{{ latest.date | date: "%-d %b %Y" }} <b>•</b> {% include reading-time.html body=latest.content %}</div>
 <h3>{{ latest.title | escape }}</h3>
 <p>{% if latest.url == '/blog/google-search-console-github-pages/' %}My verification tag was right there on GitHub. Google couldn’t find it. Here’s what I missed and how to get your own site verified.{% else %}{{ latest.description | default: latest.excerpt | strip_html | normalize_whitespace | truncate: 175 | escape }}{% endif %}</p><span class="go">{% if latest.url == '/blog/google-search-console-github-pages/' %}Read the guide{% else %}Read the article{% endif %} →</span></a>
