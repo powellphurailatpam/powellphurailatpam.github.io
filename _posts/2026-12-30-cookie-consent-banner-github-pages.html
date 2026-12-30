@@ -1,0 +1,322 @@
+---
+layout: article
+title: How to Add a Cookie Consent Banner to a GitHub Pages Website
+seo_title: How to Add a Cookie Consent Banner to GitHub Pages
+description: Add a cookie consent banner to GitHub Pages, load Google Analytics only after permission and test both choices with a working demo and free starter code.
+permalink: /blog/cookie-consent-banner-github-pages/
+date: 2026-12-30 12:55:00 +0530
+image: /assets/cookie-consent-cover.webp
+image_alt: A cookie beside two choices in a browser window and an analytics chart.
+---
+{% raw %}<link rel="stylesheet" href="/assets/cookie-guide.css">
+
+<p>I don’t particularly enjoy visiting a website only to be greeted by a massive cookie consent banner that takes up half my screen.</p>
+<p>So naturally, when I built my own website, I decided to add one. Call me a madman.</p>
+<p>But in my defence, I’d set up Google Analytics on my portfolio and wanted visitors to have a say in whether their visits were tracked.</p>
+<p>I also wanted them to be able to decline without having to go through a list of 47 “partners” I’d never heard of.</p>
+<p>Adding two buttons was easy enough. What I wanted to know was whether clicking <strong>Decline</strong> actually did anything. So does it? Well, let's find out.</p>
+<figure><img src="/assets/portfolio-analytics-choice.png" alt="The banner on my portfolio, rendered locally from the site’s code."><figcaption>The banner on my portfolio, rendered locally from the site’s code.</figcaption></figure><h2 id="does-a-github-pages-website-need-a-cookie-banner">Does a GitHub Pages website need a cookie banner?</h2>
+<p>Before you start copying code, find out what your website actually loads.</p>
+<p>If you’ve just published a page with your name, a short introduction and links to your writing samples, there’s a good chance you can skip this particular exercise.</p>
+<p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> is a hosting service. You can use it without adding Google Analytics.</p>
+<p>In my case, I wanted to know which articles people were reading. That’s where the Google tag came in.</p>
+<p>This guide covers a specific setup. You have a static website, one Google Analytics 4 (GA4) web stream and you want to wait for permission before loading the tag.</p>
+<p>If you also use advertising pixels, embedded videos or a chat widget, you’ll need to check what each of those loads separately.</p>
+<p>Whether you’re legally required to ask for consent depends on your circumstances. This guide explains what the code does. It can’t tell you whether your website meets every requirement that applies to it.</p>
+<h2 id="what-should-happen-when-someone-clicks-decline">What should happen when someone clicks Decline?</h2>
+<p>Say you visit my portfolio, read an article and leave without touching either button. Should I take that as a yes?</p>
+<p>I’d have a hard time making that argument for sure.</p>
+<p>On my site, the Google tag waits for an explicit yes. If you decline, you can still read the article, follow the links and download my résumé. I’m particularly keen on that last bit working.</p>
+<p>If you change your mind, there’s an <strong>Analytics preferences</strong> button in the footer of my website. So you can try both options in the example below without sending a visit to Google.</p>
+<iframe class="try" sandbox="allow-scripts" title="Practice banner, no analytics" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Analytics preferences | Practice page&lt;/title&gt;
+&lt;style&gt;body{background:#faf9f4;color:#22231e;max-width:630px;margin:0 auto;padding:18px;font:16px/1.45 system-ui}h1{font:1.65rem Georgia}button{cursor:pointer;background:white;border:1px solid #175b55;color:#175b55;border-radius:30px;padding:12px 18px;font:inherit}output{display:block;background:#ddeee8;padding:18px;margin:20px 0}#analytics-choice{position:static!important;margin:12px auto!important;width:100%!important;max-height:none!important}body{padding:12px 18px}h1{margin:4px 0}p{margin:6px 0}output{padding:9px;margin:10px 0}footer button{padding:7px 12px}&lt;/style&gt;
+
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Try the consent banner&lt;/h1&gt;
+&lt;p&gt;This example sends nothing to Google. Try each choice, reopen preferences and change your mind. &lt;/p&gt;
+&lt;output aria-live=&quot;polite&quot;&gt;Waiting for a choice.&lt;/output&gt;
+&lt;footer&gt;&lt;button type=&quot;button&quot; id=&quot;analytics-settings&quot; hidden&gt;Analytics preferences&lt;/button&gt;&lt;/footer&gt;
+&lt;script&gt;
+document.addEventListener('sample-choice',e=&gt;{
+ document.querySelector('output').textContent=e.detail==='yes'?'Allowed. A live installation would request the tag.':e.detail==='no'?'Declined. The tag stays off.':'No choice yet. The tag stays off.';
+});
+&lt;/script&gt;&lt;script data-demo&gt;// One GA4 stream, one site per host. Load this file once with defer.
+(() =&gt; {
+  const tag = document.currentScript;
+  const id = tag.dataset.ga || '';
+  const demo = tag.hasAttribute('data-demo');
+  const settings = document.getElementById('analytics-settings');
+  if (!settings || document.getElementById('analytics-choice')) return;
+  if (!demo &amp;&amp; (!/^G-[A-Z0-9]+$/.test(id) || id === 'G-XXXXXXXXXX')) {
+    console.warn('Set data-ga to your GA4 measurement ID. Analytics is off.');
+    return;
+  }
+  const key = 'analytics-choice-v1:' + id;
+  let loaded = false;
+  function read() {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+  let choice = demo ? null : read();
+  const panel = document.createElement('aside');
+  panel.id = 'analytics-choice';
+  panel.setAttribute('aria-label', 'Analytics preferences');
+  panel.innerHTML = '&lt;strong&gt;Allow analytics cookies?&lt;/strong&gt;' +
+    '&lt;p&gt;With your permission, this site uses Google Analytics cookies to measure visits and clicks. You can change your choice in the footer.&lt;/p&gt;' +
+    '&lt;div&gt;&lt;button type=&quot;button&quot;&gt;Decline&lt;/button&gt;&lt;button type=&quot;button&quot;&gt;Allow&lt;/button&gt;&lt;/div&gt;';
+  const css = document.createElement('style');
+  css.textContent = [
+    '#analytics-choice{position:fixed;z-index:9999;bottom:14px;right:14px;box-sizing:border-box;width:min(390px,calc(100% - 28px));max-height:75vh;overflow:auto;border:1px solid #aaa99e;border-radius:14px;padding:20px;background:#faf9f4;color:#22231e;box-shadow:0 6px 28px #18282024;font:16px/1.45 system-ui;text-align:left}',
+    '#analytics-choice[hidden]{display:none!important}',
+    '#analytics-choice p{margin:8px 0 16px;color:inherit;font:inherit}',
+    '#analytics-choice div{display:flex;flex-wrap:wrap;gap:10px}',
+    '#analytics-choice button{flex:1;min-height:44px;font:600 15px system-ui;cursor:pointer;border:1px solid #175b55;color:#175b55;background:white;padding:8px 12px;border-radius:24px}',
+    '#analytics-choice button:hover{background:#e0f0eb}',
+    '#analytics-choice button:focus-visible,#analytics-settings:focus-visible{outline:3px solid #b43e10;outline-offset:3px}'
+  ].join('\n');
+  document.head.append(css);
+  document.body.append(panel);
+  const [no, yes] = panel.querySelectorAll('button');
+  settings.hidden = false;
+  settings.setAttribute('aria-controls', panel.id);
+  function show(open) {
+    panel.hidden = !open;
+    settings.setAttribute('aria-expanded', String(open));
+  }
+  function start() {
+    if (loaded || demo || choice !== 'yes') return;
+    loaded = true;
+    window['ga-disable-' + id] = false;
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'granted', ad_storage: 'denied',
+      ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', id, {cookie_domain:'none', cookie_path:'/',
+      allow_google_signals:false, allow_ad_personalization_signals:false});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(script);
+  }
+  function sync(value) {
+    choice = value;
+    show(value !== 'yes' &amp;&amp; value !== 'no');
+    if (demo) {
+      document.dispatchEvent(new CustomEvent('sample-choice',{detail:value}));
+      return;
+    }
+    if (value === 'yes') return start();
+    window['ga-disable-' + id] = true;
+    if (value === 'no' || loaded) {
+      for (const name of ['_ga', '_ga_' + id.slice(2)]) {
+        try { document.cookie = name + '=; Max-Age=0; Path=/'; } catch {}
+      }
+    }
+    if (loaded &amp;&amp; read() !== 'yes') location.reload();
+  }
+  function choose(value) {
+    if (!demo) {
+      try { localStorage.setItem(key,value); }
+      catch { try { localStorage.removeItem(key); } catch {} }
+    }
+    sync(value);
+    settings.focus({preventScroll:true});
+  }
+  no.onclick = () =&gt; choose('no');
+  yes.onclick = () =&gt; choose('yes');
+  settings.onclick = () =&gt; {
+    show(true);
+    (choice === 'yes' ? yes : no).focus();
+  };
+  if (!demo) {
+    window.addEventListener('storage', e =&gt; {
+      if (e.key === key || e.key === null) sync(read());
+    });
+    window.addEventListener('pageshow', e =&gt; { if (e.persisted) sync(read()); });
+  }
+  sync(choice);
+})();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+"></iframe><h2 id="step-1-find-your-existing-google-analytics-code">Step 1. Find your existing Google Analytics code</h2>
+<p>Open your website’s repository on GitHub and look for the file that contains the head of your page. If you wrote the HTML yourself, start with index.html. If you use Jekyll, look in the _layouts and _includes folders as well.</p>
+<p>Search for your measurement ID, which starts with G-, and for googletagmanager.com/gtag/js. Check whether a theme or plugin adds the tag for you.</p>
+<p>If you’re starting from scratch, open <a href="https://analytics.google.com/">Google Analytics</a>, select the right property and go to <strong>Admin → Data streams</strong>. Then open your web stream and copy the measurement ID.</p>
+<p>Remember to keep a copy of your existing setup. If you already load the same tag directly, remove that snippet when you add the replacement. Now, make both changes in the same update.</p>
+<p>Otherwise, one script could be asking for permission while the other has already sent the page view. A perfectly functional banner and a fairly pointless one, no?</p>
+<h2 id="step-2-add-the-banner-file-to-your-repository">Step 2. Add the banner file to your repository</h2>
+<a class="file" href="/assets/Analytics-Choice.zip" download="Analytics-Choice.zip">Download the starter ZIP ↓</a><p>Download the starter ZIP that comes with this guide and extract it. Open index.html on your computer if you want to try the buttons.</p>
+<p>Before you do anything, know that it’s a practice page. So, please don’t replace your actual homepage with it.</p>
+<p>The only file you need to copy is <strong>analytics-choice.js</strong>. It contains the banner, the styling and the code that decides whether to load Analytics.</p>
+<p>Now, put it at the top level of the folder GitHub Pages publishes. If you publish from the docs folder, for instance, that’s where the file goes. But if you’re unsure, check <strong>Settings → Pages</strong> in your repository.</p>
+<p>If you deploy through GitHub Actions, make sure the file ends up in the published output.</p>
+<p>My portfolio uses a similar script. I’ve adapted this version so you can supply your own measurement ID without having to find and replace mine.</p>
+<figure class="guide"><small>File placement &nbsp; / &nbsp; Example</small><div class="heading">Where does the script go?</div>
+ <div class="tree"><b>docs/</b> &nbsp; <span>Published folder</span><br>├── index.html<br>└── <mark>analytics-choice.js</mark></div>
+ <div class="path"><b>Personal site</b><samp>/analytics-choice.js</samp></div>
+ <div class="path"><b>Project site</b><samp>/<mark>portfolio/</mark>analytics-choice.js</samp></div>
+ <figcaption>When Pages publishes from docs/, that folder’s contents become the site. Leave docs/ out of the URL.</figcaption></figure><h2 id="step-3-give-visitors-a-way-to-change-their-minds">Step 3. Give visitors a way to change their minds</h2>
+<p>If you want to let users have a choice, then add the following inside your existing footer.</p>
+<pre class="html"><code>&lt;button type="button" id="analytics-settings" hidden&gt;
+  Analytics preferences
+&lt;/button&gt;</code></pre>
+<p>The button starts out hidden though. The script reveals it once it can handle a click. That way, if the file fails to load, you won’t have a button that sits there doing absolutely nothing.</p>
+<p>There’s another reason to add this first. The starter checks for that button before doing anything else. Leave it out and neither the banner nor the Google tag will load.</p>
+<p>I’d also put a link to your privacy notice here and edit the wording in the JavaScript file to reflect what you actually measure.</p>
+<h2 id="step-4-connect-the-script-to-your-website">Step 4. Connect the script to your website</h2>
+<p>If your website is at username.github.io, add this inside the head of each page you want to track. Replace G-XXXXXXXXXX with your measurement ID.</p>
+<pre class="html"><code>&lt;script defer src="/analytics-choice.js"
+        data-ga="G-XXXXXXXXXX"&gt;&lt;/script&gt;</code></pre>
+<p>Now, if your website is at username.github.io/portfolio/, there’s one small change you need to make.</p>
+<pre class="html"><code>&lt;script defer src="/portfolio/analytics-choice.js"
+        data-ga="G-XXXXXXXXXX"&gt;&lt;/script&gt;</code></pre>
+<p>That first slash tells the browser to start at the root of the domain. Without the portfolio part, the browser would look for the file one level above your project. Change portfolio to your own repository name.</p>
+<p>If you use Jekyll and have configured your base URL, you can put this in the shared layout instead.</p>
+<pre class="html"><code>&lt;script defer
+  src="{{ '/analytics-choice.js' | relative_url }}"
+  data-ga="G-XXXXXXXXXX"&gt;&lt;/script&gt;</code></pre>
+<p>Use just one of those versions. On my website, the homepage and the blog posts use different templates. Checking only the homepage would’ve told me very little about what happened when someone landed directly on an article from Google.</p>
+<details><summary>View the complete JavaScript and CSS</summary><pre><code>// One GA4 stream, one site per host. Load this file once with defer.
+(() =&gt; {
+  const tag = document.currentScript;
+  const id = tag.dataset.ga || '';
+  const demo = tag.hasAttribute('data-demo');
+  const settings = document.getElementById('analytics-settings');
+  if (!settings || document.getElementById('analytics-choice')) return;
+  if (!demo &amp;&amp; (!/^G-[A-Z0-9]+$/.test(id) || id === 'G-XXXXXXXXXX')) {
+    console.warn('Set data-ga to your GA4 measurement ID. Analytics is off.');
+    return;
+  }
+  const key = 'analytics-choice-v1:' + id;
+  let loaded = false;
+  function read() {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+  let choice = demo ? null : read();
+  const panel = document.createElement('aside');
+  panel.id = 'analytics-choice';
+  panel.setAttribute('aria-label', 'Analytics preferences');
+  panel.innerHTML = '&lt;strong&gt;Allow analytics cookies?&lt;/strong&gt;' +
+    '&lt;p&gt;With your permission, this site uses Google Analytics cookies to measure visits and clicks. You can change your choice in the footer.&lt;/p&gt;' +
+    '&lt;div&gt;&lt;button type="button"&gt;Decline&lt;/button&gt;&lt;button type="button"&gt;Allow&lt;/button&gt;&lt;/div&gt;';
+  const css = document.createElement('style');
+  css.textContent = [
+    '#analytics-choice{position:fixed;z-index:9999;bottom:14px;right:14px;box-sizing:border-box;width:min(390px,calc(100% - 28px));max-height:75vh;overflow:auto;border:1px solid #aaa99e;border-radius:14px;padding:20px;background:#faf9f4;color:#22231e;box-shadow:0 6px 28px #18282024;font:16px/1.45 system-ui;text-align:left}',
+    '#analytics-choice[hidden]{display:none!important}',
+    '#analytics-choice p{margin:8px 0 16px;color:inherit;font:inherit}',
+    '#analytics-choice div{display:flex;flex-wrap:wrap;gap:10px}',
+    '#analytics-choice button{flex:1;min-height:44px;font:600 15px system-ui;cursor:pointer;border:1px solid #175b55;color:#175b55;background:white;padding:8px 12px;border-radius:24px}',
+    '#analytics-choice button:hover{background:#e0f0eb}',
+    '#analytics-choice button:focus-visible,#analytics-settings:focus-visible{outline:3px solid #b43e10;outline-offset:3px}'
+  ].join('\n');
+  document.head.append(css);
+  document.body.append(panel);
+  const [no, yes] = panel.querySelectorAll('button');
+  settings.hidden = false;
+  settings.setAttribute('aria-controls', panel.id);
+  function show(open) {
+    panel.hidden = !open;
+    settings.setAttribute('aria-expanded', String(open));
+  }
+  function start() {
+    if (loaded || demo || choice !== 'yes') return;
+    loaded = true;
+    window['ga-disable-' + id] = false;
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'granted', ad_storage: 'denied',
+      ad_user_data: 'denied', ad_personalization: 'denied'
+    });
+    gtag('js', new Date());
+    gtag('config', id, {cookie_domain:'none', cookie_path:'/',
+      allow_google_signals:false, allow_ad_personalization_signals:false});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.append(script);
+  }
+  function sync(value) {
+    choice = value;
+    show(value !== 'yes' &amp;&amp; value !== 'no');
+    if (demo) {
+      document.dispatchEvent(new CustomEvent('sample-choice',{detail:value}));
+      return;
+    }
+    if (value === 'yes') return start();
+    window['ga-disable-' + id] = true;
+    if (value === 'no' || loaded) {
+      for (const name of ['_ga', '_ga_' + id.slice(2)]) {
+        try { document.cookie = name + '=; Max-Age=0; Path=/'; } catch {}
+      }
+    }
+    if (loaded &amp;&amp; read() !== 'yes') location.reload();
+  }
+  function choose(value) {
+    if (!demo) {
+      try { localStorage.setItem(key,value); }
+      catch { try { localStorage.removeItem(key); } catch {} }
+    }
+    sync(value);
+    settings.focus({preventScroll:true});
+  }
+  no.onclick = () =&gt; choose('no');
+  yes.onclick = () =&gt; choose('yes');
+  settings.onclick = () =&gt; {
+    show(true);
+    (choice === 'yes' ? yes : no).focus();
+  };
+  if (!demo) {
+    window.addEventListener('storage', e =&gt; {
+      if (e.key === key || e.key === null) sync(read());
+    });
+    window.addEventListener('pageshow', e =&gt; { if (e.persisted) sync(read()); });
+  }
+  sync(choice);
+})();
+</code></pre></details><h2 id="how-does-the-banner-remember-your-decision">How does the banner remember your decision?</h2>
+<p>The script saves a yes or no using <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">localStorage</a>. It’s a small piece of information your browser keeps for the site. Moreover, the starter includes the measurement ID in the name of that preference.</p>
+<p>So if you click Decline and then open five more articles, you shouldn’t be asked the same question five more times. But if you clear your site data, switch browsers or block storage, you may see the banner again.</p>
+<p>There’s a small catch with GitHub Pages though. Two projects under username.github.io share the same origin, even if their URLs end in different folder names.</p>
+<p>So giving the preference its own name helps keep decisions separate, but it doesn’t isolate Google’s cookies. If several projects on the same host use Analytics, check their cookie settings before using this example.</p>
+<p>That means when you withdraw permission, the starter uses <a href="https://developers.google.com/tag-platform/security/guides/privacy">Google’s opt-out setting</a>, tries to remove the standard GA4 cookies for this setup and reloads the page without the tag.</p>
+<p>That reload is worth keeping in mind if your page has a half-completed form on it.</p>
+<p>It can’t take back information already sent to Google.</p>
+<figure class="guide"><small>Local test &nbsp; / &nbsp; 360 px and 1,200 px</small><div class="heading">Did the browser request the Google tag?</div>
+ <table><thead><tr><th>Visitor action</th><th>Saved choice</th><th>gtag/js</th></tr></thead><tbody><tr><td>First visit</td><td>None</td><td><b class="hit0">No</b></td></tr><tr><td>Decline, then reload</td><td>no</td><td><b class="hit0">No</b></td></tr><tr><td>Allow</td><td>yes</td><td><b class="hit1">Yes</b></td></tr><tr><td>Reload after Allow</td><td>yes</td><td><b class="hit1">Yes</b></td></tr><tr><td>Withdraw and reload</td><td>no</td><td><b class="hit0">No</b></td></tr></tbody></table><figcaption>Both screen sizes gave the same results. The test blocked outgoing requests, so “Yes” means the browser tried to fetch the tag.</figcaption></figure><h2 id="step-5-check-whether-the-banner-actually-works">Step 5. Check whether the banner actually works</h2>
+<p>Once your changes are live, open a fresh private window. Start on a blank tab, open Developer Tools with <strong>F12</strong> on Windows and select <strong>Network</strong>. Then visit your website with the panel still open.</p>
+<p>Search the request list for <strong>gtag/js</strong>. That’s the Google tag script. You can also check for <strong>g/collect</strong>, a common GA4 collection request. Clear the search box between checks.</p>
+<div class="filter"><b>Network filter</b><samp>gtag/js</samp> Tag script <samp>g/collect</samp> Analytics data</div><h3 id="before-you-click-anything">Before you click anything</h3>
+<p>You should see the banner. You shouldn’t see a request for the Google tag from this script. Don’t confuse analytics-choice.js with the Google tag. The first file needs to load so you can decide whether the second one should.</p>
+<h3 id="after-clicking-decline">After clicking Decline</h3>
+<p>Reload the page and open another article. If your browser remembered the choice, the banner should stay out of the way and the Google tag should stay unloaded.</p>
+<h3 id="after-clicking-allow">After clicking Allow</h3>
+<p>Open <strong>Analytics preferences</strong> in the footer and click <strong>Allow</strong>. Look for the tag request again. Check that the measurement ID in the request matches yours.</p>
+<p>A request marked as blocked or failed tells you the browser attempted to load the script. It doesn’t prove that Google received a visit. If you need to investigate further, <a href="https://support.google.com/tagmanager/answer/10039345?hl=en">Google Tag Assistant</a> can help you check the installation.</p>
+<h3 id="after-changing-your-mind">After changing your mind</h3>
+<p>Open preferences again and click <strong>Decline</strong>. Once the page reloads, clear the Network log and reload once more. That gives you a clean view of the new page without requests from the previous visit confusing matters.</p>
+<p>I tested the starter locally at desktop and phone widths. The browser requested the tag after Allow, remembered the choice on reload and stopped requesting it after withdrawal. The test intercepted the requests before they reached Google, so it checked the behaviour of the banner without adding test visits to my reports.</p>
+<h2 id="what-if-the-banner-doesnt-appear">What if the banner doesn’t appear?</h2>
+<p>Try opening the script’s address directly. If you see a 404 page, check the folder you published and the path you used in Step 4.</p>
+<p>If the file opens, check the footer button’s ID and make sure you’ve replaced the placeholder measurement ID. If the preferences button is already visible, click it. There’s a good chance you’ve already answered the question.</p>
+<p>If the tag loads before you’ve made a choice in a fresh browser profile, look for a second installation. Also check whether you’re using <a href="https://developers.google.com/tag-platform/security/concepts/consent-mode">Google’s advanced consent mode</a>. That setup can send cookieless requests while consent is denied. This starter takes the simpler approach of waiting to load the tag.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>The most useful test I’d recommend is to open one of your articles, click Decline and carry on reading.</p>
+<p>Then open another article.</p>
+<p>If the banner leaves you alone, the Google tag stays unloaded and you can still change your mind from the footer, you’ve achieved what I wanted for my own website.</p>
+<p>You’ve also managed to ask someone a question and accept their answer. A surprisingly rare experience on the internet.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="do-i-need-google-tag-manager-for-this">Do I need Google Tag Manager for this?</h3>
+<p>No. The starter loads the Google tag directly. If you already manage several tags through Google Tag Manager, review the consent settings in that container before adding another script.</p>
+<h3 id="can-i-use-this-banner-on-a-custom-domain">Can I use this banner on a custom domain?</h3>
+<p>Yes. Check where the script is published and use the corresponding path. A preference saved on your old github.io address won’t automatically carry over to your custom domain.</p>
+<h3 id="will-clicking-decline-stop-all-cookies">Will clicking Decline stop all cookies?</h3>
+<p>No. It controls this particular Analytics installation. Other services can use their own cookies. I’ve covered the distinction in <a href="https://powellphurailatpam.github.io/blog/why-do-websites-ask-you-to-accept-cookies/">why websites ask you to accept cookies</a>.</p>
+<h3 id="can-i-still-use-google-search-console">Can I still use Google Search Console?</h3>
+<p>Yes. If you verified ownership with an HTML tag, leave that tag in place. It’s separate from the Analytics script. Here’s <a href="https://powellphurailatpam.github.io/blog/google-search-console-github-pages/">how I set up Google Search Console for my GitHub Pages website</a>.</p>
+
+{% endraw %}
