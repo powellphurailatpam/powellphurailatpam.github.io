@@ -3,20 +3,127 @@ layout: powell
 title: Blog
 description: Practical guides by Powell Phurailatpam on PC hardware, software, digital privacy and SEO, with step-by-step instructions and real-world examples.
 ---
-<section class="archive">
-<h1>Blog<span>.</span></h1>
-<p>I write about PC hardware, software, digital privacy and SEO. My guides walk you through common technical problems and show you how to check whether a fix worked.</p>
+<style>
+.journal{--accent:#ac390c;--line:1px solid #b9bbb1;padding-bottom:46px}
+.journal [hidden]{display:none}
+.j-intro,.j-bar,.j-topics{display:flex;align-items:center;flex-wrap:wrap}
+.j-intro,.j-bar{justify-content:space-between}
+.j-intro p{width:46%;padding-left:3%;border-left:var(--line);font-size:clamp(1rem,1.6vw,1.35rem)}
+.j-lead{display:grid;grid-template-columns:54% 1fr;gap:3%;align-items:center;margin:10px 0 32px}
+.journal img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.j-lead h2{font-size:clamp(2rem,3.6vw,3.3rem);margin:12px 0}
+.journal p{color:#42433e;line-height:1.46}
+.journal a:hover :is(h2,h3),.j-bar button:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.journal b,.j-read{color:var(--accent)}
+.j-read{font-weight:700;font-size:1.1rem}
+.j-bar{border-block:var(--line);gap:10px 20px;padding:10px 0;margin-bottom:26px}
+.j-topics{gap:0 clamp(14px,2vw,32px)}
+.j-bar button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 0;font-weight:700}
+.j-bar button[aria-pressed=true]{border-color:#ef571b;color:var(--accent)}
+.j-bar input{font:inherit;background:transparent;border:1px solid #928f81;border-radius:8px;width:min(100%,285px);padding:9px 12px 9px 40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2321221f' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15L22 22'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px center;background-size:18px}
+.j-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 2.4%;margin-top:24px}
+.j-grid a{display:block}
+.j-grid h3{font-size:clamp(1.45rem,2.1vw,1.85rem);line-height:1.12}
+.j-grid p{margin:10px 0 0}
+.j-grid .meta{margin:15px 0 8px;letter-spacing:.06em;font-size:.76rem;flex-wrap:wrap;gap:4px 10px}
+.journal .btn{margin:30px auto 0;background:transparent;border-color:var(--accent);color:var(--accent);min-width:180px}
+.journal .btn:hover{background:#fbe7da}
+@media(max-width:980px){.j-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}.j-bar input{width:100%}}
+@media(max-width:760px){.j-intro p{width:100%;margin:0 0 20px;padding:0;border:0}.j-lead{display:block}.j-lead img{margin-bottom:18px}.j-topics{font-size:.94rem;column-gap:18px}}
+@media(max-width:600px){.j-grid{grid-template-columns:1fr;gap:28px}.j-grid h3{font-size:1.65rem}}
+</style>
+<section class="journal">
+<div class="j-intro"><h1>Blog<span>.</span></h1><p>Practical guides to PC hardware, software, digital privacy and SEO.</p></div>
 {% if site.posts.size > 0 %}
-<div class="copy feed">
+{% assign lead = site.posts.first %}
+<a class="j-lead" href="{{ lead.url }}">
+{% if lead.image %}<img width="1280" height="640" src="{{ lead.image }}" alt="{{ lead.image_alt | escape }}" fetchpriority="high">{% endif %}
+<div><b class="meta">Featured article</b>
+<h2>{{ lead.title | escape }}</h2>
+<p>{{ lead.description | default: lead.excerpt | strip_html | normalize_whitespace | truncate: 200 | escape }}</p>
+<span class="j-read">Read article →</span></div>
+</a>
+<div class="j-bar" hidden>
+<div class="j-topics" role="group" aria-label="Filter articles by topic"></div>
+<input type="search" placeholder="Search articles" aria-label="Search articles">
+</div>
+<h2 id="j-count" aria-live="polite">Latest articles</h2>
+<div class="j-grid">
 {% for post in site.posts %}
-<article>
-{% if post.image %}<a href="{{ post.url }}" aria-label="{{ post.title | escape }}"><img class="feature" width="1280" height="640" src="{{ post.image }}" alt="{{ post.image_alt | escape }}"></a>{% endif %}
-<div class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time> <b>•</b> {% include reading-time.html body=post.content %}</div>
-<h2><a class="text" href="{{ post.url }}">{{ post.title | escape }}</a></h2>
-<p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 200 | escape }}</p>
-</article>
+  {% assign topic = post.topic | default: post.categories.first %}
+  {% unless topic %}
+    {% case post.url %}
+    {% when '/blog/what-happens-when-you-type-a-url/' %}{% assign topic = 'Web Basics' %}
+    {% when '/blog/cookie-consent-banner-github-pages/', '/blog/is-it-safe-to-sign-in-with-google-everywhere/', '/blog/why-do-websites-ask-you-to-accept-cookies/' %}{% assign topic = 'Digital Privacy' %}
+    {% when '/blog/why-does-windows-11-use-so-much-ram/' %}{% assign topic = 'PC Hardware' %}
+    {% when '/blog/what-happens-to-your-files-when-you-stop-paying-for-cloud-storage/', '/blog/can-ai-detectors-actually-tell-who-wrote-an-article/', '/blog/what-actually-happens-when-you-delete-a-file/' %}{% assign topic = 'Software' %}
+    {% when '/blog/website-not-showing-up-on-google/', '/blog/google-search-console-github-pages/' %}{% assign topic = 'SEO' %}
+    {% else %}{% assign topic = 'Technology' %}
+    {% endcase %}
+  {% endunless %}
+  <article data-topic="{{ topic | escape }}"{% if forloop.first %} hidden{% endif %}>
+    <a href="{{ post.url }}">
+      {% if post.image %}<img width="1280" height="640" loading="lazy" src="{{ post.image }}" alt="{{ post.image_alt | escape }}">{% endif %}
+      <div class="meta"><b>{{ topic | escape }}</b> · {% include reading-time.html body=post.content %}</div>
+      <h3>{{ post.title | escape }}</h3>
+      <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 25 | escape }}</p>
+    </a>
+  </article>
 {% endfor %}
 </div>
+<button type="button" class="btn" id="j-more" hidden>Load more</button>
+<button type="button" class="btn" id="j-reset" hidden>Clear filters</button>
+<script>
+(() => {
+  const root = document.querySelector('.journal');
+  const bar = root.querySelector('.j-bar');
+  const search = bar.querySelector('input');
+  const topics = bar.querySelector('.j-topics');
+  const heading = root.querySelector('#j-count');
+  const more = root.querySelector('#j-more');
+  const reset = root.querySelector('#j-reset');
+  const cards = [...root.querySelectorAll('article')];
+  const normalize = value => value.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const index = cards.map(card => normalize(card.textContent));
+  const batch = 6;
+  let selected = 'All', limit = batch;
+  function render() {
+    const query = normalize(search.value);
+    const filtering = selected !== 'All' || !!query;
+    const words = query.split(' ');
+    let count = 0;
+    cards.forEach((card,i) => {
+      const match = (filtering || i > 0) && (selected === 'All' || card.dataset.topic === selected)
+        && words.every(word => index[i].includes(word));
+      card.hidden = !match || ++count > limit;
+    });
+    for (const button of topics.children) button.setAttribute('aria-pressed',button.textContent === selected);
+    heading.textContent = !filtering ? 'Latest articles' : !count ? 'No matching articles' :
+      count === 1 ? '1 matching article' : count + ' matching articles';
+    more.hidden = count <= limit;
+    reset.hidden = count !== 0 || !filtering;
+  }
+  const labels = new Set(cards.map(card => card.dataset.topic));
+  for (const label of ['All','PC Hardware','Software','Digital Privacy','SEO','Web Basics',...labels]) {
+    if (label !== 'All' && !labels.delete(label)) continue;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = label;
+    button.onclick = () => { selected = label; limit = batch; render(); };
+    topics.append(button);
+  }
+  search.oninput = () => { limit = batch; render(); };
+  reset.onclick = () => { search.value = ''; selected = 'All'; limit = batch; render(); search.focus(); };
+  more.onclick = () => {
+    const previous = cards.filter(card => card.hidden);
+    limit += batch;
+    render();
+    previous.find(card => !card.hidden)?.querySelector('a').focus();
+  };
+  render();
+  bar.hidden = false;
+})();
+</script>
 {% endif %}
 </section>
 <section><div class="row"><h2>Selected client work</h2><a class="btn" href="/archive.html">Browse all 27 articles</a></div>
