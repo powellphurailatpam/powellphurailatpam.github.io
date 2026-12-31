@@ -1,0 +1,98 @@
+.seo-kit{--green:#103f3d;--rust:#a83a0e;--line:#cccac0;margin-bottom:36px}
+.seo-kit .switch{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.seo-kit .tag{font-weight:bold;letter-spacing:.14em;font-size:12px;text-transform:uppercase;color:var(--rust)}
+.seo-kit .seo-hero{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:34px 0}
+.seo-kit .seo-hero img{width:35%;mix-blend-mode:multiply}
+.seo-kit .seo-hero p{font-size:18px;margin:12px 0 0;color:#51524c}
+.seo-kit h1,.seo-kit h2,.seo-kit h3{font:400 clamp(2rem,3.1vw,2.8rem)/1.05 Fraunces,Georgia,serif;letter-spacing:-.05em;margin:0}
+.seo-kit h1{font-size:clamp(48px,6.4vw,85px);margin-top:10px}
+.seo-kit h1 span{color:#ed571a}
+.seo-kit h3{font-size:25px}
+.seo-kit button,.seo-kit select,.seo-kit input,.seo-kit textarea{font:inherit;color:inherit}
+.seo-kit button,.seo-kit select,.seo-kit summary{cursor:pointer}
+.seo-kit button{padding:10px 16px;border:1px solid #a6a69e;background:transparent;border-radius:7px;font-weight:bold;font-size:14px}
+.seo-kit button:hover{background:#efede5}
+.seo-kit button:disabled{opacity:.55;cursor:default}
+.seo-kit button:focus-visible,.seo-kit input:focus-visible,.seo-kit textarea:focus-visible,.seo-kit select:focus-visible,.seo-kit summary:focus-visible{outline:3px solid #e46c37;outline-offset:3px}
+.seo-kit .tools{border-block:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.seo-kit .tools button{border:0;min-height:48px;padding:8px 5px;line-height:1.3;font-size:15px}
+.seo-kit .tools button[aria-pressed=true],.seo-kit .primary{background:var(--green);color:white;border-color:var(--green)}
+.seo-kit .primary:hover{background:#235854}
+.seo-kit .tool-body{padding-top:30px}
+.seo-kit .description{margin:9px 0 23px;color:#58594f;max-width:800px}
+.seo-kit .workspace{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.seo-kit .workspace>*{min-width:0}
+.seo-kit label{display:block;font-weight:bold;margin:0 0 18px}
+.seo-kit input:not([type=range]),.seo-kit select,.seo-kit textarea{padding:12px 13px;border:1px solid #a9aba2;border-radius:7px;width:100%;background:#fffefa;font-weight:400;font-size:16px;margin-top:6px}
+.seo-kit textarea{display:block;resize:vertical;line-height:1.55}
+.seo-kit input[type=range]{accent-color:#b53c0a;width:100%;display:block;margin:15px 0}
+.seo-kit small,.seo-kit .seo-note{font-size:14px;color:#595c54;font-weight:400}
+.seo-kit label small,.seo-kit .float{float:right}
+.seo-kit .panel{background:#e8efeb;border:1px solid #c7d6ce;padding:clamp(18px,2.4vw,32px);border-radius:12px;color:#173e3c;overflow-wrap:anywhere}
+.seo-kit .panel .tag{color:#175552}
+.seo-kit .switch{gap:4px}
+.seo-kit .switch button{padding:7px 12px;border-color:#8daaa0;font-size:13px}
+.seo-kit .switch [aria-pressed=true]{background:#103f3d;color:white}
+.seo-kit .result{margin:24px 0 16px;background:white;padding:22px;border-radius:10px;font:14px/1.5 Arial,sans-serif;color:#474d54}
+.seo-kit .result.phone{max-width:370px;margin-inline:auto}
+.seo-kit .result b{font-size:20px;font-weight:400;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;color:#1a0dab;line-height:1.28;margin:13px 0 4px;overflow:hidden}
+.seo-kit .result p{margin:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.seo-kit .phone p{-webkit-line-clamp:4}
+.seo-kit .source{display:flex;align-items:center;gap:12px}
+.seo-kit .source i{display:grid;place-items:center;min-width:32px;height:32px;background:#e6edea;color:#164740;font:bold 16px DM;border-radius:50%}
+.seo-kit .source span{font-size:12px;display:block}
+.seo-kit .source strong{color:#222;font-weight:400}
+.seo-kit .big{font:clamp(36px,4vw,57px) Fraunces,serif;letter-spacing:-.05em;line-height:1.1;margin:18px 0 12px}
+.seo-kit .data{display:flex;justify-content:space-between;padding:11px 0;gap:15px;border-bottom:1px solid #bacdc5}
+.seo-kit .data b{text-align:right}
+.seo-kit .panel h3{margin:24px 0 8px}
+.seo-kit .panel p{line-height:1.55}
+.seo-kit .panel .seo-note{color:#3e5953}
+.seo-kit .panel ol{padding-left:20px}
+.seo-kit .panel li{margin:8px 0}
+.seo-kit .outline{max-height:330px;overflow:auto}
+.seo-kit .outline div{padding-block:6px}
+.seo-kit .outline b{color:#99421c;margin-right:8px}
+.seo-kit .example{border:0;color:var(--rust);padding-inline:7px}
+.seo-kit .duo{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.seo-kit .bottom{display:flex;align-items:center;gap:10px;margin-top:20px;flex-wrap:wrap}
+.seo-kit .bottom span{font-size:14px}
+.seo-kit details{margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}
+.seo-kit summary{font-weight:bold}
+.seo-kit details p{max-width:76ch}
+.seo-kit #fallback{margin-top:10px}
+.seo-kit .warn{color:#923405}
+.seo-kit .outlink{padding:16px;background:#fffefa;border-radius:7px;margin-top:16px;white-space:pre-wrap;user-select:all}
+.seo-kit .long{max-height:210px;overflow:auto}
+.seo-kit mark{background:#ffe1ac;padding:1px 3px}
+.seo-kit [hidden]{display:none!important}
+@media(max-width:970px){.seo-kit .tools{grid-template-columns:repeat(3,1fr)}
+.seo-kit .workspace{gap:20px}
+.seo-kit .seo-hero p{font-size:16px}
+}
+@media(max-width:760px){.seo-kit .workspace{grid-template-columns:1fr}
+.seo-kit .seo-hero{padding:26px 0}
+.seo-kit .seo-hero img{width:31%}
+.seo-kit .seo-hero p{font-size:15px}
+.seo-kit .seo-hero h1{font-size:45px}
+.seo-kit .panel{padding:18px}
+.seo-kit .tools button{font-size:14px}
+.seo-kit .result{padding:16px}
+.seo-kit .row{gap:9px}
+.seo-kit #draft{height:230px}
+.seo-kit .tool-body{padding-top:23px}
+}
+@media(max-width:520px){.seo-kit .tools{grid-template-columns:repeat(2,1fr)}
+.seo-kit .seo-hero{position:relative;display:block}
+.seo-kit .seo-hero img{position:absolute;right:0;top:34px;width:29%}
+.seo-kit .seo-hero h1{font-size:10vw}
+.seo-kit .duo{grid-template-columns:1fr}
+.seo-kit .tools button{min-height:41px}
+.seo-kit .result{padding:13px}
+.seo-kit .seo-hero .tag{font-size:10px}
+}.seo-kit .source>div,.seo-kit .duo>label,.seo-kit .data>span{min-width:0}
+.seo-kit .tools button{overflow-wrap:anywhere}
+.seo-kit .seo-hero img{height:auto}
+@media(max-width:380px){.seo-kit .seo-hero .tag{letter-spacing:.06em}
+.seo-kit .seo-hero img{width:26%}
+}
