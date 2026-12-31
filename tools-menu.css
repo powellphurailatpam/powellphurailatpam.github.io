@@ -1,0 +1,13 @@
+header .pp-tools{position:relative;z-index:20;display:block;border:0;padding:0;margin:0;font:inherit;color:inherit;max-width:none}
+.pp-tools summary{display:flex;align-items:center;gap:6px;list-style:none;cursor:pointer;font:inherit;font-weight:700;padding:8px 0;white-space:nowrap}
+.pp-tools summary::-webkit-details-marker{display:none}
+.pp-tools summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+.pp-tools[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.pp-tools summary:hover,.pp-tools[open] summary,.pp-tools.is-current summary{color:#ae390d}
+.pp-tools summary:focus-visible{outline:3px solid #b23c0a;outline-offset:3px}
+.pp-options{position:absolute;top:calc(100% + 4px);right:0;background:#fffef9;border:1px solid #cccac0;border-radius:12px;box-shadow:0 10px 26px #29231022;width:min(268px,86vw);padding:6px}
+header .pp-options a{display:flex;align-items:center;padding:13px 12px;font-size:15px;line-height:1.35;text-decoration:none;border-radius:7px;font-weight:700;text-align:left;color:#22231f}
+header .pp-options a:hover,header .pp-options a:focus-visible{background:#f7ecdf;color:#993408;text-decoration:none}
+header .pp-options a[aria-current]{background:#e7efea;color:#103f3d}
+@media(min-width:621px){header nav .pp-options{right:auto;left:50%;transform:translateX(-50%)}}
+@media(max-width:620px){header .pp-tools summary{min-height:38px}}

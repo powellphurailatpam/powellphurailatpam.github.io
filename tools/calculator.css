@@ -56,6 +56,3 @@ summary{cursor:pointer;font-weight:700}
 #compare strong{float:right}
 @media(max-width:380px){.intro img{width:29%}.intro h1{font-size:7.1vw}}
 
-.tool-switch{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:20px;font-size:.95rem;font-weight:700}
-.tool-switch span{padding:7px 12px;background:#123f3e;color:#fffaf0;border-radius:7px}
-.tool-switch a{color:#a5370b;text-decoration:underline;text-underline-offset:4px;padding:7px 0}
