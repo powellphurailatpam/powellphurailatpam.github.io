@@ -8,6 +8,9 @@ layout: null
   <url><loc>https://powellphurailatpam.github.io/blog/</loc></url>
   <url><loc>https://powellphurailatpam.github.io/resources/</loc></url>
   <url><loc>https://powellphurailatpam.github.io/tools/</loc></url>
+  <url><loc>https://powellphurailatpam.github.io/draftwell/</loc></url>
+  <url><loc>https://powellphurailatpam.github.io/draftwell/case-study/</loc></url>
+  <url><loc>https://powellphurailatpam.github.io/draftwell/onboarding/</loc></url>
 {% for post in site.posts %}
   <url><loc>https://powellphurailatpam.github.io{{ post.url | xml_escape }}</loc></url>
 {% endfor %}
