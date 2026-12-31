@@ -34,3 +34,8 @@ nav [aria-current]{color:#b43e10}
 @media(max-width:1080px){nav{gap:12px}}
 @media(max-width:930px){nav a[href$="#client"]{display:none}}
 @media(max-width:760px){nav{gap:6px 10px}}
+
+nav [aria-current]{color:#b43e10}
+@media(max-width:1050px){header nav{gap:12px;flex-wrap:wrap}}
+@media(max-width:850px){header{flex-wrap:wrap;height:auto;padding:16px 0;row-gap:14px}header nav{order:3;width:100%;justify-content:space-between}}
+@media(max-width:510px){header nav{display:grid;grid-template-columns:repeat(3,auto);gap:4px 12px}}

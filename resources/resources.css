@@ -1,0 +1,13 @@
+.resources h1{margin-top:0}
+.paper{display:grid;grid-template-columns:minmax(220px,32%) 1fr;align-items:center;gap:6%;border-top:1px solid #bbbcb4;margin-top:32px;padding:44px 0 16px}
+.paper img{display:block;width:100%;height:auto;box-shadow:0 12px 24px #29251824,0 2px 4px #29251824}
+.paper h2{font-size:clamp(2rem,3.7vw,3.45rem);max-width:23ch;margin:16px 0 22px}
+.paper p{font-size:clamp(1rem,1.35vw,1.16rem);color:#41423d;margin:12px 0}
+.paper .actions{margin:26px 0 10px}
+.paper small{color:#56574e}
+@media(max-width:760px){
+  .paper{grid-template-columns:1fr;gap:30px;padding-top:28px;margin-top:20px}
+  .paper img{width:min(60%,230px);margin:auto}
+  .paper .actions .btn{padding-inline:14px}
+}
+@media(max-width:400px){.paper .actions{display:grid;gap:10px}}
