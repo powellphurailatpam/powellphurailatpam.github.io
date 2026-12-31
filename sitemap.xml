@@ -11,6 +11,7 @@ layout: null
   <url><loc>https://powellphurailatpam.github.io/draftwell/</loc></url>
   <url><loc>https://powellphurailatpam.github.io/draftwell/case-study/</loc></url>
   <url><loc>https://powellphurailatpam.github.io/draftwell/onboarding/</loc></url>
+  <url><loc>https://powellphurailatpam.github.io/tools/seo/</loc></url>
 {% for post in site.posts %}
   <url><loc>https://powellphurailatpam.github.io{{ post.url | xml_escape }}</loc></url>
 {% endfor %}
