@@ -23,3 +23,5 @@ section+section,footer{padding:40px 0 48px}
 @media(max-width:760px){header{height:auto}nav{gap:8px;flex-wrap:wrap}.hero{grid-template-columns:100%;gap:22px;padding:36px 0 30px}.hero img{width:78%;max-width:345px;margin:auto}.hero h1{font-size:clamp(35px,12vw,66px)}.hero p{margin-right:0}.spot,.more .grid{grid-template-columns:100%;gap:0}.spot:before{display:none}.spot .row{flex-direction:row;align-items:center}.spot>div+div{margin-top:36px;padding-top:30px;border-top:1px solid #b9bbb1}.more .card{grid-template-columns:23% 1fr;column-gap:14px}.more .meta{font-size:.68rem}.brands{gap:12px 20px}.brands span{width:100%}section+section,footer{padding:30px 0}.spot h3{font-size:1.65rem}.spot p{font-size:1rem}.hero .eyebrow{font-size:.68rem;letter-spacing:.075em}.hero .actions{gap:8px}.hero .actions .btn{padding-inline:12px}}
 @media(max-width:400px){.spot .row h2{font-size:28px}.spot .row .text{font-size:.83rem}nav{font-size:.81rem}.hero .actions .btn{font-size:.83rem}.more h3{font-size:1.17rem}}
 @media(prefers-reduced-motion:reduce){.card:hover .cover img{transform:none}}
+
+@media(max-width:970px){.wrap header{height:auto}}

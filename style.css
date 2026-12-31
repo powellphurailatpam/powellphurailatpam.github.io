@@ -37,5 +37,7 @@ nav [aria-current]{color:#b43e10}
 
 nav [aria-current]{color:#b43e10}
 @media(max-width:1050px){header nav{gap:12px;flex-wrap:wrap}}
-@media(max-width:850px){header{flex-wrap:wrap;height:auto;padding:16px 0;row-gap:14px}header nav{order:3;width:100%;justify-content:space-between}}
-@media(max-width:510px){header nav{display:grid;grid-template-columns:repeat(3,auto);gap:4px 12px}}
+@media(max-width:970px){header{flex-wrap:wrap;height:auto;padding:16px 0;row-gap:14px}header nav{order:3;width:100%;justify-content:space-between}}
+@media(max-width:620px){header nav{display:grid;grid-template-columns:repeat(4,auto);gap:6px 8px;font-size:clamp(.79rem,3.65vw,.94rem)}}
+
+@media(min-width:971px) and (max-width:1150px){header nav{gap:14px}}
