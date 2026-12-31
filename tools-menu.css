@@ -11,3 +11,10 @@ header .pp-options a:hover,header .pp-options a:focus-visible{background:#f7ecdf
 header .pp-options a[aria-current]{background:#e7efea;color:#103f3d}
 @media(min-width:621px){header nav .pp-options{right:auto;left:50%;transform:translateX(-50%)}}
 @media(max-width:620px){header .pp-tools summary{min-height:38px}}
+
+header .pp-options .all-tools{border-top:1px solid #dddcd2;font-size:14px;color:#a43b0c}
+@media(max-width:620px){
+ header nav,header .seo-nav{position:relative;z-index:20}
+ header nav .pp-tools,header .seo-nav .pp-tools{position:static}
+ header nav .pp-options,header .seo-nav .pp-tools .pp-options{top:100%;right:0;left:0;margin:auto;max-width:100%}
+}

@@ -17,9 +17,16 @@ function estimate({team,seat,rate,volume,saved,review,setup,upkeep,share}) {
   return {net, cost, hours, value, tasks, roi};
 }
 
+function duration(hours) {
+  const h = Math.abs(hours);
+  if (h === 0) return '0 min';
+  if (h < 1/60) return (h*3600 < 0.01 ? '<0.01' : fmt(h*3600))+' sec';
+  return h < 1 ? fmt(h*60)+' min' : fmt(h)+' h';
+}
+
 function breakdown(r) {
   return [
-    [r.hours < 0 ? 'Extra time required' : 'Usable time', fmt(Math.abs(r.hours))+' h'],
+    [r.hours < 0 ? 'Extra time required' : 'Usable time', duration(r.hours)],
     ['Productivity value', cash(r.value)],
     ['Monthly cost', cash(r.cost)],
     ['Break-even per month', r.tasks === null ? 'Unreachable' : fmt(r.tasks)+(r.tasks===1?' task':' tasks')],
@@ -54,7 +61,7 @@ function summaryPDF(r, inputs) {
   write(42,144,11,'Setup is spread over 12 months. First-year estimates assume constant monthly activity.');
   write(42,125,11,'Productivity value estimates staff capacity and may not translate into cash savings.');
   write(42,106,11,'ROI equals net value divided by cost. With no costs, ROI is undefined.');
-  write(42,54,12,'powellphurailatpam.github.io/tools/');
+  write(42,54,12,'powellphurailatpam.github.io/tools/ai-adoption-cost-calculator/');
   const objects=[
     '/Type /Catalog /Pages 2 0 R',
     '/Type /Pages /Kids [3 0 R] /Count 1',

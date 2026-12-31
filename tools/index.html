@@ -1,55 +1,22 @@
 ---
 layout: powell
 section: tools
-title: AI Adoption Cost Calculator
-description: Estimate the monthly cost, usable hours, first-year ROI and break-even volume of an AI tool. Adjust review time and download a free PDF summary.
-image: /tools/adding-machine.webp
+title: Tools
+seo_title: Free SEO Tools and AI Adoption Cost Calculator
+description: Preview search results, analyse a draft, build UTM links or estimate the cost of AI adoption. Free tools by Powell Phurailatpam that run in your browser.
 ---
-<div class="intro">
-  <div><div class="eyebrow">Business tools</div>
-    <h1>AI Adoption Cost<br>Calculator<span>.</span></h1>
-    <p>How much is the time your team saves actually worth?</p>
-  </div>
-  <img src="/tools/adding-machine.webp" width="1152" height="606" alt="">
-</div>
-<noscript>Enable JavaScript to calculate your results locally.</noscript>
-<div class="calculator">
-  <form id="inputs" autocomplete="off" onsubmit="return false">
-    <div class="row"><h2>Your numbers</h2><button type="reset">Reset example</button></div>
-    <div class="fields">
-      <label><span>Team members</span><span class="field"><input type="number" name="team" min="1" max="100000" step="1" value="5" required inputmode="numeric"></span></label>
-      <label><span>Monthly cost per seat</span><span class="field">$<input type="number" name="seat" min="0" max="100000" step="0.01" value="25" required inputmode="decimal"></span></label>
-      <label><span>Hourly staff cost</span><span class="field">$<input type="number" name="rate" min="0" max="100000" step="0.01" value="20" required inputmode="decimal"></span></label>
-      <label><span>Tasks per month</span><span class="field"><input type="number" name="volume" min="0" max="10000000" step="1" value="600" required inputmode="numeric"></span></label>
-      <label><span>Time saved per task</span><span class="field"><input type="number" name="saved" min="0" max="10080" step="0.01" value="4" required inputmode="decimal">min</span></label>
-      <label><span>Extra review per task</span><span class="field"><input type="number" name="review" min="0" max="10080" step="0.01" value="2" required inputmode="decimal">min</span></label>
-      <label><span>One-time setup</span><span class="field">$<input type="number" name="setup" min="0" max="100000000" step="0.01" value="360" required inputmode="decimal"></span></label>
-      <label><span>Monthly upkeep</span><span class="field">$<input type="number" name="upkeep" min="0" max="100000000" step="0.01" value="25" required inputmode="decimal"></span></label>
-    </div>
-    <label for="share">Share of saved time put to use <strong id="percent">50%</strong></label>
-    <input type="range" id="share" name="share" value="50" min="0" max="100">
-    <small>All amounts in USD. Your numbers stay in this browser.</small>
-  </form>
-  <div class="results">
-    <h2>Monthly net value</h2>
-    <div aria-live="polite" aria-atomic="true"><strong id="net"></strong><div id="message"></div></div>
-    <dl id="details"></dl>
-    <button class="btn" id="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download summary (PDF)</button>
-  </div>
-</div>
-<a class="related" href="/resources/Hidden-Costs-of-AI-Adoption.pdf" target="_blank" rel="noopener">
-  <img src="/resources/hidden-costs.webp" alt="" width="66" height="90">
-  <div><div class="meta">Related white paper</div>The Hidden Costs of AI Adoption for Small Businesses</div><span aria-hidden="true">↗</span>
-</a>
-<details id="compare"><summary>Compare monthly value and cost</summary>
-  <p><span id="valueName"></span> <strong id="valueLabel"></strong></p>
-  <div class="track"><div id="valueBar"></div></div>
-  <p>Monthly cost <strong id="costLabel"></strong></p>
-  <div class="track"><div id="costBar"></div></div>
-</details>
-<details><summary>How the calculator works</summary>
-  <p>Enter the whole team’s monthly task count. For each task, compare the time saved on the original work with the extra time spent checking or correcting it. The slider tells us how much of any saving goes towards other useful work. If review takes longer than the time saved, the full shortfall counts as extra work.</p>
-  <p>Monthly cost includes licences for every team member, monthly upkeep and one twelfth of setup costs. Multiply usable hours by hourly staff cost, then subtract monthly cost to get net value. This estimates staff capacity. Payroll may stay the same.</p>
-  <p>Break-even volume is monthly cost divided by the value of time recovered per task, rounded up to a whole task. ROI is net value divided by cost. It’s undefined when cost is zero. At constant volume and rates, first-year totals are twelve times the monthly averages, so both periods have the same ROI.</p>
-</details>
-<script src="/tools/calculator.js" defer></script>
+<section class="tool-index">
+<h1>Tools<span>.</span></h1>
+<p>Check an article before you publish or work out what an AI subscription costs your team. Both tools run in your browser.</p>
+<div class="tool-pair">
+<a href="/tools/seo/">
+<img src="/tools/seo/illustration.webp" alt="">
+<div class="eyebrow">Writing and SEO</div><h2>SEO Toolkit</h2>
+<p>Preview a search result, check readability, keyword density and headings, estimate reading time or build a UTM link.</p>
+<strong>Open the toolkit →</strong></a>
+<a href="/tools/ai-adoption-cost-calculator/">
+<img src="/tools/adding-machine.webp" alt="">
+<div class="eyebrow">Business</div><h2>AI Adoption Cost Calculator</h2>
+<p>Factor in training, subscriptions and review time to estimate net value, ROI and how many tasks it takes to break even.</p>
+<strong>Open the calculator →</strong></a>
+</div></section>

@@ -22,8 +22,11 @@ button[type=reset]:hover{text-decoration:underline}
 .results h2{font:700 1rem DM,sans-serif;letter-spacing:.13em;text-transform:uppercase}
 #net{display:block;font:clamp(3rem,6.4vw,6rem)/1.15 Fraunces,serif;letter-spacing:-.05em;overflow-wrap:anywhere;margin:8px 0}
 #net.long{font-size:clamp(1.65rem,3vw,2.8rem)}
-.results dl div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #95ada7;padding:8px 0}
-.results dd{margin:0;font-weight:bold;text-align:right;overflow-wrap:anywhere;max-width:56%}
+.results dl{margin:20px 0}
+.results dt,.results dd{border:0;padding:0;margin:0;line-height:1.4;font-size:1em}
+.results dt{font-weight:400}
+.results dl div{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #95ada7;padding:8px 0}
+.results dd{margin:0;font-weight:bold;text-align:right;overflow-wrap:anywhere;max-width:52%;font-variant-numeric:tabular-nums}
 .results .btn{background:#fffaf0;color:#21221f;font-size:1.08rem;width:100%;border:0;padding:15px 8px}
 .results .btn:hover{background:#fedfc9}
 .results .btn:disabled{opacity:.55;cursor:default}
@@ -32,8 +35,8 @@ button[type=reset]:hover{text-decoration:underline}
 .related .meta{margin-bottom:8px}
 .related span{margin-left:auto;color:#ac390e}
 .related:hover{color:#ac390e}
-details{margin:24px 0 36px;max-width:760px}
-summary{cursor:pointer;font-weight:700}
+main details{margin:24px 0 36px;max-width:760px}
+main summary{cursor:pointer;font-weight:700}
 @media(max-width:800px){
  .calculator{grid-template-columns:100%;gap:22px}
  .intro p{font-size:1.1rem}
