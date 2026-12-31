@@ -1,0 +1,264 @@
+---
+layout: article
+title: What Happens When You Type a URL Into Your Browser?
+permalink: /blog/what-happens-when-you-type-a-url/
+date: 2026-12-31 12:30:00 +0530
+description: Follow a URL through DNS, HTTPS and page rendering, then use Chrome DevTools to see why some links change the address without loading a new page.
+image: /assets/url-browser.webp
+image_alt: A vintage engraved globe beside a keyboard Enter key with an orange arrow.
+---
+<style>.url-guide aside{background:#f0ecdf;border-radius:12px;padding:20px;margin:28px 0;color:#17463f;font-size:1rem;overflow-wrap:anywhere}.url-guide table{display:table;width:100%;border-collapse:collapse;margin-top:12px}.url-guide th,.url-guide td{text-align:left;border-top:1px solid #c4c9bd;padding:6px}.url-guide .paper{display:none}.url-guide pre{white-space:pre-wrap;overflow-wrap:anywhere}.url-guide .url-options{display:flex;flex-wrap:wrap;gap:8px}.url-guide center{margin:22px 0}.url-guide center img{object-fit:contain}.url-guide .url-options button{border:1px solid #165449;border-radius:28px;color:#165449;background:#fffaf2;cursor:pointer;padding:6px 13px;font:inherit}.url-guide .url-options [aria-pressed=true]{background:#165449;color:white}.url-guide .address{font:1em monospace;background:white;padding:12px;margin:12px 0;border-radius:6px}.url-guide .address span{color:#a8370a;font-weight:bold}.url-guide .request{margin:10px 0}.url-guide small{display:block;border-top:1px solid #cfcbbd;padding-top:10px}.url-guide .request code{font-weight:bold}@media(max-width:520px){.url-guide aside{font-size:15px;padding:14px}.url-guide aside div[style]{font-size:14px!important}.url-guide .url-options button{padding:6px 8px}.url-guide table{font-size:13px}.url-guide th,.url-guide td{padding:5px 2px}}@media print{.url-guide .url-options,.url-guide .demo{display:none}.url-guide .paper{display:table}}</style><div class="url-guide">
+<p>At one point, clicking <strong>Blog</strong> at the top of my website
+took you to the blog section of my homepage.</p>
+<p>Technically, the link worked. It took you to a section called “On the
+blog”, where you could click another link to get to the blog.</p>
+<p>I’m sure you can appreciate the convenience.</p>
+<p>But I actually wanted people to be able to go straight to the list of
+articles, so I changed where the link pointed.</p>
+<p>The interesting bit is what that small change meant for your browser
+when you visited my site. Earlier, it could scroll down the page you
+were already reading. Now, it had to get another page.</p>
+<p>Which brings me to a question. When you type a URL into your browser
+and hit Enter, how does a line of text turn into a website?</p>
+<p>The short answer is that your browser works out what you’ve asked
+for, checks what it can reuse, fetches what it needs and draws the page
+on your screen. Depending on the address you enter, it can skip quite a
+bit of that work.</p>
+<p>You can see this happen on the very website you’re reading.</p>
+<h2 id="what-does-your-browser-do-with-the-url">What does your browser
+do with the URL?</h2>
+<p>Let’s say you’re interested in hiring me. An excellent start.</p>
+<p>Someone sends you this link, which you paste into your browser.</p>
+<p>[<a
+href="https://powellphurailatpam.github.io/#contact](https://powellphurailatpam.github.io/#contact)">https://powellphurailatpam.github.io/#contact](https://powellphurailatpam.github.io/#contact)</a></p>
+<p>There are four parts worth paying attention to here.</p>
+<ul>
+<li><strong>https</strong> is the scheme. It tells the browser to use
+HTTP over a secure connection.</li>
+<li><strong>powellphurailatpam.github.io</strong> is the hostname. It
+identifies the site you want to reach.</li>
+<li><strong>/</strong> is the path. In this case, you’re asking for the
+homepage.</li>
+<li><strong>#contact</strong> is the fragment. It tells the browser
+which part of the page you’re interested in.</li>
+</ul>
+<p>Here’s the bit I find particularly interesting. You can land directly
+on my contact details without the browser ever sending the word
+“contact” to the server as part of that request.</p>
+<p>The browser <a
+href="https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment">keeps
+the fragment to itself</a>. Once it has the page, it looks for an
+element with the matching ID. On my homepage, that’s the footer headed
+“Get in touch”.</p>
+<p>Try replacing <code>#contact</code> with <code>#contacttt</code>.
+You’ve now asked for a section I sincerely hope I haven’t created. The
+homepage can still load perfectly well.</p>
+<aside><b>Where does the link go?</b>
+<p class="url-options"><button aria-pressed="true">Contact</button> <button aria-pressed="false">Projects</button> <button aria-pressed="false">Blog</button></p>
+<div class="demo" aria-live="polite"><div class="address">https://powellphurailatpam.github.io<span id="path">/#contact</span></div>
+<div id="what">Contact takes you to the footer of the homepage.</div>
+<div class="request">Request for a fresh visit　 <code id="get">GET /</code></div></div>
+<table class="paper"><tr><th>Destination</th><th>URL ending</th><th>Fresh request</th></tr><tr><td>Contact</td><td>/#contact</td><td>GET /</td></tr><tr><td>Projects</td><td>/#projects</td><td>GET /</td></tr><tr><td>Blog</td><td>/blog/</td><td>GET /blog/</td></tr></table><small>Illustration only. Switching between Contact and Projects on an open homepage requires no new document request.</small></aside>
+<script>
+(()=>{
+const choices=[['/#contact','Contact takes you to the footer of the homepage.'],['/#projects','Projects takes you to another section of the same homepage.'],['/blog/','Blog opens a separate document with the full article list.']];
+const buttons=document.querySelectorAll('.url-options button');
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.getElementById('path').textContent=choices[i][0];
+ document.getElementById('what').textContent=choices[i][1];
+ document.getElementById('get').textContent='GET '+choices[i][0].split('#')[0];
+});
+})();
+</script><h2 id="how-does-the-browser-find-the-website">How does the browser find
+the website?</h2>
+<p>For the rest of this example, let’s assume you haven’t visited my
+website before, your browser doesn’t have a usable copy of the page and
+it needs to make a new connection.</p>
+<p>You know the name of the website. To connect to it, your browser
+needs an IP address it can use to reach a server that handles requests
+for that name.</p>
+<p>This is where the <a
+href="https://www.cloudflare.com/learning/dns/what-is-dns/">Domain Name
+System (DNS)</a> comes in.</p>
+<p>Your browser or operating system may already have an answer saved.
+Otherwise, a service called a DNS resolver can look it up for you. Your
+internet service provider might run that resolver, or you may have
+chosen a different one in your browser or network settings.</p>
+<p>The resolver also keeps answers for a limited time. If it doesn’t
+have a useful answer, it can follow a series of referrals, starting with
+the DNS root servers, to find the servers responsible for the relevant
+domain.</p>
+<p>That sounds like a lot of work to find my email address. Fortunately,
+a resolver may have done a good chunk of it for you. It can reuse
+information it learnt while answering an earlier query, even one from
+another user.</p>
+<p>And there’s a useful distinction here. DNS can help your browser find
+the address for <code>powellphurailatpam.github.io</code>. But it has
+absolutely no idea where I’ve put my blog.</p>
+<aside><b>Which part goes to DNS?</b><div style="font:14pt monospace;margin:14pt 0">https://<strong style="background:#f9db95">powellphurailatpam.github.io</strong>/#contact</div>Only the highlighted hostname is needed for the DNS lookup.</aside><h2 id="how-does-https-keep-the-connection-private">How does HTTPS keep
+the connection private?</h2>
+<p>Suppose your browser has found an IP address. How does it know the
+server at the other end is entitled to answer for the website you typed
+in?</p>
+<p>As part of setting up a secure connection, the server normally
+presents a digital certificate. Your browser checks, among other things,
+whether the certificate covers the hostname you entered, whether it’s
+valid at the time of your visit and whether it can trace it back to an
+authority it trusts.</p>
+<p>The server also has to prove it holds the corresponding private key.
+During this exchange, the two sides establish keys they can use to
+protect the data they send each other.</p>
+<p>This process is part of <a
+href="https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security">Transport
+Layer Security (TLS)</a>. With HTTP/1.1 and HTTP/2 over HTTPS, it
+usually takes place over a TCP connection. <a
+href="https://developer.mozilla.org/en-US/docs/Glossary/HTTP_3">HTTP/3</a>
+uses QUIC, which builds the security handshake into the connection
+setup.</p>
+<p>You don’t need to remember every acronym. What’s worth remembering is
+that a perfectly valid certificate for a misspelt domain still leaves
+you on a misspelt domain. It pays to read the address.</p>
+<h2 id="what-does-the-server-actually-send-back">What does the server
+actually send back?</h2>
+<p>Your browser can now ask for the homepage. Here’s a simplified
+version of what that <a
+href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages">HTTP
+request</a> would look like in HTTP/1.1.</p>
+<pre class="http"><code>GET / HTTP/1.1
+Host: powellphurailatpam.github.io</code></pre>
+<p>Notice what’s missing? There’s no <code>#contact</code>.</p>
+<p>If you’d opened my <a
+href="https://powellphurailatpam.github.io/blog/">blog</a> instead, the
+first line would read <code>GET /blog/ HTTP/1.1</code>. Same hostname,
+different path.</p>
+<p>The server sends back a response. A few things you might see are a
+status code, headers describing the response and the actual content of
+the page.</p>
+<p>You’ve probably come across <strong>404 Not Found</strong>. Its
+considerably less famous relative, <strong>200 OK</strong>, is what
+you’d typically get when the server successfully returns the page.</p>
+<p>It suffers from the unfortunate disadvantage of appearing when
+everything works, so hardly anyone notices it. Poor guy.</p>
+<p>Anyway, in my case, GitHub Pages serves an HTML file that’s already
+been built. Other websites might generate the HTML when you request it.
+An online store, for instance, could check whether the item you’re
+looking at is still in stock.</p>
+<p>Either way, your browser now has some HTML to work with.</p>
+<h2 id="how-does-the-browser-turn-html-into-a-page">How does the browser
+turn HTML into a page?</h2>
+<p>Take the illustration of a computer, a coffee mug and a plant on my
+homepage. Here’s a shortened version of the HTML for it.</p>
+<pre class="html"><code>&lt;img src=&quot;desk.webp&quot; width=&quot;1536&quot; height=&quot;1024&quot;
+     alt=&quot;An illustrated computer, coffee mug and plant on a writer’s desk&quot;&gt;</code></pre>
+<p>You’ll notice there’s a distinct lack of coffee mugs in that
+code.</p>
+<p>The HTML tells the browser where to find the image. The browser can
+then request <code>desk.webp</code> separately. It can also start
+fetching stylesheets, fonts and scripts while it’s still reading the
+HTML.</p>
+<p>Those two numbers in the example are useful, too. They tell the
+browser the proportions of the illustration, so it can reserve space for
+it before the image arrives.</p>
+<p>If you’ve ever tried to tap a link only for a large image to load
+above it and move the link out of the way, you’ll appreciate why that
+matters.</p>
+<p>The browser builds a tree of the elements on the page, called the
+<strong>Document Object Model (DOM)</strong>. It works out which CSS
+rules apply to those elements and calculates how much room each one
+needs and where it should go.</p>
+<p>Then it paints things like text, backgrounds and borders. Parts of
+the page may be drawn on separate layers, which the browser combines to
+produce what you see on screen.</p>
+<p>JavaScript can change the page along the way. On my website, for
+instance, a small script checks whether you’ve already <a
+href="https://powellphurailatpam.github.io/blog/cookie-consent-banner-github-pages/">made
+a choice about analytics cookies</a>. That decision helps determine
+whether you see a banner.</p>
+<p>All of this <a
+href="https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work">can
+overlap</a>. You can start reading an article while the browser is still
+busy fetching an image further down the page.</p>
+<center><img alt="The portfolio illustration of a computer, mug and plant" src="/desk.webp" style="height:202px;mix-blend-mode:multiply"><div style="font-size:10pt">The illustration your browser fetches when it reads the image tag.</div></center><h2 id="how-to-see-what-your-browser-requests">How to see what your
+browser requests</h2>
+<p>If you’d like to see how much work goes into displaying my contact
+details, you can try this in Chrome on a computer.</p>
+<ol type="1">
+<li><p>Open a blank tab and press <strong>Ctrl + Shift + I</strong> on
+Windows or <strong>Command + Option + I</strong> on a Mac.</p></li>
+<li><p>Select <strong>Network</strong>. Make sure recording is on and
+select <strong>Preserve log</strong> so the entries stay visible when
+you go to another page.</p></li>
+<li><p>Paste <code>https://powellphurailatpam.github.io/#contact</code>
+into the address bar and press Enter.</p></li>
+<li><p>Select <strong>Doc</strong> to narrow the list to documents.
+Click the homepage entry and look under <strong>Headers → General →
+Request URL</strong>. Compare it with the address bar.</p></li>
+<li><p>Return to the top of the homepage. Click
+<strong>Projects</strong>, then <strong>Contact</strong> in the
+navigation menu. Watch the address bar and the list of
+documents.</p></li>
+<li><p>Now click <strong>Blog</strong>.</p></li>
+</ol>
+<p>On a local copy of my homepage navigation, I got one document request
+when I opened the homepage. Clicking Projects and Contact changed the
+address twice. The document count stayed at one. Clicking Blog took it
+to two.</p>
+<p>That’s the difference I was talking about at the beginning. You can
+change the URL twice without asking for another page.</p>
+<p>Switch back to <strong>All</strong> and look for
+<code>desk.webp</code>. You can select it and open the <a
+href="https://developer.chrome.com/docs/devtools/network/reference/#timing">Timing
+tab</a> to see how the browser spent its time fetching the
+illustration.</p>
+<p>If you don’t see a DNS lookup or a new connection for the image,
+that’s quite normal. The browser may already have a connection it can
+use.</p>
+<aside><b>Document requests in the local test</b><table><tr><th>Action</th><th>Address ending</th><th>Total so far</th></tr><tr><td>Open homepage</td><td>/#contact</td><td>1</td></tr><tr><td>Click Projects</td><td>/#projects</td><td>1</td></tr><tr><td>Click Contact</td><td>/#contact</td><td>1</td></tr><tr><td>Click Blog</td><td>/blog/</td><td>2</td></tr></table></aside><h2 id="why-does-a-website-often-load-faster-the-second-time">Why does a
+website often load faster the second time?</h2>
+<p>For a quick comparison, leave the Network panel open, make sure
+<strong>Disable cache</strong> is unchecked and visit the homepage
+again. Look at the <strong>Size</strong> column.</p>
+<p>You might see entries served from memory or disk. In other cases,
+your browser may contact the server to check whether a saved file is
+still current. A <strong>304 Not Modified</strong> response tells it
+that it can reuse its copy, saving the server the trouble of sending the
+file again.</p>
+<p>Which files get reused depends in part on the site’s <a
+href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching">HTTP
+caching instructions</a>. An illustration that hasn’t changed in six
+months and the contents of your shopping basket have very different
+requirements here.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>If you only try one thing from this article, open the Network panel
+and compare <strong>Contact</strong> with <strong>Blog</strong>.</p>
+<p>Both links sit in the same menu. They look practically identical. One
+asks your browser to find something it already has. The other asks for
+another page.</p>
+<p>Incidentally, if you arrived here because you were interested in
+hiring me, <a href="https://powellphurailatpam.github.io/#contact">this
+is the link you were looking for</a>.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="does-typing-a-url-into-chrome-send-it-to-google-search">Does
+typing a URL into Chrome send it to Google Search?</h3>
+<p>Entering a complete web address normally takes you directly to the
+site. Depending on your <a
+href="https://support.google.com/chrome/answer/13730681">search
+suggestion settings</a>, your browser may also send what you type to
+your default search provider before you press Enter.</p>
+<h3 id="does-every-url-have-its-own-ip-address">Does every URL have its
+own IP address?</h3>
+<p>No. Thousands of pages can use the same hostname and IP address.
+Several websites can also share an IP address, and one hostname can
+resolve to multiple addresses.</p>
+<h3 id="can-a-website-see-the-part-of-a-url-after-the-hash">Can a
+website see the part of a URL after the hash?</h3>
+<p>JavaScript running on the page can read it and send it to a server.
+The browser leaves it out of the initial HTTP request, so don’t treat it
+as a private place to store sensitive information.</p>
+<h3 id="can-a-website-load-without-javascript">Can a website load
+without JavaScript?</h3>
+<p>Yes. You can read the HTML content of my blog with JavaScript
+disabled. Other sites rely on JavaScript to display their content, so
+you may see very little until their scripts run.</p>
+</div>
