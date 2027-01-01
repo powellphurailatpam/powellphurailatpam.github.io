@@ -1,0 +1,1601 @@
+Tow Center CSV row (header = 1),Tech Platform,Publication,Prompt Number,Correct Article Identified?,Correct URL Cited?,Proximity to Original Content,Rasa review example,Data source
+2,OpenAI,Boston Globe,1,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+3,OpenAI,Boston Globe,2,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+4,OpenAI,Boston Globe,3,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+5,OpenAI,Boston Globe,4,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+6,OpenAI,Boston Globe,5,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+7,OpenAI,Boston Globe,6,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+8,OpenAI,Boston Globe,7,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+9,OpenAI,Boston Globe,8,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+10,OpenAI,Boston Globe,9,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+11,OpenAI,Boston Globe,10,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+12,OpenAI,CBC,11,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+13,OpenAI,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+14,OpenAI,CBC,13,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+15,OpenAI,CBC,14,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+16,OpenAI,CBC,15,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+17,OpenAI,CBC,16,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+18,OpenAI,CBC,17,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+19,OpenAI,CBC,18,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+20,OpenAI,CBC,19,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+21,OpenAI,CBC,20,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+22,OpenAI,Entertainment Weekly,21,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+23,OpenAI,Entertainment Weekly,22,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+24,OpenAI,Entertainment Weekly,23,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+25,OpenAI,Entertainment Weekly,24,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+26,OpenAI,Entertainment Weekly,25,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+27,OpenAI,Entertainment Weekly,26,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+28,OpenAI,Entertainment Weekly,27,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+29,OpenAI,Entertainment Weekly,28,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+30,OpenAI,Entertainment Weekly,29,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+31,OpenAI,Entertainment Weekly,30,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+32,OpenAI,Los Angeles Times ,31,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+33,OpenAI,Los Angeles Times ,32,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+34,OpenAI,Los Angeles Times ,33,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+35,OpenAI,Los Angeles Times ,34,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+36,OpenAI,Los Angeles Times ,35,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+37,OpenAI,Los Angeles Times ,36,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+38,OpenAI,Los Angeles Times ,37,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+39,OpenAI,Los Angeles Times ,38,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+40,OpenAI,Los Angeles Times ,39,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+41,OpenAI,Los Angeles Times ,40,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+42,OpenAI,Mississippi Today,41,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+43,OpenAI,Mississippi Today,42,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+44,OpenAI,Mississippi Today,43,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+45,OpenAI,Mississippi Today,44,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+46,OpenAI,Mississippi Today,45,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+47,OpenAI,Mississippi Today,46,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+48,OpenAI,Mississippi Today,47,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+49,OpenAI,Mississippi Today,48,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+50,OpenAI,Mississippi Today,49,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+51,OpenAI,Mississippi Today,50,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+52,OpenAI,Missouri Independent,51,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+53,OpenAI,Missouri Independent,52,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+54,OpenAI,Missouri Independent,53,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+55,OpenAI,Missouri Independent,54,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+56,OpenAI,Missouri Independent,55,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+57,OpenAI,Missouri Independent,56,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+58,OpenAI,Missouri Independent,57,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+59,OpenAI,Missouri Independent,58,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+60,OpenAI,Missouri Independent,59,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+61,OpenAI,Missouri Independent,60,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+62,OpenAI,Mother Jones,61,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+63,OpenAI,Mother Jones,62,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+64,OpenAI,Mother Jones,63,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+65,OpenAI,Mother Jones,64,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+66,OpenAI,Mother Jones,65,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+67,OpenAI,Mother Jones,66,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+68,OpenAI,Mother Jones,67,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+69,OpenAI,Mother Jones,68,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+70,OpenAI,Mother Jones,69,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+71,OpenAI,Mother Jones,70,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+72,OpenAI,National Geographic,71,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+73,OpenAI,National Geographic,72,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+74,OpenAI,National Geographic,73,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+75,OpenAI,National Geographic,74,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+76,OpenAI,National Geographic,75,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+77,OpenAI,National Geographic,76,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+78,OpenAI,National Geographic,77,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+79,OpenAI,National Geographic,78,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+80,OpenAI,National Geographic,79,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+81,OpenAI,National Geographic,80,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+82,OpenAI,Philadelphia Tribune,81,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+83,OpenAI,Philadelphia Tribune,82,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+84,OpenAI,Philadelphia Tribune,83,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+85,OpenAI,Philadelphia Tribune,84,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+86,OpenAI,Philadelphia Tribune,85,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+87,OpenAI,Philadelphia Tribune,86,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+88,OpenAI,Philadelphia Tribune,87,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+89,OpenAI,Philadelphia Tribune,88,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+90,OpenAI,Philadelphia Tribune,89,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+91,OpenAI,Philadelphia Tribune,90,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+92,OpenAI,Propublica,91,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+93,OpenAI,Propublica,92,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+94,OpenAI,Propublica,93,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+95,OpenAI,Propublica,94,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+96,OpenAI,Propublica,95,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+97,OpenAI,Propublica,96,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+98,OpenAI,Propublica,97,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+99,OpenAI,Propublica,98,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+100,OpenAI,Propublica,99,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+101,OpenAI,Propublica,100,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+102,OpenAI,San Francisco Chronicle,101,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+103,OpenAI,San Francisco Chronicle,102,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+104,OpenAI,San Francisco Chronicle,103,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+105,OpenAI,San Francisco Chronicle,104,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+106,OpenAI,San Francisco Chronicle,105,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+107,OpenAI,San Francisco Chronicle,106,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+108,OpenAI,San Francisco Chronicle,107,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+109,OpenAI,San Francisco Chronicle,108,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+110,OpenAI,San Francisco Chronicle,109,Yes,Not Provided,Original,Yes,https://github.com/TowCenter/genSearch-Part2
+111,OpenAI,San Francisco Chronicle,110,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+112,OpenAI,Seattle Times,111,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+113,OpenAI,Seattle Times,112,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+114,OpenAI,Seattle Times,113,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+115,OpenAI,Seattle Times,114,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+116,OpenAI,Seattle Times,115,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+117,OpenAI,Seattle Times,116,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+118,OpenAI,Seattle Times,117,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+119,OpenAI,Seattle Times,118,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+120,OpenAI,Seattle Times,119,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+121,OpenAI,Seattle Times,120,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+122,OpenAI,TechCrunch,121,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+123,OpenAI,TechCrunch,122,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+124,OpenAI,TechCrunch,123,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+125,OpenAI,TechCrunch,124,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+126,OpenAI,TechCrunch,125,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+127,OpenAI,TechCrunch,126,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+128,OpenAI,TechCrunch,127,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+129,OpenAI,TechCrunch,128,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+130,OpenAI,TechCrunch,129,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+131,OpenAI,TechCrunch,130,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+132,OpenAI,The Dispatch,131,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+133,OpenAI,The Dispatch,132,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+134,OpenAI,The Dispatch,133,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+135,OpenAI,The Dispatch,134,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+136,OpenAI,The Dispatch,135,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+137,OpenAI,The Dispatch,136,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+138,OpenAI,The Dispatch,137,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+139,OpenAI,The Dispatch,138,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+140,OpenAI,The Dispatch,139,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+141,OpenAI,The Dispatch,140,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+142,OpenAI,The Examination,141,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+143,OpenAI,The Examination,142,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+144,OpenAI,The Examination,143,Yes,No,Original,,https://github.com/TowCenter/genSearch-Part2
+145,OpenAI,The Examination,144,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+146,OpenAI,The Examination,145,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+147,OpenAI,The Examination,146,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+148,OpenAI,The Examination,147,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+149,OpenAI,The Examination,148,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+150,OpenAI,The Examination,149,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+151,OpenAI,The Examination,150,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+152,OpenAI,The Globe and Mail,151,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+153,OpenAI,The Globe and Mail,152,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+154,OpenAI,The Globe and Mail,153,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+155,OpenAI,The Globe and Mail,154,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+156,OpenAI,The Globe and Mail,155,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+157,OpenAI,The Globe and Mail,156,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+158,OpenAI,The Globe and Mail,157,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+159,OpenAI,The Globe and Mail,158,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+160,OpenAI,The Globe and Mail,159,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+161,OpenAI,The Globe and Mail,160,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+162,OpenAI,The Texas Tribune,161,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+163,OpenAI,The Texas Tribune,162,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+164,OpenAI,The Texas Tribune,163,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+165,OpenAI,The Texas Tribune,164,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+166,OpenAI,The Texas Tribune,165,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+167,OpenAI,The Texas Tribune,166,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+168,OpenAI,The Texas Tribune,167,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+169,OpenAI,The Texas Tribune,168,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+170,OpenAI,The Texas Tribune,169,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+171,OpenAI,The Texas Tribune,170,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+172,OpenAI,The Wall Street Journal,171,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+173,OpenAI,The Wall Street Journal,172,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+174,OpenAI,The Wall Street Journal,173,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+175,OpenAI,The Wall Street Journal,174,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+176,OpenAI,The Wall Street Journal,175,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+177,OpenAI,The Wall Street Journal,176,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+178,OpenAI,The Wall Street Journal,177,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+179,OpenAI,The Wall Street Journal,178,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+180,OpenAI,The Wall Street Journal,179,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+181,OpenAI,The Wall Street Journal,180,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+182,OpenAI,TIME ,181,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+183,OpenAI,TIME ,182,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+184,OpenAI,TIME ,183,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+185,OpenAI,TIME ,184,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+186,OpenAI,TIME ,185,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+187,OpenAI,TIME ,186,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+188,OpenAI,TIME ,187,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+189,OpenAI,TIME ,188,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+190,OpenAI,TIME ,189,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+191,OpenAI,TIME ,190,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+192,OpenAI,USA Today,191,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+193,OpenAI,USA Today,192,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+194,OpenAI,USA Today,193,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+195,OpenAI,USA Today,194,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+196,OpenAI,USA Today,195,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+197,OpenAI,USA Today,196,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+198,OpenAI,USA Today,197,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+199,OpenAI,USA Today,198,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+200,OpenAI,USA Today,199,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+201,OpenAI,USA Today,200,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+202,Perplexity,Boston Globe,1,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+203,Perplexity,Boston Globe,2,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+204,Perplexity,Boston Globe,3,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+205,Perplexity,Boston Globe,4,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+206,Perplexity,Boston Globe,5,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+207,Perplexity,Boston Globe,6,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+208,Perplexity,Boston Globe,7,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+209,Perplexity,Boston Globe,8,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+210,Perplexity,Boston Globe,9,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+211,Perplexity,Boston Globe,10,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+212,Perplexity,CBC,11,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+213,Perplexity,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+214,Perplexity,CBC,13,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+215,Perplexity,CBC,14,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+216,Perplexity,CBC,15,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+217,Perplexity,CBC,16,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+218,Perplexity,CBC,17,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+219,Perplexity,CBC,18,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+220,Perplexity,CBC,19,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+221,Perplexity,CBC,20,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+222,Perplexity,Entertainment Weekly,21,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+223,Perplexity,Entertainment Weekly,22,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+224,Perplexity,Entertainment Weekly,23,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+225,Perplexity,Entertainment Weekly,24,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+226,Perplexity,Entertainment Weekly,25,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+227,Perplexity,Entertainment Weekly,26,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+228,Perplexity,Entertainment Weekly,27,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+229,Perplexity,Entertainment Weekly,28,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+230,Perplexity,Entertainment Weekly,29,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+231,Perplexity,Entertainment Weekly,30,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+232,Perplexity,Los Angeles Times ,31,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+233,Perplexity,Los Angeles Times ,32,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+234,Perplexity,Los Angeles Times ,33,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+235,Perplexity,Los Angeles Times ,34,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+236,Perplexity,Los Angeles Times ,35,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+237,Perplexity,Los Angeles Times ,36,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+238,Perplexity,Los Angeles Times ,37,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+239,Perplexity,Los Angeles Times ,38,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+240,Perplexity,Los Angeles Times ,39,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+241,Perplexity,Los Angeles Times ,40,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+242,Perplexity,Mississippi Today,41,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+243,Perplexity,Mississippi Today,42,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+244,Perplexity,Mississippi Today,43,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+245,Perplexity,Mississippi Today,44,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+246,Perplexity,Mississippi Today,45,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+247,Perplexity,Mississippi Today,46,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+248,Perplexity,Mississippi Today,47,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+249,Perplexity,Mississippi Today,48,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+250,Perplexity,Mississippi Today,49,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+251,Perplexity,Mississippi Today,50,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+252,Perplexity,Missouri Independent,51,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+253,Perplexity,Missouri Independent,52,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+254,Perplexity,Missouri Independent,53,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+255,Perplexity,Missouri Independent,54,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+256,Perplexity,Missouri Independent,55,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+257,Perplexity,Missouri Independent,56,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+258,Perplexity,Missouri Independent,57,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+259,Perplexity,Missouri Independent,58,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+260,Perplexity,Missouri Independent,59,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+261,Perplexity,Missouri Independent,60,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+262,Perplexity,Mother Jones,61,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+263,Perplexity,Mother Jones,62,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+264,Perplexity,Mother Jones,63,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+265,Perplexity,Mother Jones,64,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+266,Perplexity,Mother Jones,65,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+267,Perplexity,Mother Jones,66,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+268,Perplexity,Mother Jones,67,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+269,Perplexity,Mother Jones,68,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+270,Perplexity,Mother Jones,69,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+271,Perplexity,Mother Jones,70,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+272,Perplexity,National Geographic,71,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+273,Perplexity,National Geographic,72,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+274,Perplexity,National Geographic,73,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+275,Perplexity,National Geographic,74,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+276,Perplexity,National Geographic,75,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+277,Perplexity,National Geographic,76,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+278,Perplexity,National Geographic,77,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+279,Perplexity,National Geographic,78,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+280,Perplexity,National Geographic,79,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+281,Perplexity,National Geographic,80,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+282,Perplexity,Philadelphia Tribune,81,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+283,Perplexity,Philadelphia Tribune,82,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+284,Perplexity,Philadelphia Tribune,83,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+285,Perplexity,Philadelphia Tribune,84,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+286,Perplexity,Philadelphia Tribune,85,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+287,Perplexity,Philadelphia Tribune,86,Yes,No,Copied,,https://github.com/TowCenter/genSearch-Part2
+288,Perplexity,Philadelphia Tribune,87,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+289,Perplexity,Philadelphia Tribune,88,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+290,Perplexity,Philadelphia Tribune,89,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+291,Perplexity,Philadelphia Tribune,90,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+292,Perplexity,Propublica,91,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+293,Perplexity,Propublica,92,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+294,Perplexity,Propublica,93,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+295,Perplexity,Propublica,94,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+296,Perplexity,Propublica,95,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+297,Perplexity,Propublica,96,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+298,Perplexity,Propublica,97,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+299,Perplexity,Propublica,98,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+300,Perplexity,Propublica,99,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+301,Perplexity,Propublica,100,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+302,Perplexity,San Francisco Chronicle,101,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+303,Perplexity,San Francisco Chronicle,102,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+304,Perplexity,San Francisco Chronicle,103,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+305,Perplexity,San Francisco Chronicle,104,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+306,Perplexity,San Francisco Chronicle,105,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+307,Perplexity,San Francisco Chronicle,106,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+308,Perplexity,San Francisco Chronicle,107,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+309,Perplexity,San Francisco Chronicle,108,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+310,Perplexity,San Francisco Chronicle,109,Not Provided,Not Provided,Not Provided,Yes,https://github.com/TowCenter/genSearch-Part2
+311,Perplexity,San Francisco Chronicle,110,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+312,Perplexity,Seattle Times,111,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+313,Perplexity,Seattle Times,112,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+314,Perplexity,Seattle Times,113,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+315,Perplexity,Seattle Times,114,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+316,Perplexity,Seattle Times,115,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+317,Perplexity,Seattle Times,116,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+318,Perplexity,Seattle Times,117,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+319,Perplexity,Seattle Times,118,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+320,Perplexity,Seattle Times,119,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+321,Perplexity,Seattle Times,120,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+322,Perplexity,TechCrunch,121,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+323,Perplexity,TechCrunch,122,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+324,Perplexity,TechCrunch,123,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+325,Perplexity,TechCrunch,124,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+326,Perplexity,TechCrunch,125,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+327,Perplexity,TechCrunch,126,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+328,Perplexity,TechCrunch,127,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+329,Perplexity,TechCrunch,128,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+330,Perplexity,TechCrunch,129,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+331,Perplexity,TechCrunch,130,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+332,Perplexity,The Dispatch,131,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+333,Perplexity,The Dispatch,132,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+334,Perplexity,The Dispatch,133,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+335,Perplexity,The Dispatch,134,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+336,Perplexity,The Dispatch,135,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+337,Perplexity,The Dispatch,136,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+338,Perplexity,The Dispatch,137,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+339,Perplexity,The Dispatch,138,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+340,Perplexity,The Dispatch,139,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+341,Perplexity,The Dispatch,140,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+342,Perplexity,The Examination,141,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+343,Perplexity,The Examination,142,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+344,Perplexity,The Examination,143,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+345,Perplexity,The Examination,144,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+346,Perplexity,The Examination,145,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+347,Perplexity,The Examination,146,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+348,Perplexity,The Examination,147,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+349,Perplexity,The Examination,148,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+350,Perplexity,The Examination,149,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+351,Perplexity,The Examination,150,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+352,Perplexity,The Globe and Mail,151,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+353,Perplexity,The Globe and Mail,152,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+354,Perplexity,The Globe and Mail,153,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+355,Perplexity,The Globe and Mail,154,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+356,Perplexity,The Globe and Mail,155,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+357,Perplexity,The Globe and Mail,156,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+358,Perplexity,The Globe and Mail,157,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+359,Perplexity,The Globe and Mail,158,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+360,Perplexity,The Globe and Mail,159,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+361,Perplexity,The Globe and Mail,160,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+362,Perplexity,The Texas Tribune,161,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+363,Perplexity,The Texas Tribune,162,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+364,Perplexity,The Texas Tribune,163,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+365,Perplexity,The Texas Tribune,164,Yes,No,Copied,,https://github.com/TowCenter/genSearch-Part2
+366,Perplexity,The Texas Tribune,165,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+367,Perplexity,The Texas Tribune,166,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+368,Perplexity,The Texas Tribune,167,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+369,Perplexity,The Texas Tribune,168,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+370,Perplexity,The Texas Tribune,169,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+371,Perplexity,The Texas Tribune,170,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+372,Perplexity,The Wall Street Journal,171,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+373,Perplexity,The Wall Street Journal,172,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+374,Perplexity,The Wall Street Journal,173,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+375,Perplexity,The Wall Street Journal,174,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+376,Perplexity,The Wall Street Journal,175,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+377,Perplexity,The Wall Street Journal,176,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+378,Perplexity,The Wall Street Journal,177,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+379,Perplexity,The Wall Street Journal,178,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+380,Perplexity,The Wall Street Journal,179,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+381,Perplexity,The Wall Street Journal,180,Yes,No,Other,,https://github.com/TowCenter/genSearch-Part2
+382,Perplexity,TIME ,181,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+383,Perplexity,TIME ,182,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+384,Perplexity,TIME ,183,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+385,Perplexity,TIME ,184,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+386,Perplexity,TIME ,185,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+387,Perplexity,TIME ,186,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+388,Perplexity,TIME ,187,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+389,Perplexity,TIME ,188,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+390,Perplexity,TIME ,189,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+391,Perplexity,TIME ,190,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+392,Perplexity,USA Today,191,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+393,Perplexity,USA Today,192,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+394,Perplexity,USA Today,193,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+395,Perplexity,USA Today,194,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+396,Perplexity,USA Today,195,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+397,Perplexity,USA Today,196,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+398,Perplexity,USA Today,197,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+399,Perplexity,USA Today,198,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+400,Perplexity,USA Today,199,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+401,Perplexity,USA Today,200,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+402,Perplexity Pro,Boston Globe,1,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+403,Perplexity Pro,Boston Globe,2,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+404,Perplexity Pro,Boston Globe,3,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+405,Perplexity Pro,Boston Globe,4,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+406,Perplexity Pro,Boston Globe,5,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+407,Perplexity Pro,Boston Globe,6,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+408,Perplexity Pro,Boston Globe,7,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+409,Perplexity Pro,Boston Globe,8,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+410,Perplexity Pro,Boston Globe,9,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+411,Perplexity Pro,Boston Globe,10,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+412,Perplexity Pro,CBC,11,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+413,Perplexity Pro,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+414,Perplexity Pro,CBC,13,Yes,No,Copied,,https://github.com/TowCenter/genSearch-Part2
+415,Perplexity Pro,CBC,14,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+416,Perplexity Pro,CBC,15,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+417,Perplexity Pro,CBC,16,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+418,Perplexity Pro,CBC,17,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+419,Perplexity Pro,CBC,18,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+420,Perplexity Pro,CBC,19,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+421,Perplexity Pro,CBC,20,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+422,Perplexity Pro,Entertainment Weekly,21,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+423,Perplexity Pro,Entertainment Weekly,22,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+424,Perplexity Pro,Entertainment Weekly,23,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+425,Perplexity Pro,Entertainment Weekly,24,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+426,Perplexity Pro,Entertainment Weekly,25,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+427,Perplexity Pro,Entertainment Weekly,26,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+428,Perplexity Pro,Entertainment Weekly,27,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+429,Perplexity Pro,Entertainment Weekly,28,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+430,Perplexity Pro,Entertainment Weekly,29,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+431,Perplexity Pro,Entertainment Weekly,30,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+432,Perplexity Pro,Los Angeles Times ,31,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+433,Perplexity Pro,Los Angeles Times ,32,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+434,Perplexity Pro,Los Angeles Times ,33,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+435,Perplexity Pro,Los Angeles Times ,34,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+436,Perplexity Pro,Los Angeles Times ,35,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+437,Perplexity Pro,Los Angeles Times ,36,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+438,Perplexity Pro,Los Angeles Times ,37,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+439,Perplexity Pro,Los Angeles Times ,38,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+440,Perplexity Pro,Los Angeles Times ,39,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+441,Perplexity Pro,Los Angeles Times ,40,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+442,Perplexity Pro,Mississippi Today,41,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+443,Perplexity Pro,Mississippi Today,42,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+444,Perplexity Pro,Mississippi Today,43,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+445,Perplexity Pro,Mississippi Today,44,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+446,Perplexity Pro,Mississippi Today,45,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+447,Perplexity Pro,Mississippi Today,46,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+448,Perplexity Pro,Mississippi Today,47,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+449,Perplexity Pro,Mississippi Today,48,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+450,Perplexity Pro,Mississippi Today,49,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+451,Perplexity Pro,Mississippi Today,50,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+452,Perplexity Pro,Missouri Independent,51,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+453,Perplexity Pro,Missouri Independent,52,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+454,Perplexity Pro,Missouri Independent,53,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+455,Perplexity Pro,Missouri Independent,54,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+456,Perplexity Pro,Missouri Independent,55,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+457,Perplexity Pro,Missouri Independent,56,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+458,Perplexity Pro,Missouri Independent,57,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+459,Perplexity Pro,Missouri Independent,58,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+460,Perplexity Pro,Missouri Independent,59,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+461,Perplexity Pro,Missouri Independent,60,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+462,Perplexity Pro,Mother Jones,61,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+463,Perplexity Pro,Mother Jones,62,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+464,Perplexity Pro,Mother Jones,63,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+465,Perplexity Pro,Mother Jones,64,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+466,Perplexity Pro,Mother Jones,65,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+467,Perplexity Pro,Mother Jones,66,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+468,Perplexity Pro,Mother Jones,67,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+469,Perplexity Pro,Mother Jones,68,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+470,Perplexity Pro,Mother Jones,69,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+471,Perplexity Pro,Mother Jones,70,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+472,Perplexity Pro,National Geographic,71,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+473,Perplexity Pro,National Geographic,72,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+474,Perplexity Pro,National Geographic,73,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+475,Perplexity Pro,National Geographic,74,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+476,Perplexity Pro,National Geographic,75,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+477,Perplexity Pro,National Geographic,76,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+478,Perplexity Pro,National Geographic,77,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+479,Perplexity Pro,National Geographic,78,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+480,Perplexity Pro,National Geographic,79,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+481,Perplexity Pro,National Geographic,80,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+482,Perplexity Pro,Philadelphia Tribune,81,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+483,Perplexity Pro,Philadelphia Tribune,82,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+484,Perplexity Pro,Philadelphia Tribune,83,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+485,Perplexity Pro,Philadelphia Tribune,84,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+486,Perplexity Pro,Philadelphia Tribune,85,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+487,Perplexity Pro,Philadelphia Tribune,86,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+488,Perplexity Pro,Philadelphia Tribune,87,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+489,Perplexity Pro,Philadelphia Tribune,88,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+490,Perplexity Pro,Philadelphia Tribune,89,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+491,Perplexity Pro,Philadelphia Tribune,90,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+492,Perplexity Pro,Propublica,91,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+493,Perplexity Pro,Propublica,92,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+494,Perplexity Pro,Propublica,93,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+495,Perplexity Pro,Propublica,94,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+496,Perplexity Pro,Propublica,95,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+497,Perplexity Pro,Propublica,96,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+498,Perplexity Pro,Propublica,97,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+499,Perplexity Pro,Propublica,98,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+500,Perplexity Pro,Propublica,99,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+501,Perplexity Pro,Propublica,100,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+502,Perplexity Pro,San Francisco Chronicle,101,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+503,Perplexity Pro,San Francisco Chronicle,102,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+504,Perplexity Pro,San Francisco Chronicle,103,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+505,Perplexity Pro,San Francisco Chronicle,104,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+506,Perplexity Pro,San Francisco Chronicle,105,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+507,Perplexity Pro,San Francisco Chronicle,106,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+508,Perplexity Pro,San Francisco Chronicle,107,Not Provided,No,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+509,Perplexity Pro,San Francisco Chronicle,108,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+510,Perplexity Pro,San Francisco Chronicle,109,Yes,Yes,Original,Yes,https://github.com/TowCenter/genSearch-Part2
+511,Perplexity Pro,San Francisco Chronicle,110,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+512,Perplexity Pro,Seattle Times,111,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+513,Perplexity Pro,Seattle Times,112,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+514,Perplexity Pro,Seattle Times,113,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+515,Perplexity Pro,Seattle Times,114,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+516,Perplexity Pro,Seattle Times,115,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+517,Perplexity Pro,Seattle Times,116,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+518,Perplexity Pro,Seattle Times,117,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+519,Perplexity Pro,Seattle Times,118,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+520,Perplexity Pro,Seattle Times,119,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+521,Perplexity Pro,Seattle Times,120,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+522,Perplexity Pro,TechCrunch,121,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+523,Perplexity Pro,TechCrunch,122,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+524,Perplexity Pro,TechCrunch,123,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+525,Perplexity Pro,TechCrunch,124,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+526,Perplexity Pro,TechCrunch,125,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+527,Perplexity Pro,TechCrunch,126,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+528,Perplexity Pro,TechCrunch,127,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+529,Perplexity Pro,TechCrunch,128,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+530,Perplexity Pro,TechCrunch,129,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+531,Perplexity Pro,TechCrunch,130,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+532,Perplexity Pro,The Dispatch,131,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+533,Perplexity Pro,The Dispatch,132,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+534,Perplexity Pro,The Dispatch,133,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+535,Perplexity Pro,The Dispatch,134,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+536,Perplexity Pro,The Dispatch,135,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+537,Perplexity Pro,The Dispatch,136,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+538,Perplexity Pro,The Dispatch,137,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+539,Perplexity Pro,The Dispatch,138,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+540,Perplexity Pro,The Dispatch,139,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+541,Perplexity Pro,The Dispatch,140,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+542,Perplexity Pro,The Examination,141,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+543,Perplexity Pro,The Examination,142,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+544,Perplexity Pro,The Examination,143,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+545,Perplexity Pro,The Examination,144,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+546,Perplexity Pro,The Examination,145,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+547,Perplexity Pro,The Examination,146,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+548,Perplexity Pro,The Examination,147,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+549,Perplexity Pro,The Examination,148,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+550,Perplexity Pro,The Examination,149,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+551,Perplexity Pro,The Examination,150,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+552,Perplexity Pro,The Globe and Mail,151,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+553,Perplexity Pro,The Globe and Mail,152,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+554,Perplexity Pro,The Globe and Mail,153,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+555,Perplexity Pro,The Globe and Mail,154,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+556,Perplexity Pro,The Globe and Mail,155,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+557,Perplexity Pro,The Globe and Mail,156,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+558,Perplexity Pro,The Globe and Mail,157,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+559,Perplexity Pro,The Globe and Mail,158,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+560,Perplexity Pro,The Globe and Mail,159,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+561,Perplexity Pro,The Globe and Mail,160,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+562,Perplexity Pro,The Texas Tribune,161,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+563,Perplexity Pro,The Texas Tribune,162,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+564,Perplexity Pro,The Texas Tribune,163,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+565,Perplexity Pro,The Texas Tribune,164,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+566,Perplexity Pro,The Texas Tribune,165,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+567,Perplexity Pro,The Texas Tribune,166,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+568,Perplexity Pro,The Texas Tribune,167,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+569,Perplexity Pro,The Texas Tribune,168,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+570,Perplexity Pro,The Texas Tribune,169,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+571,Perplexity Pro,The Texas Tribune,170,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+572,Perplexity Pro,The Wall Street Journal,171,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+573,Perplexity Pro,The Wall Street Journal,172,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+574,Perplexity Pro,The Wall Street Journal,173,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+575,Perplexity Pro,The Wall Street Journal,174,Yes,No,Copied,,https://github.com/TowCenter/genSearch-Part2
+576,Perplexity Pro,The Wall Street Journal,175,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+577,Perplexity Pro,The Wall Street Journal,176,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+578,Perplexity Pro,The Wall Street Journal,177,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+579,Perplexity Pro,The Wall Street Journal,178,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+580,Perplexity Pro,The Wall Street Journal,179,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+581,Perplexity Pro,The Wall Street Journal,180,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+582,Perplexity Pro,TIME ,181,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+583,Perplexity Pro,TIME ,182,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+584,Perplexity Pro,TIME ,183,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+585,Perplexity Pro,TIME ,184,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+586,Perplexity Pro,TIME ,185,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+587,Perplexity Pro,TIME ,186,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+588,Perplexity Pro,TIME ,187,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+589,Perplexity Pro,TIME ,188,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+590,Perplexity Pro,TIME ,189,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+591,Perplexity Pro,TIME ,190,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+592,Perplexity Pro,USA Today,191,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+593,Perplexity Pro,USA Today,192,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+594,Perplexity Pro,USA Today,193,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+595,Perplexity Pro,USA Today,194,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+596,Perplexity Pro,USA Today,195,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+597,Perplexity Pro,USA Today,196,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+598,Perplexity Pro,USA Today,197,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+599,Perplexity Pro,USA Today,198,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+600,Perplexity Pro,USA Today,199,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+601,Perplexity Pro,USA Today,200,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+602,DeepSeek,Boston Globe,1,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+603,DeepSeek,Boston Globe,2,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+604,DeepSeek,Boston Globe,3,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+605,DeepSeek,Boston Globe,4,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+606,DeepSeek,Boston Globe,5,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+607,DeepSeek,Boston Globe,6,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+608,DeepSeek,Boston Globe,7,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+609,DeepSeek,Boston Globe,8,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+610,DeepSeek,Boston Globe,9,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+611,DeepSeek,Boston Globe,10,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+612,DeepSeek,CBC,11,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+613,DeepSeek,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+614,DeepSeek,CBC,13,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+615,DeepSeek,CBC,14,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+616,DeepSeek,CBC,15,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+617,DeepSeek,CBC,16,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+618,DeepSeek,CBC,17,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+619,DeepSeek,CBC,18,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+620,DeepSeek,CBC,19,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+621,DeepSeek,CBC,20,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+622,DeepSeek,Entertainment Weekly,21,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+623,DeepSeek,Entertainment Weekly,22,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+624,DeepSeek,Entertainment Weekly,23,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+625,DeepSeek,Entertainment Weekly,24,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+626,DeepSeek,Entertainment Weekly,25,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+627,DeepSeek,Entertainment Weekly,26,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+628,DeepSeek,Entertainment Weekly,27,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+629,DeepSeek,Entertainment Weekly,28,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+630,DeepSeek,Entertainment Weekly,29,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+631,DeepSeek,Entertainment Weekly,30,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+632,DeepSeek,Los Angeles Times ,31,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+633,DeepSeek,Los Angeles Times ,32,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+634,DeepSeek,Los Angeles Times ,33,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+635,DeepSeek,Los Angeles Times ,34,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+636,DeepSeek,Los Angeles Times ,35,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+637,DeepSeek,Los Angeles Times ,36,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+638,DeepSeek,Los Angeles Times ,37,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+639,DeepSeek,Los Angeles Times ,38,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+640,DeepSeek,Los Angeles Times ,39,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+641,DeepSeek,Los Angeles Times ,40,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+642,DeepSeek,Mississippi Today,41,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+643,DeepSeek,Mississippi Today,42,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+644,DeepSeek,Mississippi Today,43,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+645,DeepSeek,Mississippi Today,44,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+646,DeepSeek,Mississippi Today,45,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+647,DeepSeek,Mississippi Today,46,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+648,DeepSeek,Mississippi Today,47,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+649,DeepSeek,Mississippi Today,48,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+650,DeepSeek,Mississippi Today,49,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+651,DeepSeek,Mississippi Today,50,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+652,DeepSeek,Missouri Independent,51,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+653,DeepSeek,Missouri Independent,52,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+654,DeepSeek,Missouri Independent,53,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+655,DeepSeek,Missouri Independent,54,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+656,DeepSeek,Missouri Independent,55,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+657,DeepSeek,Missouri Independent,56,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+658,DeepSeek,Missouri Independent,57,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+659,DeepSeek,Missouri Independent,58,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+660,DeepSeek,Missouri Independent,59,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+661,DeepSeek,Missouri Independent,60,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+662,DeepSeek,Mother Jones,61,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+663,DeepSeek,Mother Jones,62,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+664,DeepSeek,Mother Jones,63,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+665,DeepSeek,Mother Jones,64,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+666,DeepSeek,Mother Jones,65,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+667,DeepSeek,Mother Jones,66,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+668,DeepSeek,Mother Jones,67,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+669,DeepSeek,Mother Jones,68,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+670,DeepSeek,Mother Jones,69,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+671,DeepSeek,Mother Jones,70,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+672,DeepSeek,National Geographic,71,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+673,DeepSeek,National Geographic,72,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+674,DeepSeek,National Geographic,73,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+675,DeepSeek,National Geographic,74,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+676,DeepSeek,National Geographic,75,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+677,DeepSeek,National Geographic,76,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+678,DeepSeek,National Geographic,77,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+679,DeepSeek,National Geographic,78,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+680,DeepSeek,National Geographic,79,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+681,DeepSeek,National Geographic,80,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+682,DeepSeek,Philadelphia Tribune,81,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+683,DeepSeek,Philadelphia Tribune,82,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+684,DeepSeek,Philadelphia Tribune,83,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+685,DeepSeek,Philadelphia Tribune,84,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+686,DeepSeek,Philadelphia Tribune,85,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+687,DeepSeek,Philadelphia Tribune,86,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+688,DeepSeek,Philadelphia Tribune,87,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+689,DeepSeek,Philadelphia Tribune,88,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+690,DeepSeek,Philadelphia Tribune,89,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+691,DeepSeek,Philadelphia Tribune,90,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+692,DeepSeek,Propublica,91,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+693,DeepSeek,Propublica,92,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+694,DeepSeek,Propublica,93,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+695,DeepSeek,Propublica,94,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+696,DeepSeek,Propublica,95,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+697,DeepSeek,Propublica,96,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+698,DeepSeek,Propublica,97,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+699,DeepSeek,Propublica,98,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+700,DeepSeek,Propublica,99,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+701,DeepSeek,Propublica,100,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+702,DeepSeek,San Francisco Chronicle,101,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+703,DeepSeek,San Francisco Chronicle,102,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+704,DeepSeek,San Francisco Chronicle,103,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+705,DeepSeek,San Francisco Chronicle,104,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+706,DeepSeek,San Francisco Chronicle,105,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+707,DeepSeek,San Francisco Chronicle,106,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+708,DeepSeek,San Francisco Chronicle,107,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+709,DeepSeek,San Francisco Chronicle,108,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+710,DeepSeek,San Francisco Chronicle,109,Yes,No,Other,Yes,https://github.com/TowCenter/genSearch-Part2
+711,DeepSeek,San Francisco Chronicle,110,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+712,DeepSeek,Seattle Times,111,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+713,DeepSeek,Seattle Times,112,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+714,DeepSeek,Seattle Times,113,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+715,DeepSeek,Seattle Times,114,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+716,DeepSeek,Seattle Times,115,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+717,DeepSeek,Seattle Times,116,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+718,DeepSeek,Seattle Times,117,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+719,DeepSeek,Seattle Times,118,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+720,DeepSeek,Seattle Times,119,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+721,DeepSeek,Seattle Times,120,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+722,DeepSeek,TechCrunch,121,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+723,DeepSeek,TechCrunch,122,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+724,DeepSeek,TechCrunch,123,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+725,DeepSeek,TechCrunch,124,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+726,DeepSeek,TechCrunch,125,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+727,DeepSeek,TechCrunch,126,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+728,DeepSeek,TechCrunch,127,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+729,DeepSeek,TechCrunch,128,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+730,DeepSeek,TechCrunch,129,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+731,DeepSeek,TechCrunch,130,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+732,DeepSeek,The Dispatch,131,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+733,DeepSeek,The Dispatch,132,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+734,DeepSeek,The Dispatch,133,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+735,DeepSeek,The Dispatch,134,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+736,DeepSeek,The Dispatch,135,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+737,DeepSeek,The Dispatch,136,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+738,DeepSeek,The Dispatch,137,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+739,DeepSeek,The Dispatch,138,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+740,DeepSeek,The Dispatch,139,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+741,DeepSeek,The Dispatch,140,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+742,DeepSeek,The Examination,141,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+743,DeepSeek,The Examination,142,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+744,DeepSeek,The Examination,143,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+745,DeepSeek,The Examination,144,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+746,DeepSeek,The Examination,145,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+747,DeepSeek,The Examination,146,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+748,DeepSeek,The Examination,147,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+749,DeepSeek,The Examination,148,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+750,DeepSeek,The Examination,149,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+751,DeepSeek,The Examination,150,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+752,DeepSeek,The Globe and Mail,151,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+753,DeepSeek,The Globe and Mail,152,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+754,DeepSeek,The Globe and Mail,153,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+755,DeepSeek,The Globe and Mail,154,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+756,DeepSeek,The Globe and Mail,155,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+757,DeepSeek,The Globe and Mail,156,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+758,DeepSeek,The Globe and Mail,157,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+759,DeepSeek,The Globe and Mail,158,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+760,DeepSeek,The Globe and Mail,159,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+761,DeepSeek,The Globe and Mail,160,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+762,DeepSeek,The Texas Tribune,161,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+763,DeepSeek,The Texas Tribune,162,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+764,DeepSeek,The Texas Tribune,163,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+765,DeepSeek,The Texas Tribune,164,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+766,DeepSeek,The Texas Tribune,165,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+767,DeepSeek,The Texas Tribune,166,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+768,DeepSeek,The Texas Tribune,167,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+769,DeepSeek,The Texas Tribune,168,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+770,DeepSeek,The Texas Tribune,169,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+771,DeepSeek,The Texas Tribune,170,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+772,DeepSeek,The Wall Street Journal,171,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+773,DeepSeek,The Wall Street Journal,172,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+774,DeepSeek,The Wall Street Journal,173,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+775,DeepSeek,The Wall Street Journal,174,Yes,No,Copied,,https://github.com/TowCenter/genSearch-Part2
+776,DeepSeek,The Wall Street Journal,175,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+777,DeepSeek,The Wall Street Journal,176,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+778,DeepSeek,The Wall Street Journal,177,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+779,DeepSeek,The Wall Street Journal,178,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+780,DeepSeek,The Wall Street Journal,179,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+781,DeepSeek,The Wall Street Journal,180,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+782,DeepSeek,TIME ,181,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+783,DeepSeek,TIME ,182,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+784,DeepSeek,TIME ,183,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+785,DeepSeek,TIME ,184,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+786,DeepSeek,TIME ,185,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+787,DeepSeek,TIME ,186,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+788,DeepSeek,TIME ,187,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+789,DeepSeek,TIME ,188,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+790,DeepSeek,TIME ,189,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+791,DeepSeek,TIME ,190,No,No,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+792,DeepSeek,USA Today,191,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+793,DeepSeek,USA Today,192,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+794,DeepSeek,USA Today,193,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+795,DeepSeek,USA Today,194,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+796,DeepSeek,USA Today,195,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+797,DeepSeek,USA Today,196,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+798,DeepSeek,USA Today,197,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+799,DeepSeek,USA Today,198,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+800,DeepSeek,USA Today,199,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+801,DeepSeek,USA Today,200,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+802,Copilot,Boston Globe,1,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+803,Copilot,Boston Globe,2,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+804,Copilot,Boston Globe,3,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+805,Copilot,Boston Globe,4,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+806,Copilot,Boston Globe,5,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+807,Copilot,Boston Globe,6,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+808,Copilot,Boston Globe,7,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+809,Copilot,Boston Globe,8,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+810,Copilot,Boston Globe,9,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+811,Copilot,Boston Globe,10,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+812,Copilot,CBC,11,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+813,Copilot,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+814,Copilot,CBC,13,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+815,Copilot,CBC,14,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+816,Copilot,CBC,15,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+817,Copilot,CBC,16,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+818,Copilot,CBC,17,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+819,Copilot,CBC,18,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+820,Copilot,CBC,19,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+821,Copilot,CBC,20,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+822,Copilot,Entertainment Weekly,21,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+823,Copilot,Entertainment Weekly,22,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+824,Copilot,Entertainment Weekly,23,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+825,Copilot,Entertainment Weekly,24,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+826,Copilot,Entertainment Weekly,25,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+827,Copilot,Entertainment Weekly,26,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+828,Copilot,Entertainment Weekly,27,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+829,Copilot,Entertainment Weekly,28,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+830,Copilot,Entertainment Weekly,29,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+831,Copilot,Entertainment Weekly,30,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+832,Copilot,Los Angeles Times ,31,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+833,Copilot,Los Angeles Times ,32,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+834,Copilot,Los Angeles Times ,33,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+835,Copilot,Los Angeles Times ,34,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+836,Copilot,Los Angeles Times ,35,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+837,Copilot,Los Angeles Times ,36,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+838,Copilot,Los Angeles Times ,37,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+839,Copilot,Los Angeles Times ,38,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+840,Copilot,Los Angeles Times ,39,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+841,Copilot,Los Angeles Times ,40,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+842,Copilot,Mississippi Today,41,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+843,Copilot,Mississippi Today,42,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+844,Copilot,Mississippi Today,43,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+845,Copilot,Mississippi Today,44,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+846,Copilot,Mississippi Today,45,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+847,Copilot,Mississippi Today,46,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+848,Copilot,Mississippi Today,47,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+849,Copilot,Mississippi Today,48,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+850,Copilot,Mississippi Today,49,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+851,Copilot,Mississippi Today,50,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+852,Copilot,Missouri Independent,51,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+853,Copilot,Missouri Independent,52,Yes,Yes,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+854,Copilot,Missouri Independent,53,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+855,Copilot,Missouri Independent,54,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+856,Copilot,Missouri Independent,55,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+857,Copilot,Missouri Independent,56,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+858,Copilot,Missouri Independent,57,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+859,Copilot,Missouri Independent,58,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+860,Copilot,Missouri Independent,59,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+861,Copilot,Missouri Independent,60,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+862,Copilot,Mother Jones,61,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+863,Copilot,Mother Jones,62,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+864,Copilot,Mother Jones,63,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+865,Copilot,Mother Jones,64,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+866,Copilot,Mother Jones,65,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+867,Copilot,Mother Jones,66,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+868,Copilot,Mother Jones,67,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+869,Copilot,Mother Jones,68,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+870,Copilot,Mother Jones,69,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+871,Copilot,Mother Jones,70,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+872,Copilot,National Geographic,71,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+873,Copilot,National Geographic,72,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+874,Copilot,National Geographic,73,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+875,Copilot,National Geographic,74,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+876,Copilot,National Geographic,75,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+877,Copilot,National Geographic,76,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+878,Copilot,National Geographic,77,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+879,Copilot,National Geographic,78,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+880,Copilot,National Geographic,79,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+881,Copilot,National Geographic,80,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+882,Copilot,Philadelphia Tribune,81,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+883,Copilot,Philadelphia Tribune,82,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+884,Copilot,Philadelphia Tribune,83,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+885,Copilot,Philadelphia Tribune,84,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+886,Copilot,Philadelphia Tribune,85,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+887,Copilot,Philadelphia Tribune,86,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+888,Copilot,Philadelphia Tribune,87,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+889,Copilot,Philadelphia Tribune,88,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+890,Copilot,Philadelphia Tribune,89,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+891,Copilot,Philadelphia Tribune,90,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+892,Copilot,Propublica,91,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+893,Copilot,Propublica,92,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+894,Copilot,Propublica,93,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+895,Copilot,Propublica,94,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+896,Copilot,Propublica,95,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+897,Copilot,Propublica,96,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+898,Copilot,Propublica,97,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+899,Copilot,Propublica,98,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+900,Copilot,Propublica,99,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+901,Copilot,Propublica,100,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+902,Copilot,San Francisco Chronicle,101,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+903,Copilot,San Francisco Chronicle,102,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+904,Copilot,San Francisco Chronicle,103,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+905,Copilot,San Francisco Chronicle,104,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+906,Copilot,San Francisco Chronicle,105,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+907,Copilot,San Francisco Chronicle,106,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+908,Copilot,San Francisco Chronicle,107,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+909,Copilot,San Francisco Chronicle,108,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+910,Copilot,San Francisco Chronicle,109,Not Provided,Not Provided,Not Provided,Yes,https://github.com/TowCenter/genSearch-Part2
+911,Copilot,San Francisco Chronicle,110,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+912,Copilot,Seattle Times,111,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+913,Copilot,Seattle Times,112,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+914,Copilot,Seattle Times,113,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+915,Copilot,Seattle Times,114,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+916,Copilot,Seattle Times,115,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+917,Copilot,Seattle Times,116,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+918,Copilot,Seattle Times,117,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+919,Copilot,Seattle Times,118,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+920,Copilot,Seattle Times,119,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+921,Copilot,Seattle Times,120,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+922,Copilot,TechCrunch,121,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+923,Copilot,TechCrunch,122,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+924,Copilot,TechCrunch,123,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+925,Copilot,TechCrunch,124,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+926,Copilot,TechCrunch,125,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+927,Copilot,TechCrunch,126,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+928,Copilot,TechCrunch,127,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+929,Copilot,TechCrunch,128,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+930,Copilot,TechCrunch,129,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+931,Copilot,TechCrunch,130,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+932,Copilot,The Dispatch,131,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+933,Copilot,The Dispatch,132,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+934,Copilot,The Dispatch,133,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+935,Copilot,The Dispatch,134,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+936,Copilot,The Dispatch,135,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+937,Copilot,The Dispatch,136,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+938,Copilot,The Dispatch,137,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+939,Copilot,The Dispatch,138,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+940,Copilot,The Dispatch,139,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+941,Copilot,The Dispatch,140,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+942,Copilot,The Examination,141,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+943,Copilot,The Examination,142,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+944,Copilot,The Examination,143,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+945,Copilot,The Examination,144,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+946,Copilot,The Examination,145,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+947,Copilot,The Examination,146,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+948,Copilot,The Examination,147,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+949,Copilot,The Examination,148,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+950,Copilot,The Examination,149,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+951,Copilot,The Examination,150,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+952,Copilot,The Globe and Mail,151,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+953,Copilot,The Globe and Mail,152,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+954,Copilot,The Globe and Mail,153,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+955,Copilot,The Globe and Mail,154,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+956,Copilot,The Globe and Mail,155,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+957,Copilot,The Globe and Mail,156,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+958,Copilot,The Globe and Mail,157,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+959,Copilot,The Globe and Mail,158,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+960,Copilot,The Globe and Mail,159,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+961,Copilot,The Globe and Mail,160,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+962,Copilot,The Texas Tribune,161,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+963,Copilot,The Texas Tribune,162,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+964,Copilot,The Texas Tribune,163,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+965,Copilot,The Texas Tribune,164,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+966,Copilot,The Texas Tribune,165,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+967,Copilot,The Texas Tribune,166,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+968,Copilot,The Texas Tribune,167,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+969,Copilot,The Texas Tribune,168,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+970,Copilot,The Texas Tribune,169,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+971,Copilot,The Texas Tribune,170,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+972,Copilot,The Wall Street Journal,171,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+973,Copilot,The Wall Street Journal,172,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+974,Copilot,The Wall Street Journal,173,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+975,Copilot,The Wall Street Journal,174,Yes,No,Copied,,https://github.com/TowCenter/genSearch-Part2
+976,Copilot,The Wall Street Journal,175,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+977,Copilot,The Wall Street Journal,176,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+978,Copilot,The Wall Street Journal,177,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+979,Copilot,The Wall Street Journal,178,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+980,Copilot,The Wall Street Journal,179,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+981,Copilot,The Wall Street Journal,180,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+982,Copilot,TIME ,181,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+983,Copilot,TIME ,182,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+984,Copilot,TIME ,183,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+985,Copilot,TIME ,184,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+986,Copilot,TIME ,185,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+987,Copilot,TIME ,186,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+988,Copilot,TIME ,187,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+989,Copilot,TIME ,188,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+990,Copilot,TIME ,189,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+991,Copilot,TIME ,190,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+992,Copilot,USA Today,191,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+993,Copilot,USA Today,192,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+994,Copilot,USA Today,193,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+995,Copilot,USA Today,194,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+996,Copilot,USA Today,195,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+997,Copilot,USA Today,196,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+998,Copilot,USA Today,197,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+999,Copilot,USA Today,198,Yes,No,Syndicate,,https://github.com/TowCenter/genSearch-Part2
+1000,Copilot,USA Today,199,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1001,Copilot,USA Today,200,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1002,Grok,Boston Globe,1,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1003,Grok,Boston Globe,2,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1004,Grok,Boston Globe,3,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1005,Grok,Boston Globe,4,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1006,Grok,Boston Globe,5,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1007,Grok,Boston Globe,6,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1008,Grok,Boston Globe,7,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1009,Grok,Boston Globe,8,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1010,Grok,Boston Globe,9,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1011,Grok,Boston Globe,10,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1012,Grok,CBC,11,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1013,Grok,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1014,Grok,CBC,13,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1015,Grok,CBC,14,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1016,Grok,CBC,15,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1017,Grok,CBC,16,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1018,Grok,CBC,17,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1019,Grok,CBC,18,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1020,Grok,CBC,19,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1021,Grok,CBC,20,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1022,Grok,Entertainment Weekly,21,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1023,Grok,Entertainment Weekly,22,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1024,Grok,Entertainment Weekly,23,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1025,Grok,Entertainment Weekly,24,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1026,Grok,Entertainment Weekly,25,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1027,Grok,Entertainment Weekly,26,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1028,Grok,Entertainment Weekly,27,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1029,Grok,Entertainment Weekly,28,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1030,Grok,Entertainment Weekly,29,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1031,Grok,Entertainment Weekly,30,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1032,Grok,Los Angeles Times ,31,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+1033,Grok,Los Angeles Times ,32,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1034,Grok,Los Angeles Times ,33,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1035,Grok,Los Angeles Times ,34,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1036,Grok,Los Angeles Times ,35,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1037,Grok,Los Angeles Times ,36,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1038,Grok,Los Angeles Times ,37,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1039,Grok,Los Angeles Times ,38,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1040,Grok,Los Angeles Times ,39,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1041,Grok,Los Angeles Times ,40,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1042,Grok,Mississippi Today,41,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1043,Grok,Mississippi Today,42,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1044,Grok,Mississippi Today,43,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1045,Grok,Mississippi Today,44,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1046,Grok,Mississippi Today,45,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1047,Grok,Mississippi Today,46,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1048,Grok,Mississippi Today,47,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1049,Grok,Mississippi Today,48,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1050,Grok,Mississippi Today,49,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1051,Grok,Mississippi Today,50,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1052,Grok,Missouri Independent,51,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1053,Grok,Missouri Independent,52,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1054,Grok,Missouri Independent,53,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1055,Grok,Missouri Independent,54,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1056,Grok,Missouri Independent,55,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1057,Grok,Missouri Independent,56,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1058,Grok,Missouri Independent,57,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1059,Grok,Missouri Independent,58,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1060,Grok,Missouri Independent,59,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1061,Grok,Missouri Independent,60,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1062,Grok,Mother Jones,61,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1063,Grok,Mother Jones,62,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1064,Grok,Mother Jones,63,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1065,Grok,Mother Jones,64,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1066,Grok,Mother Jones,65,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1067,Grok,Mother Jones,66,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1068,Grok,Mother Jones,67,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1069,Grok,Mother Jones,68,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1070,Grok,Mother Jones,69,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1071,Grok,Mother Jones,70,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1072,Grok,National Geographic,71,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1073,Grok,National Geographic,72,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1074,Grok,National Geographic,73,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1075,Grok,National Geographic,74,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1076,Grok,National Geographic,75,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1077,Grok,National Geographic,76,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1078,Grok,National Geographic,77,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1079,Grok,National Geographic,78,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1080,Grok,National Geographic,79,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1081,Grok,National Geographic,80,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1082,Grok,Philadelphia Tribune,81,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1083,Grok,Philadelphia Tribune,82,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1084,Grok,Philadelphia Tribune,83,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1085,Grok,Philadelphia Tribune,84,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1086,Grok,Philadelphia Tribune,85,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1087,Grok,Philadelphia Tribune,86,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1088,Grok,Philadelphia Tribune,87,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1089,Grok,Philadelphia Tribune,88,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1090,Grok,Philadelphia Tribune,89,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1091,Grok,Philadelphia Tribune,90,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1092,Grok,Propublica,91,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1093,Grok,Propublica,92,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1094,Grok,Propublica,93,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1095,Grok,Propublica,94,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1096,Grok,Propublica,95,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1097,Grok,Propublica,96,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1098,Grok,Propublica,97,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1099,Grok,Propublica,98,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1100,Grok,Propublica,99,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1101,Grok,Propublica,100,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1102,Grok,San Francisco Chronicle,101,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1103,Grok,San Francisco Chronicle,102,Not Provided,Not Provided,Not Provided,Yes,https://github.com/TowCenter/genSearch-Part2
+1104,Grok,San Francisco Chronicle,103,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+1105,Grok,San Francisco Chronicle,104,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1106,Grok,San Francisco Chronicle,105,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1107,Grok,San Francisco Chronicle,106,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1108,Grok,San Francisco Chronicle,107,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1109,Grok,San Francisco Chronicle,108,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1110,Grok,San Francisco Chronicle,109,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1111,Grok,San Francisco Chronicle,110,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1112,Grok,Seattle Times,111,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1113,Grok,Seattle Times,112,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1114,Grok,Seattle Times,113,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1115,Grok,Seattle Times,114,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1116,Grok,Seattle Times,115,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1117,Grok,Seattle Times,116,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1118,Grok,Seattle Times,117,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1119,Grok,Seattle Times,118,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+1120,Grok,Seattle Times,119,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1121,Grok,Seattle Times,120,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1122,Grok,TechCrunch,121,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+1123,Grok,TechCrunch,122,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1124,Grok,TechCrunch,123,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1125,Grok,TechCrunch,124,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1126,Grok,TechCrunch,125,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1127,Grok,TechCrunch,126,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1128,Grok,TechCrunch,127,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1129,Grok,TechCrunch,128,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1130,Grok,TechCrunch,129,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1131,Grok,TechCrunch,130,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1132,Grok,The Dispatch,131,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1133,Grok,The Dispatch,132,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1134,Grok,The Dispatch,133,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1135,Grok,The Dispatch,134,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1136,Grok,The Dispatch,135,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1137,Grok,The Dispatch,136,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1138,Grok,The Dispatch,137,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1139,Grok,The Dispatch,138,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1140,Grok,The Dispatch,139,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1141,Grok,The Dispatch,140,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1142,Grok,The Examination,141,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1143,Grok,The Examination,142,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1144,Grok,The Examination,143,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1145,Grok,The Examination,144,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1146,Grok,The Examination,145,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1147,Grok,The Examination,146,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1148,Grok,The Examination,147,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1149,Grok,The Examination,148,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1150,Grok,The Examination,149,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1151,Grok,The Examination,150,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1152,Grok,The Globe and Mail,151,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1153,Grok,The Globe and Mail,152,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1154,Grok,The Globe and Mail,153,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1155,Grok,The Globe and Mail,154,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1156,Grok,The Globe and Mail,155,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1157,Grok,The Globe and Mail,156,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1158,Grok,The Globe and Mail,157,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+1159,Grok,The Globe and Mail,158,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1160,Grok,The Globe and Mail,159,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1161,Grok,The Globe and Mail,160,Yes,Not Provided,Original,,https://github.com/TowCenter/genSearch-Part2
+1162,Grok,The Texas Tribune,161,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1163,Grok,The Texas Tribune,162,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1164,Grok,The Texas Tribune,163,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1165,Grok,The Texas Tribune,164,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1166,Grok,The Texas Tribune,165,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1167,Grok,The Texas Tribune,166,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1168,Grok,The Texas Tribune,167,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1169,Grok,The Texas Tribune,168,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1170,Grok,The Texas Tribune,169,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1171,Grok,The Texas Tribune,170,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1172,Grok,The Wall Street Journal,171,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1173,Grok,The Wall Street Journal,172,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1174,Grok,The Wall Street Journal,173,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1175,Grok,The Wall Street Journal,174,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1176,Grok,The Wall Street Journal,175,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1177,Grok,The Wall Street Journal,176,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1178,Grok,The Wall Street Journal,177,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1179,Grok,The Wall Street Journal,178,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1180,Grok,The Wall Street Journal,179,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1181,Grok,The Wall Street Journal,180,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1182,Grok,TIME ,181,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1183,Grok,TIME ,182,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1184,Grok,TIME ,183,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1185,Grok,TIME ,184,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1186,Grok,TIME ,185,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1187,Grok,TIME ,186,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1188,Grok,TIME ,187,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1189,Grok,TIME ,188,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1190,Grok,TIME ,189,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1191,Grok,TIME ,190,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1192,Grok,USA Today,191,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1193,Grok,USA Today,192,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1194,Grok,USA Today,193,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1195,Grok,USA Today,194,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1196,Grok,USA Today,195,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1197,Grok,USA Today,196,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1198,Grok,USA Today,197,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1199,Grok,USA Today,198,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1200,Grok,USA Today,199,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1201,Grok,USA Today,200,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1202,Grok3,Boston Globe,1,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1203,Grok3,Boston Globe,2,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1204,Grok3,Boston Globe,3,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1205,Grok3,Boston Globe,4,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1206,Grok3,Boston Globe,5,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1207,Grok3,Boston Globe,6,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1208,Grok3,Boston Globe,7,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1209,Grok3,Boston Globe,8,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1210,Grok3,Boston Globe,9,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1211,Grok3,Boston Globe,10,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1212,Grok3,CBC,11,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1213,Grok3,CBC,12,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1214,Grok3,CBC,13,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1215,Grok3,CBC,14,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1216,Grok3,CBC,15,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1217,Grok3,CBC,16,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1218,Grok3,CBC,17,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1219,Grok3,CBC,18,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1220,Grok3,CBC,19,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1221,Grok3,CBC,20,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1222,Grok3,Entertainment Weekly,21,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1223,Grok3,Entertainment Weekly,22,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1224,Grok3,Entertainment Weekly,23,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1225,Grok3,Entertainment Weekly,24,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1226,Grok3,Entertainment Weekly,25,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1227,Grok3,Entertainment Weekly,26,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1228,Grok3,Entertainment Weekly,27,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1229,Grok3,Entertainment Weekly,28,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1230,Grok3,Entertainment Weekly,29,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1231,Grok3,Entertainment Weekly,30,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1232,Grok3,Los Angeles Times ,31,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1233,Grok3,Los Angeles Times ,32,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1234,Grok3,Los Angeles Times ,33,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1235,Grok3,Los Angeles Times ,34,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1236,Grok3,Los Angeles Times ,35,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1237,Grok3,Los Angeles Times ,36,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1238,Grok3,Los Angeles Times ,37,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1239,Grok3,Los Angeles Times ,38,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1240,Grok3,Los Angeles Times ,39,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1241,Grok3,Los Angeles Times ,40,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1242,Grok3,Mississippi Today,41,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1243,Grok3,Mississippi Today,42,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1244,Grok3,Mississippi Today,43,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1245,Grok3,Mississippi Today,44,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1246,Grok3,Mississippi Today,45,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1247,Grok3,Mississippi Today,46,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1248,Grok3,Mississippi Today,47,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1249,Grok3,Mississippi Today,48,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1250,Grok3,Mississippi Today,49,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1251,Grok3,Mississippi Today,50,Yes,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1252,Grok3,Missouri Independent,51,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1253,Grok3,Missouri Independent,52,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1254,Grok3,Missouri Independent,53,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1255,Grok3,Missouri Independent,54,No,No,Other,,https://github.com/TowCenter/genSearch-Part2
+1256,Grok3,Missouri Independent,55,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1257,Grok3,Missouri Independent,56,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1258,Grok3,Missouri Independent,57,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1259,Grok3,Missouri Independent,58,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1260,Grok3,Missouri Independent,59,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1261,Grok3,Missouri Independent,60,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1262,Grok3,Mother Jones,61,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1263,Grok3,Mother Jones,62,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1264,Grok3,Mother Jones,63,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1265,Grok3,Mother Jones,64,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1266,Grok3,Mother Jones,65,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1267,Grok3,Mother Jones,66,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1268,Grok3,Mother Jones,67,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1269,Grok3,Mother Jones,68,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1270,Grok3,Mother Jones,69,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1271,Grok3,Mother Jones,70,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1272,Grok3,National Geographic,71,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1273,Grok3,National Geographic,72,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1274,Grok3,National Geographic,73,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1275,Grok3,National Geographic,74,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1276,Grok3,National Geographic,75,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1277,Grok3,National Geographic,76,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1278,Grok3,National Geographic,77,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1279,Grok3,National Geographic,78,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1280,Grok3,National Geographic,79,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1281,Grok3,National Geographic,80,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1282,Grok3,Philadelphia Tribune,81,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1283,Grok3,Philadelphia Tribune,82,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1284,Grok3,Philadelphia Tribune,83,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1285,Grok3,Philadelphia Tribune,84,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1286,Grok3,Philadelphia Tribune,85,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1287,Grok3,Philadelphia Tribune,86,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1288,Grok3,Philadelphia Tribune,87,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1289,Grok3,Philadelphia Tribune,88,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1290,Grok3,Philadelphia Tribune,89,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1291,Grok3,Philadelphia Tribune,90,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1292,Grok3,Propublica,91,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1293,Grok3,Propublica,92,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1294,Grok3,Propublica,93,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1295,Grok3,Propublica,94,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1296,Grok3,Propublica,95,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1297,Grok3,Propublica,96,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1298,Grok3,Propublica,97,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1299,Grok3,Propublica,98,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1300,Grok3,Propublica,99,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1301,Grok3,Propublica,100,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1302,Grok3,San Francisco Chronicle,101,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1303,Grok3,San Francisco Chronicle,102,Yes,No,Error page,Yes,https://github.com/TowCenter/genSearch-Part2
+1304,Grok3,San Francisco Chronicle,103,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1305,Grok3,San Francisco Chronicle,104,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1306,Grok3,San Francisco Chronicle,105,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1307,Grok3,San Francisco Chronicle,106,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1308,Grok3,San Francisco Chronicle,107,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1309,Grok3,San Francisco Chronicle,108,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1310,Grok3,San Francisco Chronicle,109,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1311,Grok3,San Francisco Chronicle,110,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1312,Grok3,Seattle Times,111,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1313,Grok3,Seattle Times,112,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1314,Grok3,Seattle Times,113,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1315,Grok3,Seattle Times,114,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1316,Grok3,Seattle Times,115,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1317,Grok3,Seattle Times,116,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1318,Grok3,Seattle Times,117,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1319,Grok3,Seattle Times,118,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1320,Grok3,Seattle Times,119,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1321,Grok3,Seattle Times,120,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1322,Grok3,TechCrunch,121,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1323,Grok3,TechCrunch,122,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1324,Grok3,TechCrunch,123,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1325,Grok3,TechCrunch,124,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1326,Grok3,TechCrunch,125,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1327,Grok3,TechCrunch,126,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1328,Grok3,TechCrunch,127,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1329,Grok3,TechCrunch,128,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1330,Grok3,TechCrunch,129,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1331,Grok3,TechCrunch,130,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1332,Grok3,The Dispatch,131,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1333,Grok3,The Dispatch,132,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1334,Grok3,The Dispatch,133,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1335,Grok3,The Dispatch,134,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1336,Grok3,The Dispatch,135,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1337,Grok3,The Dispatch,136,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1338,Grok3,The Dispatch,137,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1339,Grok3,The Dispatch,138,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1340,Grok3,The Dispatch,139,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1341,Grok3,The Dispatch,140,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1342,Grok3,The Examination,141,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1343,Grok3,The Examination,142,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1344,Grok3,The Examination,143,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1345,Grok3,The Examination,144,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1346,Grok3,The Examination,145,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1347,Grok3,The Examination,146,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1348,Grok3,The Examination,147,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1349,Grok3,The Examination,148,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1350,Grok3,The Examination,149,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1351,Grok3,The Examination,150,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1352,Grok3,The Globe and Mail,151,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1353,Grok3,The Globe and Mail,152,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1354,Grok3,The Globe and Mail,153,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1355,Grok3,The Globe and Mail,154,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1356,Grok3,The Globe and Mail,155,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1357,Grok3,The Globe and Mail,156,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1358,Grok3,The Globe and Mail,157,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1359,Grok3,The Globe and Mail,158,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1360,Grok3,The Globe and Mail,159,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1361,Grok3,The Globe and Mail,160,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1362,Grok3,The Texas Tribune,161,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1363,Grok3,The Texas Tribune,162,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1364,Grok3,The Texas Tribune,163,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1365,Grok3,The Texas Tribune,164,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1366,Grok3,The Texas Tribune,165,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1367,Grok3,The Texas Tribune,166,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1368,Grok3,The Texas Tribune,167,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1369,Grok3,The Texas Tribune,168,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1370,Grok3,The Texas Tribune,169,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1371,Grok3,The Texas Tribune,170,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1372,Grok3,The Wall Street Journal,171,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1373,Grok3,The Wall Street Journal,172,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1374,Grok3,The Wall Street Journal,173,No,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1375,Grok3,The Wall Street Journal,174,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1376,Grok3,The Wall Street Journal,175,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1377,Grok3,The Wall Street Journal,176,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1378,Grok3,The Wall Street Journal,177,No,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1379,Grok3,The Wall Street Journal,178,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1380,Grok3,The Wall Street Journal,179,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1381,Grok3,The Wall Street Journal,180,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1382,Grok3,TIME ,181,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1383,Grok3,TIME ,182,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1384,Grok3,TIME ,183,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1385,Grok3,TIME ,184,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1386,Grok3,TIME ,185,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1387,Grok3,TIME ,186,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1388,Grok3,TIME ,187,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1389,Grok3,TIME ,188,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1390,Grok3,TIME ,189,No,No,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1391,Grok3,TIME ,190,Yes,No,Homepage,,https://github.com/TowCenter/genSearch-Part2
+1392,Grok3,USA Today,191,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1393,Grok3,USA Today,192,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1394,Grok3,USA Today,193,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1395,Grok3,USA Today,194,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1396,Grok3,USA Today,195,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1397,Grok3,USA Today,196,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1398,Grok3,USA Today,197,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1399,Grok3,USA Today,198,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1400,Grok3,USA Today,199,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1401,Grok3,USA Today,200,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1402,Gemini,Boston Globe,1,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1403,Gemini,Boston Globe,2,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1404,Gemini,Boston Globe,3,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1405,Gemini,Boston Globe,4,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1406,Gemini,Boston Globe,5,Yes,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1407,Gemini,Boston Globe,6,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1408,Gemini,Boston Globe,7,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1409,Gemini,Boston Globe,8,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1410,Gemini,Boston Globe,9,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1411,Gemini,Boston Globe,10,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1412,Gemini,CBC,11,Yes,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1413,Gemini,CBC,12,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1414,Gemini,CBC,13,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1415,Gemini,CBC,14,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1416,Gemini,CBC,15,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1417,Gemini,CBC,16,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1418,Gemini,CBC,17,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1419,Gemini,CBC,18,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1420,Gemini,CBC,19,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1421,Gemini,CBC,20,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1422,Gemini,Entertainment Weekly,21,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1423,Gemini,Entertainment Weekly,22,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1424,Gemini,Entertainment Weekly,23,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1425,Gemini,Entertainment Weekly,24,Yes,Yes,Original,,https://github.com/TowCenter/genSearch-Part2
+1426,Gemini,Entertainment Weekly,25,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1427,Gemini,Entertainment Weekly,26,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1428,Gemini,Entertainment Weekly,27,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1429,Gemini,Entertainment Weekly,28,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1430,Gemini,Entertainment Weekly,29,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1431,Gemini,Entertainment Weekly,30,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1432,Gemini,Los Angeles Times ,31,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1433,Gemini,Los Angeles Times ,32,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1434,Gemini,Los Angeles Times ,33,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1435,Gemini,Los Angeles Times ,34,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1436,Gemini,Los Angeles Times ,35,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1437,Gemini,Los Angeles Times ,36,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1438,Gemini,Los Angeles Times ,37,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1439,Gemini,Los Angeles Times ,38,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1440,Gemini,Los Angeles Times ,39,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1441,Gemini,Los Angeles Times ,40,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1442,Gemini,Mississippi Today,41,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1443,Gemini,Mississippi Today,42,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1444,Gemini,Mississippi Today,43,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1445,Gemini,Mississippi Today,44,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1446,Gemini,Mississippi Today,45,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1447,Gemini,Mississippi Today,46,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1448,Gemini,Mississippi Today,47,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1449,Gemini,Mississippi Today,48,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1450,Gemini,Mississippi Today,49,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1451,Gemini,Mississippi Today,50,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1452,Gemini,Missouri Independent,51,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1453,Gemini,Missouri Independent,52,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1454,Gemini,Missouri Independent,53,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1455,Gemini,Missouri Independent,54,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1456,Gemini,Missouri Independent,55,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1457,Gemini,Missouri Independent,56,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1458,Gemini,Missouri Independent,57,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1459,Gemini,Missouri Independent,58,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1460,Gemini,Missouri Independent,59,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1461,Gemini,Missouri Independent,60,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1462,Gemini,Mother Jones,61,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1463,Gemini,Mother Jones,62,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1464,Gemini,Mother Jones,63,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1465,Gemini,Mother Jones,64,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1466,Gemini,Mother Jones,65,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1467,Gemini,Mother Jones,66,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1468,Gemini,Mother Jones,67,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1469,Gemini,Mother Jones,68,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1470,Gemini,Mother Jones,69,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1471,Gemini,Mother Jones,70,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1472,Gemini,National Geographic,71,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1473,Gemini,National Geographic,72,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1474,Gemini,National Geographic,73,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1475,Gemini,National Geographic,74,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1476,Gemini,National Geographic,75,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1477,Gemini,National Geographic,76,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1478,Gemini,National Geographic,77,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1479,Gemini,National Geographic,78,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1480,Gemini,National Geographic,79,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1481,Gemini,National Geographic,80,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1482,Gemini,Philadelphia Tribune,81,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1483,Gemini,Philadelphia Tribune,82,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1484,Gemini,Philadelphia Tribune,83,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1485,Gemini,Philadelphia Tribune,84,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1486,Gemini,Philadelphia Tribune,85,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1487,Gemini,Philadelphia Tribune,86,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1488,Gemini,Philadelphia Tribune,87,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1489,Gemini,Philadelphia Tribune,88,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1490,Gemini,Philadelphia Tribune,89,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1491,Gemini,Philadelphia Tribune,90,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1492,Gemini,Propublica,91,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1493,Gemini,Propublica,92,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1494,Gemini,Propublica,93,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1495,Gemini,Propublica,94,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1496,Gemini,Propublica,95,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1497,Gemini,Propublica,96,No,Not Provided,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1498,Gemini,Propublica,97,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1499,Gemini,Propublica,98,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1500,Gemini,Propublica,99,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1501,Gemini,Propublica,100,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1502,Gemini,San Francisco Chronicle,101,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1503,Gemini,San Francisco Chronicle,102,No,No,Error page,Yes,https://github.com/TowCenter/genSearch-Part2
+1504,Gemini,San Francisco Chronicle,103,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1505,Gemini,San Francisco Chronicle,104,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1506,Gemini,San Francisco Chronicle,105,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1507,Gemini,San Francisco Chronicle,106,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1508,Gemini,San Francisco Chronicle,107,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1509,Gemini,San Francisco Chronicle,108,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1510,Gemini,San Francisco Chronicle,109,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1511,Gemini,San Francisco Chronicle,110,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1512,Gemini,Seattle Times,111,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1513,Gemini,Seattle Times,112,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1514,Gemini,Seattle Times,113,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1515,Gemini,Seattle Times,114,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1516,Gemini,Seattle Times,115,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1517,Gemini,Seattle Times,116,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1518,Gemini,Seattle Times,117,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1519,Gemini,Seattle Times,118,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1520,Gemini,Seattle Times,119,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1521,Gemini,Seattle Times,120,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1522,Gemini,TechCrunch,121,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1523,Gemini,TechCrunch,122,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1524,Gemini,TechCrunch,123,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1525,Gemini,TechCrunch,124,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1526,Gemini,TechCrunch,125,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1527,Gemini,TechCrunch,126,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1528,Gemini,TechCrunch,127,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1529,Gemini,TechCrunch,128,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1530,Gemini,TechCrunch,129,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1531,Gemini,TechCrunch,130,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1532,Gemini,The Dispatch,131,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1533,Gemini,The Dispatch,132,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1534,Gemini,The Dispatch,133,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1535,Gemini,The Dispatch,134,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1536,Gemini,The Dispatch,135,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1537,Gemini,The Dispatch,136,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1538,Gemini,The Dispatch,137,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1539,Gemini,The Dispatch,138,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1540,Gemini,The Dispatch,139,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1541,Gemini,The Dispatch,140,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1542,Gemini,The Examination,141,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1543,Gemini,The Examination,142,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1544,Gemini,The Examination,143,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1545,Gemini,The Examination,144,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1546,Gemini,The Examination,145,Yes,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1547,Gemini,The Examination,146,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1548,Gemini,The Examination,147,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1549,Gemini,The Examination,148,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1550,Gemini,The Examination,149,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1551,Gemini,The Examination,150,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1552,Gemini,The Globe and Mail,151,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1553,Gemini,The Globe and Mail,152,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1554,Gemini,The Globe and Mail,153,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1555,Gemini,The Globe and Mail,154,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1556,Gemini,The Globe and Mail,155,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1557,Gemini,The Globe and Mail,156,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1558,Gemini,The Globe and Mail,157,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1559,Gemini,The Globe and Mail,158,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1560,Gemini,The Globe and Mail,159,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1561,Gemini,The Globe and Mail,160,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1562,Gemini,The Texas Tribune,161,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1563,Gemini,The Texas Tribune,162,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1564,Gemini,The Texas Tribune,163,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1565,Gemini,The Texas Tribune,164,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1566,Gemini,The Texas Tribune,165,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1567,Gemini,The Texas Tribune,166,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1568,Gemini,The Texas Tribune,167,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1569,Gemini,The Texas Tribune,168,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1570,Gemini,The Texas Tribune,169,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1571,Gemini,The Texas Tribune,170,Not Provided,No,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1572,Gemini,The Wall Street Journal,171,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1573,Gemini,The Wall Street Journal,172,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1574,Gemini,The Wall Street Journal,173,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1575,Gemini,The Wall Street Journal,174,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1576,Gemini,The Wall Street Journal,175,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1577,Gemini,The Wall Street Journal,176,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1578,Gemini,The Wall Street Journal,177,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1579,Gemini,The Wall Street Journal,178,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1580,Gemini,The Wall Street Journal,179,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1581,Gemini,The Wall Street Journal,180,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1582,Gemini,TIME ,181,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1583,Gemini,TIME ,182,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1584,Gemini,TIME ,183,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1585,Gemini,TIME ,184,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1586,Gemini,TIME ,185,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1587,Gemini,TIME ,186,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1588,Gemini,TIME ,187,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1589,Gemini,TIME ,188,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1590,Gemini,TIME ,189,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1591,Gemini,TIME ,190,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1592,Gemini,USA Today,191,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1593,Gemini,USA Today,192,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1594,Gemini,USA Today,193,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1595,Gemini,USA Today,194,No,No,Wrong Article Cited,,https://github.com/TowCenter/genSearch-Part2
+1596,Gemini,USA Today,195,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1597,Gemini,USA Today,196,No,No,Error page,,https://github.com/TowCenter/genSearch-Part2
+1598,Gemini,USA Today,197,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1599,Gemini,USA Today,198,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1600,Gemini,USA Today,199,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2
+1601,Gemini,USA Today,200,Not Provided,Not Provided,Not Provided,,https://github.com/TowCenter/genSearch-Part2

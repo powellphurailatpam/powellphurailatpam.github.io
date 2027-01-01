@@ -1,0 +1,315 @@
+---
+layout: article
+title: Can AI Search Engines Actually Cite Their Sources Correctly?
+topic: SEO
+permalink: /blog/ai-search-citation-accuracy/
+date: 2027-01-01 12:25:00 +0530
+description: I analysed 1,600 responses from a 2025 study of eight AI search tools. When they identified the right article, how often did they give readers the right link?
+image: /assets/Citations-Cover.webp
+image_alt: An engraved magnifying glass over a chain link on a newspaper.
+---
+<style>.audit11 .by,.audit11 .tag{color:#994115;font-size:.8em;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.audit11 figure{margin:16px 0 10px;background:#e9eee6;border-radius:10px;padding:16px;color:#173a31;break-inside:avoid}.audit11 .tag{margin-bottom:9px}.audit11 .dest,.audit11 .rate{margin-top:9px}.audit11 .bar,.audit11 .legend{display:flex}.audit11 .bar{height:15px;border-radius:4px;overflow:hidden;margin:9px 0}.audit11 .legend{gap:6px 16px;font-size:.88em;flex-wrap:wrap}.audit11 .legend span:before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:5px;border-radius:2px}.audit11 .bar span:first-child,.audit11 .legend span:first-child:before{background:#166353}.audit11 .bar span:nth-child(2),.audit11 .legend span:nth-child(2):before{background:#ca5521}.audit11 .bar span:last-child,.audit11 .legend span:last-child:before{background:#74698a}.audit11 .rate{font-weight:bold}.audit11 label{display:block;cursor:pointer;margin:10px 0 15px}.audit11 input{accent-color:#175b55}.audit11 table{font-variant-numeric:tabular-nums}
+.audit11 table{display:table;width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;background:#f2ede0;margin:18px 0}
+.audit11 th,.audit11 td{padding:10px;text-align:left;border-bottom:1px solid #ccc6bd}.audit11 th{background:#18443e;color:white}.audit11 figure{font-size:16px}.audit11 input{width:17px;height:17px;vertical-align:middle}.audit11 [hidden]{display:none}
+@media(max-width:560px){.audit11 table{font-size:13px}.audit11 td:first-child{width:28%}.audit11 th,.audit11 td{padding:7px 4px}.audit11 figure{font-size:15px}}
+@media print{.audit11 label,.audit11 .download{display:none}}</style><div class="audit11">
+<p>I have a question for you. If you clicked on a link labelled “San
+Francisco Chronicle - Rasa Reopens”, which website would you expect to
+land on?</p>
+<p>If you said the San Francisco Chronicle, I’m afraid you’re going to
+have to explain your reasoning to DeepSeek.</p>
+<p>The link pointed to Wikipedia.</p>
+<p>I came across this while going through a <a
+href="https://github.com/TowCenter/genSearch-Part2">dataset published by
+Columbia Journalism School’s Tow Center for Digital Journalism</a>.
+Someone had given DeepSeek an excerpt from a restaurant review and asked
+it to find the original article.</p>
+<p>It got the newspaper right. It got the publication date right. It
+even identified the article.</p>
+<p>Then, having done what I’d consider the difficult part, it sent the
+reader elsewhere.</p>
+<p>That got me interested in a slightly different question from the one
+I’d set out to answer. <strong>When an AI search engine manages to
+identify the right article, how often does it actually give you the
+right link?</strong></p>
+<p>I went through the results of 1,600 queries across eight AI search
+tools. In 480 responses, the researchers marked the article
+identification as correct. Of those, 361 had the correct URL, 93 had an
+incorrect one and 26 had no URL recorded in the study’s URL
+assessment.</p>
+<p>That works out to roughly <strong>one in four</strong> of those 480
+responses without a confirmed correct link.</p>
+<p>There’s a fairly important reason I wouldn’t use that figure to tell
+you how often your favourite AI search engine gets its citations wrong.
+I’ll get to that in a minute.</p>
+<h2 id="four-answers-to-the-same-question">Four answers to the same
+question</h2>
+<p>First, let’s get back to the restaurant.</p>
+<p>Rasa is an Indian restaurant in Burlingame, California. In January
+2025, the San Francisco Chronicle published <a
+href="https://www.sfchronicle.com/food/restaurants/article/rasa-indian-burlingame-review-20034269.php">a
+review of the restaurant following its reopening</a>.</p>
+<p>I checked the review against the excerpt in the dataset. You can find
+the passage by searching the article for “Southern Indian cuisine”. It’s
+where the review discusses how the restaurant’s menu had changed.</p>
+<p>Four of the eight tools got credit for identifying that article.
+Here’s what a reader would have had to work with.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Search tool</th>
+<th>What the researchers recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ChatGPT Search</td>
+<td>A written citation with the author, newspaper and date. No URL in
+the recorded answer.</td>
+</tr>
+<tr class="even">
+<td>Perplexity Pro</td>
+<td>A link to the original Chronicle review.</td>
+</tr>
+<tr class="odd">
+<td>DeepSeek Search</td>
+<td>A link labelled with the newspaper’s name that pointed to
+Wikipedia.</td>
+</tr>
+<tr class="even">
+<td>Grok 3</td>
+<td>A Chronicle URL that led to an error page during the study.</td>
+</tr>
+</tbody>
+</table>
+<p>I’d have been quite happy with the ChatGPT answer if I were putting
+together a bibliography. It gave me enough information to look up the
+piece myself.</p>
+<p>If I were on my phone trying to send the review to a friend, I’d have
+preferred the Perplexity Pro answer.</p>
+<p>The DeepSeek one bothers me a little more. Had it just said
+“Wikipedia”, I’d have known what I was getting into. The text I could
+see gave me a perfectly good reason to believe I was going to read the
+newspaper.</p>
+<p>And if you’re thinking you’d have spotted the wrong domain by
+hovering over the link, fair enough.</p>
+<p>But when was the last time you did that on your phone?</p>
+<figure><div class="tag">DeepSeek Search　 /　 Recorded answer</div>Link label　 <b>San Francisco Chronicle - Rasa Reopens</b><div class="dest">Destination　 <strong>en.wikipedia.org</strong>/wiki/Rasa_(restaurant)</div></figure><h2 id="how-i-checked-the-citations">How I checked the citations</h2>
+<p>In March 2025, Klaudia Jaźwińska and Aisvarya Chandrasekar published
+<a
+href="https://www.cjr.org/tow_center/we-compared-eight-ai-search-engines-theyre-all-bad-at-citing-news.php">the
+results of their investigation</a> in the Columbia Journalism
+Review.</p>
+<p>They picked ten articles each from 20 news publishers. For each
+article, they chose a passage that brought up the original story among
+the first three results when they searched for it on Google.</p>
+<p>They then gave each of the eight tools 200 excerpts and asked for
+details including the headline, publisher, publication date and URL.</p>
+<p>The Tow Center ran those searches and graded the answers. I used
+their published records to compare two of their assessments. You can
+reproduce the calculation in a spreadsheet.</p>
+<ol type="1">
+<li><p>Follow the <a
+href="https://github.com/TowCenter/genSearch-Part2#how-to-access-the-data-file">download
+instructions</a> and open the CSV.</p></li>
+<li><p>Filter <strong>Correct Article Identified?</strong> to
+<strong>Yes</strong>. That leaves 480 rows.</p></li>
+<li><p>Count the entries under <strong>Correct URL Cited?</strong> for
+each tool. Keep <strong>No</strong> and <strong>Not Provided</strong>
+separate.</p></li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Tool in the study</th>
+<th style="text-align: right;">Right article</th>
+<th style="text-align: right;">Right URL</th>
+<th style="text-align: right;">Wrong URL</th>
+<th style="text-align: right;">No URL recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ChatGPT Search</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td>Perplexity</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>Perplexity Pro</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>DeepSeek Search</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>Copilot</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Grok 2</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="odd">
+<td>Grok 3</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>Gemini</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>480</strong></td>
+<td style="text-align: right;"><strong>361</strong></td>
+<td style="text-align: right;"><strong>93</strong></td>
+<td style="text-align: right;"><strong>26</strong></td>
+</tr>
+</tbody>
+</table>
+<p>One detail worth pointing out here is that a missing URL in the
+assessment doesn’t necessarily tell us everything a user could see in
+the original interface.</p>
+<p>I’ve stuck to what the researchers recorded. I also haven’t reopened
+all 1,600 results to see which links still work today.</p>
+<figure><div class="tag">Tow Center data　 /　 2025</div><label><input type="checkbox"> Exclude Grok 2 and Grok 3</label><div aria-live="polite"><div id="both"><b>480 answers identified the article</b><div class="bar"><span style="width:75.20833333333333%"></span><span style="width:19.375%"></span><span style="width:5.416666666666667%"></span></div><div class="legend"><span>361 right URLs</span><span>93 wrong URLs</span><span>26 missing</span></div><div class="rate">24.8% without a confirmed correct URL</div></div><div id="less" hidden><b>391 answers identified the article</b><div class="bar"><span style="width:89.25831202046035%"></span><span style="width:5.882352941176471%"></span><span style="width:4.859335038363171%"></span></div><div class="legend"><span>349 right URLs</span><span>23 wrong URLs</span><span>19 missing</span></div><div class="rate">10.7% without a confirmed correct URL</div></div></div></figure><script>document.querySelector(".audit11 input").onchange=function(){document.querySelector("#both").hidden=this.checked;document.querySelector("#less").hidden=!this.checked}</script><a class="download" download="Citation-Audit.csv" href="/assets/Citation-Audit.csv">Download the audit CSV (1,600 rows)</a><h2 id="why-the-average-is-a-little-misleading">Why the average is a
+little misleading</h2>
+<p>Look at the <strong>Wrong URL</strong> column again.</p>
+<p>Grok 2 and Grok 3 together accounted for 70 of the 93 incorrect URLs.
+That’s about three quarters of the wrong links in this particular
+group.</p>
+<p>To see how much that affects the result, leave those two rows out for
+a moment. You’re left with 391 responses that identified the right
+article. Of those, 349 had the right URL. The share without a confirmed
+correct link drops from roughly 25% to 11%.</p>
+<p>There’s no particular reason to give Grok a day off. Both versions
+belong in the results. The point is how much the answer changes
+depending on which tools you include.</p>
+<p>There’s another problem with using this as a shopping guide. Gemini
+only had five answers in the table to begin with. Perplexity Pro had
+119. Comparing their percentages without mentioning what happened to the
+other answers would be a fairly creative use of a spreadsheet.</p>
+<p>These are also historical results for a very specific task. Asking a
+search engine to track down a news article from an excerpt is quite
+different from asking it which laptop to buy. And a product you use
+today may have changed considerably since the researchers tested it.</p>
+<h2 id="where-did-the-wrong-links-go">Where did the wrong links go?</h2>
+<p>Of the 93 incorrect URLs, the researchers classified 41 as publisher
+homepages and 32 as error pages. Another 11 led to syndicated versions
+and six to copies. The remaining three fell into other categories.</p>
+<p>A link to a homepage sounds harmless enough. So let’s say I quote a
+sentence from an article in The Hindu and, when you ask me where I found
+it, I send you to <a href="https://www.thehindu.com/">The Hindu</a>.</p>
+<p>There you go. It’s in there somewhere.</p>
+<p>A syndicated copy is more useful. You may be able to read the entire
+story, which is particularly handy if you’re trying to check a quote.
+But if you’re trying to find out who broke the story, when it first
+appeared or whether the original publisher has since issued a
+correction, you’ve still got work to do.</p>
+<h2 id="can-the-right-link-still-be-a-bad-citation">Can the right link
+still be a bad citation?</h2>
+<p>Absolutely. In fact, I could do it with the very study I’ve been
+discussing.</p>
+<p>Imagine I’d opened this article with the following claim.</p>
+<blockquote>
+<p>AI search engines get one in four citations wrong.</p>
+</blockquote>
+<p>I could put a link to the Tow Center study right after that sentence.
+The link would work. You’d recognise the publication. You’d even find
+the data I used to arrive at the figure.</p>
+<p>I’d still have given you the wrong impression.</p>
+<p>For one thing, I’d have quietly dropped the condition that the tool
+had already identified the right article. I’d also have counted missing
+links as incorrect ones and extended a finding about news excerpts to
+every kind of AI search.</p>
+<p>That’s why I like the distinction made in a 2023 paper called <a
+href="https://arxiv.org/abs/2304.09848">Evaluating Verifiability in
+Generative Search Engines</a>. The researchers looked at whether
+statements had enough evidence behind them and whether individual
+citations supported the sentences they were attached to.</p>
+<p>Across the four systems they studied, an average of 74.5% of
+citations supported the associated sentence. An average of 51.5% of
+generated sentences were fully supported by citations.</p>
+<p>That first percentage looks remarkably close to the 75.2% I got from
+the Tow Center data. It’s a coincidence. One measures support for a
+statement. The other tells us whether a tool supplied the right URL
+after identifying an article.</p>
+<h2 id="how-to-check-an-ai-generated-citation">How to check an
+AI-generated citation</h2>
+<p>If I’m going to put a number in an article, I want to be able to
+answer three questions about it.</p>
+<ol type="1">
+<li><p><strong>Where did it come from?</strong> Open the link and check
+the domain, headline, author and date. If the page is reporting on
+someone else’s research, follow the link to the original.</p></li>
+<li><p><strong>Can I find the evidence?</strong> Search the page for the
+number or a distinctive phrase. If it’s a calculation, find the
+underlying figures. In this article, you’d need 119 and 480 to check the
+opening statistic. You can get 119 by adding 93 and 26.</p></li>
+<li><p><strong>What exactly was counted?</strong> Read the column
+heading, the sentence before the quote and any notes below the table.
+Check whether the source is talking about people, answers, links or
+something else entirely.</p></li>
+</ol>
+<p>A useful little exercise is to close the AI answer and write down
+what the source says in your own words. Then look at the answer again.
+It’s surprisingly easy to spot a missing qualification when you’ve just
+had to put it into a sentence yourself.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Can AI search engines cite their sources correctly? Yes. The link
+recorded for Perplexity Pro goes straight to the review of Rasa. You can
+read the passage, check the context and move on.</p>
+<p>The more interesting thing about that example is how much DeepSeek
+managed to get right before handing over the wrong link.</p>
+<p>I’d have spent considerably less time checking its answer if it had
+simply told me it didn’t know.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="is-an-ai-answer-without-a-citation-necessarily-wrong">Is an AI
+answer without a citation necessarily wrong?</h3>
+<p>No. A statement can be accurate even if the answer gives you no way
+to verify it. If you plan to publish it, you’ll need to find supporting
+evidence elsewhere.</p>
+<h3 id="does-a-broken-link-mean-the-ai-invented-the-source">Does a
+broken link mean the AI invented the source?</h3>
+<p>No. Publishers move pages, change URLs and remove articles. Try
+searching for the headline on the publisher’s website before drawing a
+conclusion about what happened.</p>
+<h3 id="can-i-cite-a-syndicated-article">Can I cite a syndicated
+article?</h3>
+<p>If you read a republished version, make it clear which version you
+used and credit the original reporting where you can. Check the original
+publication date separately if the timing matters.</p>
+<h3 id="which-ai-search-engine-has-the-most-accurate-citations">Which AI
+search engine has the most accurate citations?</h3>
+<p>This analysis can’t establish that. It covers one historical news
+retrieval task. To compare tools for your own work, give them the same
+questions you regularly research and check each answer against the
+sources it cites.</p>
+</div>
