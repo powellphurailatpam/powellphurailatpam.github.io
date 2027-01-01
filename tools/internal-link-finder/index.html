@@ -1,0 +1,26 @@
+---
+layout: powell
+section: tools
+title: Internal Link Finder
+seo_title: Free Internal Link Finder for Articles and Sitemaps
+description: Find anchor text in your draft using a sitemap or page list. Skip existing links, review suggestions and export a CSV in your browser.
+image: /tools/internal-link-finder/art.webp
+---
+<link rel="stylesheet" href="/tools/internal-link-finder/finder.css">
+<div class="link-finder"><div class=finderhero><div><small>Writing &amp; SEO</small><h1>Internal Link Finder<i>.</i></h1><p>Find phrases in your draft that could link to pages you’ve already published.</p></div><img src="/tools/internal-link-finder/art.webp" alt=""></div>
+<section class=panel><div class=grid><div><div class=row><h2><label for=draft style="font-weight:inherit">Your article</label></h2><select id=mode aria-label="Article format"><option>Markdown</option><option>HTML</option><option>Plain text</option></select></div>
+<textarea id=draft placeholder="Paste your draft here. Keep any existing links so they can be checked."></textarea>
+<p class=hint id=words>0 words</p><input aria-label="Article URL (optional)" id=source type=url placeholder="Article URL (optional)"></div>
+<div><div class=row><h2><label for=pages style="font-weight:inherit">Existing pages</label></h2><button id=upload>Import file ↑</button><input hidden type=file id=file accept=".csv,.txt,.xml,.tsv"></div>
+<textarea id=pages spellcheck=false placeholder="https://example.com/content-audit/,Content audit&#10;https://example.com/seo/,SEO toolkit"></textarea>
+<p class=hint>One URL per line, or import a CSV, TSV or XML sitemap. <a href="#format" id=help>See format</a></p>
+<div class=actions><button class=plain id=sample>Download sample CSV ↓</button><label class=hint><input type=checkbox id=single> Include single words</label></div></div></div>
+<div class="row bar"><div class=actions><button class=primary id=run>Find internal links →</button><button id=demo>Try an example</button><button class=plain id=clear>Clear</button></div><span class=hint>Your text stays in this tab. No sign-in or uploads to a server.</span></div>
+<div id=notice role=status></div></section>
+<section id=output hidden tabindex=-1><div class=row><h2 id=title></h2><div class=actions><button id=toggle>Select all</button><button id=export class=primary>Export CSV</button></div></div><p id=stats class=hint></p><details id=skips><summary>Review skipped pages</summary><div id=skiplist></div></details><p id=feedback role=status></p><textarea readonly hidden id=copybox aria-label="Copy link manually"></textarea><div id=cards></div><button hidden id=more>Show more</button></section>
+<section class=finderguide><h2>How it works</h2>
+<details id=format><summary>How do I add my pages?</summary><p>Paste a list of full URLs from one site or import a file to replace the list. For better matches, use three columns named <b>URL, Title, Keywords</b>. Separate keyword phrases with a vertical bar. Quote CSV fields that contain commas. You can paste rows directly from a spreadsheet.</p><p>Use a page sitemap with a urlset root. Download the individual XML files first if you have a sitemap index. The finder reads URL paths locally. It doesn’t visit the pages. Limit each input to 2 MB, 5,000 pages and 30,000 article words.</p></details>
+<details><summary>How does it choose anchor text?</summary><p>It looks for up to ten consecutive words shared by the article and a title, keyword phrase or URL path. It favours exact phrases and longer matches, ignoring case and common filler words at the edges. Single words are optional. Each phrase uses its first eligible occurrence. A match is a starting point. Read the sentence and check what the destination covers before linking.</p><p>Choose another matching phrase from the menu or edit the draft and run the finder again. Select the links you want, then export your plan or copy individual links.</p></details>
+<details><summary>Which links are skipped?</summary><p>Markdown and HTML preserve existing link information. The finder skips linked destinations, headings and code. Plain text loses embedded links. Add the article URL to exclude the page itself and resolve relative links. Otherwise the first valid URL sets the site and relative paths start at its root.</p><p>URLs on another host are excluded. Tracking tags, fragments and trailing slashes are ignored for comparison. Review redirects, aliases and repeated phrases manually. The finder does not check live status or update your site.</p></details>
+<details><summary>Can I use this with unpublished work?</summary><p>Yes. Matching happens in this browser. Save your CSV before closing or refreshing the tab. The CSV contains excerpts from your draft, so review it before sharing.</p></details></section></div>
+<script type="module" src="/tools/internal-link-finder/finder.js"></script>
