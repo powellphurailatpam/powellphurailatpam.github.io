@@ -15,6 +15,7 @@ layout: null
   <url><loc>https://powellphurailatpam.github.io/draftwell/onboarding/</loc></url>
   <url><loc>https://powellphurailatpam.github.io/tools/ai-adoption-cost-calculator/</loc></url>
   <url><loc>https://powellphurailatpam.github.io/tools/seo/</loc></url>
+  <url><loc>https://powellphurailatpam.github.io/tools/on-page-seo-checklist/</loc></url>
 {% for post in site.posts %}
   <url><loc>https://powellphurailatpam.github.io{{ post.url | xml_escape }}</loc></url>
 {% endfor %}
