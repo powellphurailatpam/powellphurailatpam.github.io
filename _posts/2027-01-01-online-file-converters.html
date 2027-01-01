@@ -1,0 +1,256 @@
+---
+layout: article
+title: What Happens to Your Files When You Convert Them Using an Online Tool?
+topic: Digital Privacy
+permalink: /blog/what-happens-to-files-in-online-converters/
+date: 2027-01-01 14:53:00 +0530
+description: Find out when online converters upload your files, how long they keep them and how to check a Word document for comments before you share it.
+image: /assets/Converters-Cover.webp
+image_alt: A vintage hand-cranked press rolls out a document bearing a padlock.
+---
+<style>
+.convert12{overflow-wrap:anywhere}
+.convert12 figure{margin:1.6em 0}
+.convert12 svg{display:block;width:100%;height:auto}
+.convert12 table{width:100%;display:table;border-collapse:collapse;background:#f1ecdf;font-size:16px;line-height:1.45;margin:20px 0}
+.convert12 th,.convert12 td{padding:11px;text-align:left;border-bottom:1px solid #cbc6bc;vertical-align:top}
+.convert12 th,.convert12 a.download{background:#154d46;color:white}
+.convert12 a.download{display:inline-block;padding:12px 16px;text-decoration:none;border-radius:7px;font-size:16px;font-weight:700}
+.convert12 a.download:hover{background:#8e370e}
+.convert12 code{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:560px){.convert12 table{font-size:14px}.convert12 td,.convert12 th{padding:7px 5px}.convert12 figure{margin-inline:-2vw}}
+</style>
+<div class="convert12">
+<p>You’ve updated your CV, gone through the job description a second time and filled in most of the application form. All that’s left to do is upload your CV.</p>
+<p>The website accepts PDFs. Your CV is a Word document.</p>
+<p>Now, you could open Word again and save a copy as a PDF. Or you could do what I’m sure quite a few of us have done at some point. Google “Word to PDF”, click on one of the free online converters and upload the document.</p>
+<p>Thirty seconds later, you have your PDF.</p>
+<p>But, in the process of sending your CV to one company, did you just send it to two?</p>
+<p>Well, that depends on how the website converts your file. And if you’ve ever asked a friend to go through your CV and suggest a few changes, you might want to take a second look at the Word document as well.</p>
+<h2 id="does-choosing-a-file-automatically-upload-it">Does choosing a file automatically upload it?</h2>
+<p><strong>It can, but it doesn’t have to.</strong> When you click <strong>Choose file</strong>, your browser opens a window that lets you pick something from your device. Once you’ve made your selection, the website’s code can <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_API/Using_files_from_web_applications">read the file you chose</a>. What happens next is up to the developer.</p>
+<p>Let’s say you want to convert a Word document to a PDF. The website can download the software required for the conversion to your computer and let your browser do the work. This is called <strong>local processing</strong>. Your file can stay on your computer throughout the conversion.</p>
+<p>The other option is to upload the Word document to the company’s server, have it converted there and download the PDF. This is called <strong>server-side processing</strong>.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 487 188" role="img" aria-label="A DOCX can be converted in your browser or on the provider’s server.">
+	<title>A DOCX can be converted in your browser or on the provider’s server.</title>
+	
+	<clipPath id="clip188">
+		<rect x="0" y="0" width="487" height="188"/>
+	</clipPath>
+	<g  transform="scale(1,-1) translate(0,-188)" style="clip-path: url(#clip188)">
+		<g transform="">
+			<rect x="0" y="0" width="487" height="188" rx="10" ry="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,92%,87%); fill-rule: evenodd;"/>
+			<text x="16" y="159" style="font-family: Fraunces; font-size: 19px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,318) scale(1,-1)">Where does the conversion happen?</text>
+			<text x="17" y="133" style="font-family: DM; font-weight:700; font-size: 10px;fill: rgb(8%,30%,27%); stroke:none;" transform="translate(0,266) scale(1,-1)">LOCAL PROCESSING</text>
+			<rect x="16" y="91" width="105" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<text x="36.076" y="103" style="font-family: DM; font-weight:700; font-size: 12px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,206) scale(1,-1)">Your DOCX</text>
+			<rect x="160" y="91" width="167" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,30%,27%); fill-rule: evenodd;"/>
+			<text x="204.248" y="103" style="font-family: DM; font-weight:700; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,206) scale(1,-1)">Your browser</text>
+			<rect x="366" y="91" width="105" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<text x="392.20799999999997" y="103" style="font-family: DM; font-weight:700; font-size: 12px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,206) scale(1,-1)">Your PDF</text>
+			<path d="M 126,108 L 149,108 Z" style="stroke: rgb(8%,30%,27%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="148 104, 155 108, 148 112" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,30%,27%); fill-rule: evenodd;"/>
+			<path d="M 332,108 L 355,108 Z" style="stroke: rgb(8%,30%,27%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="354 104, 361 108, 354 112" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,30%,27%); fill-rule: evenodd;"/>
+			<text x="17" y="60" style="font-family: DM; font-weight:700; font-size: 10px;fill: rgb(63%,24%,6%); stroke:none;" transform="translate(0,120) scale(1,-1)">SERVER-SIDE PROCESSING</text>
+			<rect x="16" y="18" width="105" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<text x="36.076" y="30" style="font-family: DM; font-weight:700; font-size: 12px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,60) scale(1,-1)">Your DOCX</text>
+			<rect x="160" y="18" width="167" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,24%,6%); fill-rule: evenodd;"/>
+			<text x="193.826" y="30" style="font-family: DM; font-weight:700; font-size: 12px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,60) scale(1,-1)">Provider’s server</text>
+			<rect x="366" y="18" width="105" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<text x="392.20799999999997" y="30" style="font-family: DM; font-weight:700; font-size: 12px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,60) scale(1,-1)">Your PDF</text>
+			<path d="M 126,35 L 149,35 Z" style="stroke: rgb(63%,24%,6%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="148 31, 155 35, 148 39" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,24%,6%); fill-rule: evenodd;"/>
+			<path d="M 332,35 L 355,35 Z" style="stroke: rgb(63%,24%,6%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="354 31, 361 35, 354 39" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,24%,6%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>
+</figure><p>In both cases, you might see the same little thumbnail, progress bar and green Download button. But there’s one particularly easy mistake to make here.</p>
+<p>You might assume you have until you click <strong>Convert</strong> to change your mind about sharing the file. A website can start uploading it as soon as you select it.</p>
+<p>So if you’re curious about how a converter works, give it something you’re happy to share. A sensitive document like a payslip makes for a rather expensive test file.</p>
+<h2 id="what-exactly-are-you-uploading">What exactly are you uploading?</h2>
+<p>Let’s go back to the friend who helped you with your CV.</p>
+<p>Say you’ve written that you worked on a particular project. Your friend highlights the sentence and leaves a comment asking if you’re allowed to mention the client’s name. You decide to leave the name out, change the sentence and hide the comments.</p>
+<p>As far as you’re concerned, the CV is ready.</p>
+<p>What happened to your friend’s comment though?</p>
+<p>To find out where Word stores this information, I put together a sample CV for a fictional content writer named Asha Roy. I added a single comment under the name Ravi Sen.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 487 114" role="img" aria-label="Wrote 12 guides for first-time users of our invoicing software. Ravi Sen asks Can we mention the client by name yet?">
+	<title>Wrote 12 guides for first-time users of our invoicing software. Ravi Sen asks Can we mention the client by name yet?</title>
+	
+	<clipPath id="clip114">
+		<rect x="0" y="0" width="487" height="114"/>
+	</clipPath>
+	<g  transform="scale(1,-1) translate(0,-114)" style="clip-path: url(#clip114)">
+		<g transform="">
+			<rect x="0" y="0" width="487" height="114" rx="10" ry="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,92%,87%); fill-rule: evenodd;"/>
+			<rect x="12" y="12" width="463" height="90" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<text x="24" y="80" style="font-family: DM; font-weight:700; font-size: 10px;fill: rgb(8%,30%,27%); stroke:none;" transform="translate(0,160) scale(1,-1)">SAMPLE CV    /    EXPERIENCE</text>
+			<text x="24" y="59" style="font-family: DM; font-size: 12px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,118) scale(1,-1)">Wrote 12 guides for first-time users of our invoicing software.</text>
+			<rect x="23" y="18" width="440" height="30" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,89%,81%); fill-rule: evenodd;"/>
+			<text x="31" y="29" style="font-family: DM; font-weight:700; font-size: 11px;fill: rgb(63%,24%,6%); stroke:none;" transform="translate(0,58) scale(1,-1)">Ravi Sen</text>
+			<text x="100" y="29" style="font-family: DM; font-size: 12px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,58) scale(1,-1)">Can we mention the client by name yet?</text>
+		</g>
+	</g>
+</svg>
+</figure><a class="download" download="Sample-CV.docx" href="/assets/Sample-CV.docx">Download the fictional CV ↓ &nbsp; · &nbsp; DOCX</a>
+<p>Now, if you have an unencrypted .docx file lying around, you can follow along. <strong>Make a copy of it first.</strong></p>
+<ol type="1">
+<li><p>In <a href="https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows">File Explorer</a>, go to <strong>View &gt; Show &gt; File name extensions</strong> on Windows 11.</p></li>
+<li><p>Change the extension of the copy from <code>.docx</code> to <code>.zip</code> and confirm the change.</p></li>
+<li><p>Open the ZIP file. Go into the <code>word</code> folder and look for <code>document.xml</code>. If the document contains comments, look for <code>comments.xml</code> as well.</p></li>
+</ol>
+<p>Extract the folder first if necessary. You can open these files in a text editor and use <strong>Ctrl + F</strong> to look for a sentence you recognise. If you’re wondering why renaming a Word document suddenly lets you open it as a ZIP file, a .docx file is already a collection of files packaged together.</p>
+<p>Here’s what I found when I looked inside the sample CV.</p>
+<table>
+<thead>
+<tr class="header">
+<th>File</th>
+<th>What I found</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>word/document.xml</code></td>
+<td>The sentence about writing 12 guides</td>
+</tr>
+<tr class="even">
+<td><code>word/comments.xml</code></td>
+<td>Ravi Sen’s name and his question about the client</td>
+</tr>
+<tr class="odd">
+<td><code>docProps/core.xml</code></td>
+<td>Asha Roy’s name in the author field</td>
+</tr>
+</tbody>
+</table>
+<p>I could have sent you a PDF without a single comment on it. But if I’d uploaded that Word document to a server to get the PDF, I’d have sent the converter Ravi’s question as well.</p>
+<p>I didn’t have to upload the CV anywhere to check this. You can do the entire exercise offline.</p>
+<h2 id="how-do-you-know-if-a-converter-uploads-your-files">How do you know if a converter uploads your files?</h2>
+<p>I tried two image converters in Brave. One let me pick a sample image on the website itself. The other gave me the option to paste the URL of an image. I was particularly interested in what happened between selecting an image and getting a download link.</p>
+<h3 id="1-squoosh">1. Squoosh</h3>
+<p>I opened <a href="https://squoosh.app/">Squoosh</a>, picked the sample SVG icon and left the quality slider at 75 for the first conversion. I then switched the output format to PNG.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Format</th>
+<th style="text-align: right;">Size shown in the editor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original SVG</td>
+<td style="text-align: right;">10.7 kB</td>
+</tr>
+<tr class="even">
+<td>MozJPEG at quality 75</td>
+<td style="text-align: right;">18.8 kB</td>
+</tr>
+<tr class="odd">
+<td>Browser PNG</td>
+<td style="text-align: right;">64.8 kB</td>
+</tr>
+</tbody>
+</table>
+<p>I’d managed to make an icon six times bigger with an image compression tool.</p>
+<p>In my defence, an SVG can describe a simple shape with a few instructions. A PNG has to represent the resulting grid of pixels. The instructions took up considerably less space.</p>
+<p>The more interesting detail was the address behind each download button. Both began with <code>blob:https://squoosh.app/</code>. A <a href="https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Schemes/blob">blob URL</a> gives the browser a way to refer to data it has on hand. That’s consistent with a locally generated image. A browser can also make a blob URL from data it received over the internet, so the address alone can’t settle the question.</p>
+<p><a href="https://github.com/GoogleChromeLabs/squoosh#privacy">Squoosh’s own documentation</a> fills in a useful detail. It says the image stays on your device, while Google Analytics receives information including the file sizes before and after compression.</p>
+<p>So, could someone looking at those figures tell you that my image went from 10.7 kB to 64.8 kB? Yes. Could they tell you what the icon looked like from those two numbers?</p>
+<p>Good luck with that.</p>
+<h3 id="2-ezgif">2. Ezgif</h3>
+<p>On <a href="https://ezgif.com/png-to-jpg">Ezgif’s PNG to JPG converter</a>, I had <strong>Local processing</strong> ticked. The page said the file would be processed in my browser. Just above that option was a box where I could enter the address of an image.</p>
+<p>I pasted the URL of <a href="https://www.w3.org/Icons/ActivityStatement.png">a small PNG from the W3C website</a>, loaded it and clicked <strong>Convert PNG!</strong> with the quality set to 90.</p>
+<p>The image went from 3.4 KiB to 3.88 KiB. It was still 130 pixels wide and 49 pixels high.</p>
+<p>This time, the JPEG preview pointed to an HTTPS address on <code>s1.ezgif.com</code>. The page also asked me to save the result instead of linking directly to it.</p>
+<p>Did Ezgif upload a file from my PC despite the checkbox? I hadn’t selected one. I’d given it a public URL.</p>
+<p><a href="https://ezgif.com/privacy">Ezgif describes two ways of processing files</a>. I could see where the preview pointed, but that didn’t tell me where the conversion took place or how the tool would handle a file on my PC.</p>
+<h2 id="how-to-check-if-a-converter-works-offline">How to check if a converter works offline</h2>
+<p>Open Paint, type a word of your choice and save the image as a PNG. Let’s see if you can get a JPEG of that word without an internet connection.</p>
+<ol type="1">
+<li><p>Load the converter. Enable local processing if it’s available.</p></li>
+<li><p>Disconnect from the internet. If you’d prefer to keep your other tabs online, open <a href="https://developer.chrome.com/docs/devtools/network/reference/">Chrome DevTools</a>, select <strong>Network</strong> and change <strong>No throttling</strong> to <strong>Offline</strong>.</p></li>
+<li><p>Now select the PNG you just created. This is the important bit. If you picked it earlier, the site may already have uploaded it.</p></li>
+<li><p>Convert the file, save the result and open it while you’re still offline. Check that you can actually see the contents.</p></li>
+<li><p>Reconnect or switch the Network panel back to <strong>No throttling</strong>.</p></li>
+</ol>
+<p>If you can read the word in the JPEG, the conversion worked offline. The site could still send data once you reconnect.</p>
+<p>If it fails, the site may need to download extra code. Try a harmless PNG online first, then repeat the offline test with a different one.</p>
+<h2 id="how-long-do-online-converters-keep-your-files">How long do online converters keep your files?</h2>
+<p>Suppose you upload a scan of your passport and convert it to a PDF. The service now has two files to deal with. Deleting the scan still leaves a perfectly legible copy of your passport in the PDF.</p>
+<p>That’s why I look for the words <em>input</em> and <em>output</em> in a converter’s privacy policy. Here’s what three services say about files handled on their servers.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Service</th>
+<th>What its policy says</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://convertio.co/privacy/">Convertio</a></td>
+<td>Deletes the original and temporary files immediately after conversion. The output stays for 24 hours unless you delete it sooner using the X button.</td>
+</tr>
+<tr class="even">
+<td><a href="https://cloudconvert.com/privacy">CloudConvert</a></td>
+<td>Lets you delete files manually and says it automatically deletes them within 24 hours at the latest.</td>
+</tr>
+<tr class="odd">
+<td><a href="https://ezgif.com/privacy">Ezgif</a></td>
+<td>Keeps uploaded and generated files for up to an hour after their last use.</td>
+</tr>
+</tbody>
+</table>
+<p>These are the providers’ stated policies. I couldn’t independently verify deletion from their servers.</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 487 161" role="img" aria-label="Convertio says it deletes the original immediately after conversion and the output after 24 hours unless you delete it earlier.">
+	<title>Convertio says it deletes the original immediately after conversion and the output after 24 hours unless you delete it earlier.</title>
+	
+	<clipPath id="clip161">
+		<rect x="0" y="0" width="487" height="161"/>
+	</clipPath>
+	<g  transform="scale(1,-1) translate(0,-161)" style="clip-path: url(#clip161)">
+		<g transform="">
+			<rect x="0" y="0" width="487" height="161" rx="10" ry="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,92%,87%); fill-rule: evenodd;"/>
+			<text x="16" y="134" style="font-family: Fraunces; font-size: 18px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,268) scale(1,-1)">One conversion, two deletion deadlines</text>
+			<text x="17" y="113" style="font-family: DM; font-size: 11px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,226) scale(1,-1)">Convertio’s stated policy for a successful conversion</text>
+			<rect x="15" y="66" width="457" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<rect x="15" y="66" width="5" height="34" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,30%,27%); fill-rule: evenodd;"/>
+			<text x="27" y="78" style="font-family: DM; font-weight:700; font-size: 11px;fill: rgb(8%,30%,27%); stroke:none;" transform="translate(0,156) scale(1,-1)">Original file</text>
+			<text x="135" y="78" style="font-family: DM; font-size: 11.5px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,156) scale(1,-1)">Deleted when the conversion finishes</text>
+			<rect x="15" y="21" width="457" height="34" rx="6" ry="6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,99%,97%); fill-rule: evenodd;"/>
+			<rect x="15" y="21" width="5" height="34" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(63%,24%,6%); fill-rule: evenodd;"/>
+			<text x="27" y="33" style="font-family: DM; font-weight:700; font-size: 11px;fill: rgb(63%,24%,6%); stroke:none;" transform="translate(0,66) scale(1,-1)">Converted file</text>
+			<text x="135" y="33" style="font-family: DM; font-size: 11.5px;fill: rgb(14%,15%,12%); stroke:none;" transform="translate(0,66) scale(1,-1)">Deleted after 24 hours, or sooner if you delete it</text>
+		</g>
+	</g>
+</svg>
+</figure><p>Even the starting point of that one-hour window is worth a second look. Ezgif’s <a href="https://ezgif.com/png-to-jpg">converter page</a> says an hour after upload. Its privacy policy says an hour after the last use. If you spend 20 minutes cropping, resizing and optimising the same image, those two deadlines could be 20 minutes apart.</p>
+<p>There’s also a record of the visit itself. CloudConvert, for instance, lists a 180-day retention period for basic logs that can include your IP address, browser information and the referring page. A log entry can outlive the file by months without containing a copy of it.</p>
+<p>And if you’re relying on the HTTPS in the address bar, remember <a href="https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security">what HTTPS does</a>. It protects the file on its journey to the service. The service at the other end can still receive and process it.</p>
+<h2 id="how-to-convert-a-word-document-to-pdf-without-uploading-it-to-a-converter">How to convert a Word document to PDF without uploading it to a converter</h2>
+<p>If you’re using the desktop version of Microsoft Word on Windows, you can do this from Word itself.</p>
+<ol type="1">
+<li><p>Save a separate copy of your CV. Open that copy and go to <strong>File &gt; Info &gt; Check for Issues &gt; Inspect Document</strong>.</p></li>
+<li><p>In <a href="https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks">Document Inspector</a>, check for comments, revisions and document properties. Click <strong>Inspect</strong> and go through the results before removing anything. If you still have suggested edits to review, accept or reject them individually first.</p></li>
+<li><p>Go to <strong>File &gt; Save As</strong> or <strong>Save a Copy</strong>, choose a folder on your PC and select <strong>PDF</strong> as the file type. Under <a href="https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps">Options</a>, check that <strong>Document</strong> is selected under <strong>Publish what</strong>. Selecting <strong>Document showing markup</strong> can include tracked changes in the PDF.</p></li>
+<li><p>Save the PDF and open it. Check the page breaks and click on the links to your portfolio and writing samples.</p></li>
+</ol>
+<p>I’d pay particular attention to that last bit. I’d much rather find out myself that the only thing on the second page of my CV is the word “Imphal”.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Would I use an online file converter? For an illustration I’m about to put up on this blog, absolutely. Once I publish the article, you can download the image yourself anyway.</p>
+<p>What I’d be a little more careful about is the file I start with. I might be perfectly happy publishing an article a client has approved. I doubt either of us would be quite as keen on publishing the conversation we had in the margins of the first draft.</p>
+<p>Both could be in the same Word document.</p>
+<p>So, before clicking <strong>Choose file</strong>, I’d ask myself a fairly simple question. Would I be comfortable attaching this particular file to an email and sending it to the company running the converter?</p>
+<p>As for the job application, I’d open Word again. I’ve already gone through the trouble of tailoring my CV to one company. I might as well send it to the right one.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="does-incognito-mode-keep-a-file-conversion-private">Does incognito mode keep a file conversion private?</h3>
+<p><a href="https://support.google.com/chrome/answer/95464?hl=en">Incognito mode</a> limits what your browser saves locally after you close the session. A converter can still receive files you upload, and closing the window won’t tell it to delete them.</p>
+<h3 id="does-deleting-the-download-remove-the-server-copy">Does deleting the download remove the server copy?</h3>
+<p>Deleting a file from your Downloads folder removes your local copy. If the converter offers a delete button, use it after checking that your downloaded file opens correctly. Check the policy to see which copies that button covers.</p>
+<h3 id="does-hiding-tracked-changes-remove-them-from-a-word-document">Does hiding tracked changes remove them from a Word document?</h3>
+<p>No. Selecting <strong>No Markup</strong> changes what you see. You still need to <a href="https://support.microsoft.com/en-us/word/accept-or-reject-tracked-changes-in-word">accept or reject the changes</a>. Check the comments separately, particularly if someone else has reviewed the document.</p>
+<h3 id="how-do-i-change-my-zip-file-back-into-a-word-document">How do I change my ZIP file back into a Word document?</h3>
+<p>If all you did was rename the copy, change <code>.zip</code> back to <code>.docx</code>. You can also just open the original Word document. This is precisely why we made a copy.</p>
+<h3 id="are-paid-file-converters-safer-than-free-ones">Are paid file converters safer than free ones?</h3>
+<p>Price alone tells you very little about where the work happens. A free tool can run entirely in your browser, while a paid service may need your file on its servers. Check the processing method, retention terms and deletion controls for the specific feature you plan to use.</p>
+</div>
