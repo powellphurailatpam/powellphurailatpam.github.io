@@ -31,6 +31,10 @@ description: Practical guides by Powell Phurailatpam on PC hardware, software, d
 @media(max-width:980px){.j-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}.j-bar input{width:100%}}
 @media(max-width:760px){.j-intro p{width:100%;margin:0 0 20px;padding:0;border:0}.j-lead{display:block}.j-lead img{margin-bottom:18px}.j-topics{font-size:.94rem;column-gap:18px}}
 @media(max-width:600px){.j-grid{grid-template-columns:1fr;gap:28px}.j-grid h3{font-size:1.65rem}}
+.j-countrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+#j-reset{margin:0;background:none;border:0;text-decoration:underline;color:#96330c;padding:6px 0;font:700 16px DM,Arial,sans-serif}
+.journal:has(.j-lead[hidden]) .j-bar{margin-bottom:14px}
+@media(max-width:660px){#j-count{font-size:24px}}
 </style>
 <section class="journal">
 <div class="j-intro"><h1>Blog<span>.</span></h1><p>Practical guides to PC hardware, software, digital privacy and SEO.</p></div>
@@ -47,7 +51,7 @@ description: Practical guides by Powell Phurailatpam on PC hardware, software, d
 <div class="j-topics" role="group" aria-label="Filter articles by topic"></div>
 <input type="search" placeholder="Search articles" aria-label="Search articles">
 </div>
-<h2 id="j-count" aria-live="polite">Latest articles</h2>
+<div class="j-countrow"><h2 id="j-count" aria-live="polite">Latest articles</h2><button type="button" id="j-reset" hidden>Clear filters</button></div>
 <div class="j-grid">
 {% for post in site.posts %}
   {% assign topic = post.topic | default: post.categories.first %}
@@ -72,7 +76,7 @@ description: Practical guides by Powell Phurailatpam on PC hardware, software, d
 {% endfor %}
 </div>
 <button type="button" class="btn" id="j-more" hidden>Load more</button>
-<button type="button" class="btn" id="j-reset" hidden>Clear filters</button>
+
 <script>
 (() => {
   const root = document.querySelector('.journal');
@@ -101,7 +105,9 @@ description: Practical guides by Powell Phurailatpam on PC hardware, software, d
     heading.textContent = !filtering ? 'Latest articles' : !count ? 'No matching articles' :
       count === 1 ? '1 matching article' : count + ' matching articles';
     more.hidden = count <= limit;
-    reset.hidden = count !== 0 || !filtering;
+    reset.hidden = !filtering;
+    root.querySelector('.j-lead').hidden = filtering;
+    if (bar.contains(document.activeElement) && (bar.getBoundingClientRect().top < 0 || bar.getBoundingClientRect().top > innerHeight)) bar.scrollIntoView({block:'start',behavior:'instant'});
   }
   const labels = new Set(cards.map(card => card.dataset.topic));
   for (const label of ['All','PC Hardware','Software','Digital Privacy','SEO','Web Basics',...labels]) {
