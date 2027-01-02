@@ -1,0 +1,94 @@
+---
+layout: article
+title: Why Do Websites Make It So Difficult to Cancel a Subscription?
+topic: Software
+permalink: /blog/why-is-it-so-hard-to-cancel-a-subscription/
+date: 2027-01-02 16:02:00 +0530
+description: Learn why websites make subscriptions hard to cancel, how to find out who bills you and how to check whether your next payment has actually stopped.
+image: /assets/cancellation-cover.webp
+image_alt: A brass padlock on a desk calendar marked with recurring arrows.
+---
+<style>.post .cancel18 figure{margin:1.7em 0;background:#efece1;border-radius:12px;line-height:1.5}.post .cancel18 figure h4{font:25px/1.12 Fraunces,serif;letter-spacing:-.035em}.post .cancel18 figcaption{font-size:14px;margin-top:16px}.post .cancel18 figure{padding:4%;font-size:16px}.post .cancel18 figure h4{margin:.3em 0 .8em}.post .cancel18 figure input{accent-color:#a43a0c;width:100%;margin:14px 0}.post .cancel18 figure label{display:block}.post .cancel18 figure output{float:right;font-weight:bold}.post .cancel18 .bill{display:flex;justify-content:space-between;gap:8px}.post .cancel18 .bar{background:#dad5c7;margin:4px 0 14px}.post .cancel18 .bar div{height:11px;background:#174d45}.post .cancel18 .bar .offer{background:#ab400f}.post .cancel18 .words{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 16px}.post .cancel18 .words span{background:#fffdf7;border:1px solid #aaa697;padding:10px;text-align:center;border-radius:5px;font-weight:bold}.post .cancel18 .words span:first-child{background:#174d45;color:white}.post .cancel18 .slip{padding:12px 15px;background:#fffdf7;margin:8px 0;border-left:4px solid #174d45}.post .cancel18 .slip:last-of-type{border-color:#aa400f}.post .cancel18 .slip b{display:block}.post .cancel18 li{margin:.6em 0} @media(max-width:460px){.post .cancel18 figure{font-size:14px}.post .cancel18 .words span{padding:9px 2px}}
+</style>
+<div class="cancel18"><p>I quite like the idea of a website asking me why I’m cancelling my subscription.</p>
+<p>For one, I’d like to know if selecting “It’s too expensive” gets me a discount. I’d also like to know how long I’ve been paying the more expensive rate for the privilege of being a satisfied customer.</p>
+<p>What I’m less keen on is having to work out whether I’ve actually cancelled the subscription once I’ve answered the question.</p>
+<p>There’s a fairly straightforward reason why some websites make it difficult to leave. If you give up halfway through signing up, the company loses a potential customer. But if you give up halfway through cancelling, it may well get paid again next month.</p>
+<p>But there are a few different reasons why you might struggle to stop a recurring payment. You can usually tell quite a bit about which one you’re dealing with by looking at what the website asks you to do next.</p>
+<h2 id="why-does-the-price-go-down-when-you-try-to-cancel">Why does the price go down when you try to cancel?</h2>
+<p>Say you pay ₹999 a month for a video editing tool. You’ve just finished a project and you’re unlikely to use it again for the next three months.</p>
+<p>You go to cancel and the company offers you 50% off for three months.</p>
+<p>Now, if you were planning to switch to a cheaper editor, that’s a fairly good reason to reconsider. If you’re going to spend the next three months doing absolutely no video editing, you’ve just been offered the opportunity to spend ₹1,498.50 instead of ₹0.</p>
+<figure><h4>What does 50% off actually cost?</h4><label for="months">Months you keep the plan <output id="duration" for="months">3</output></label><input id="months" type="range" min="1" max="3" value="3"><div aria-live="polite"><div class="bill">Keep paying full price<b id="cost0">₹2,997</b></div><div class="bar"><div class="full" style="width:100%"></div></div><div class="bill">Accept the offer<b id="cost1">₹1,498.50</b></div><div class="bar"><div class="offer" style="width:50%"></div></div><div class="bill">Cancel before renewal<b id="cost2">₹0</b></div><div class="bar"><div class="zero" style="width:0%"></div></div></div><figcaption>Up to three months at ₹999 a month. Assumes you can cancel before the next bill.</figcaption></figure>
+
+<p>What interests me is how the website decides which offer to show you.</p>
+<p><a target="_blank" rel="noopener" href="https://docs.stripe.com/customer-management/configure-portal">Stripe’s documentation for businesses</a> gives you a pretty good look at what’s happening on the other side of the screen.</p>
+<p>A business using its customer portal can offer a discount before you cancel. It can also set up rules based on your reason for leaving, how long you’ve subscribed or how much you’ve spent.</p>
+<p>That little survey asking you why you’re leaving can have a more immediate bearing on your subscription than the promise to use your feedback to improve the service would suggest.</p>
+<p>But you should know these are optional settings. You can’t tell from a discount alone which billing software a website uses or why you qualified for it.</p>
+<p>I’d happily sit through the offer if I could also see a button next to it that said “No thanks, cancel my subscription”.</p>
+<h2 id="when-does-a-cancellation-process-become-a-dark-pattern">When does a cancellation process become a dark pattern?</h2>
+<p>Suppose you’re about to cancel a cloud storage plan. You’ve got 80 GB of files in an account that’ll go back to a 15 GB limit.</p>
+<p>I’d be a little annoyed if the website let me go ahead without telling me <a href="/blog/what-happens-to-your-files-when-you-stop-paying-for-cloud-storage/">what happens to my files</a>. I’d probably click the link to find out.</p>
+<p>Now suppose clicking that link quietly ends the cancellation process.</p>
+<p>That last bit is remarkably close to something the Norwegian Consumer Council documented while trying to cancel Amazon Prime.</p>
+<h3 id="what-happened-when-customers-tried-to-leave-amazon-prime">What happened when customers tried to leave Amazon Prime?</h3>
+<p>In a <a target="_blank" rel="noopener" href="https://storage02.forbrukerradet.no/media/2021/01/complaint-against-amazon-prime.pdf">complaint filed in January 2021</a>, the council described a process that took customers through six pages. At one point, the options included “Keep my benefits”, “Cancel my Benefits” and “Remind me later”.</p>
+<p>Further along, customers who’d already clicked “End membership” saw warnings about the benefits they’d lose. According to the council, clicking the text to check which benefits would be affected took them out of the cancellation process.</p>
+<p>That’s the part I find more interesting than the six pages. The website had raised a perfectly reasonable question. You could undo your progress by trying to get an answer to it.</p>
+<p>In July 2022, the <a target="_blank" rel="noopener" href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_4186/IP_22_4186_EN.pdf">European Commission announced</a> that Amazon had agreed to let customers in the EU and European Economic Area cancel Prime in two clicks using a clearly visible button.</p>
+<p>Those were the circumstances of a European case. The old screens won’t tell you how many clicks it takes to cancel Prime in India today.</p>
+<h3 id="sometimes-it-comes-down-to-two-words">Sometimes it comes down to two words</h3>
+<p>India’s <a target="_blank" rel="noopener" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150286&amp;lang=2&amp;reg=48">2023 guidelines on dark patterns</a> include a category called a <strong>subscription trap</strong>. Making it easy to subscribe and then hiding the way out is one example.</p>
+<p>You can also influence someone’s decision when both buttons are right there in front of them.</p>
+<p>In June 2026, India’s <a target="_blank" rel="noopener" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268302&amp;lang=1&amp;reg=48">Central Consumer Protection Authority announced a ₹1 lakh penalty against McAfee Software India</a>. On the subscription renewal screen, customers were presented with two prominent options.</p>
+<p><strong>Renew Now</strong> or <strong>Accept Risk</strong>.</p>
+<p>This was a decision about renewing antivirus software. The authority found that the wording put pressure on customers by suggesting that declining the renewal would expose them to security threats.</p>
+<p>You might, of course, have already bought a subscription to another antivirus.</p>
+<p>I’d be quite interested to see how many people would choose the second option if it simply said “Don’t renew”.</p>
+<figure><h4>Same decision, different wording</h4><b>Labels reported by the CCPA</b><div class="words"><span>Renew Now</span><span>Accept Risk</span></div><b>Suggested alternative</b><div class="words"><span>Renew Now</span><span>Don’t renew</span></div><figcaption>Labels from the CCPA case compared with a suggested rewrite. Layout is illustrative.</figcaption></figure>
+
+<h2 id="how-much-is-it-worth-to-keep-you-subscribed">How much is it worth to keep you subscribed?</h2>
+<p>You can ask people if they’ve ever forgotten to cancel a subscription. There’s an obvious problem with that particular survey.</p>
+<p>Economists Liran Einav, Ben Klopack and Neale Mahoney took a different approach. For their 2025 paper, <a target="_blank" rel="noopener" href="https://web.stanford.edu/~leinav/pubs/AER2025.pdf">Selling Subscriptions</a>, they looked at payment records for ten popular subscription services in the US.</p>
+<p>They were particularly interested in what happened when people got a replacement payment card.</p>
+<p>Ordinarily, doing nothing lets a subscription renew. When your card details change, you may have to go back to the website and update them to keep paying.</p>
+<p>Across all ten services, the researchers saw a sharp drop in the proportion of subscribers who stayed on during the month their card was replaced.</p>
+<p>It’s tempting to count everyone who dropped out as someone who’d forgotten about a subscription. The researchers couldn’t make that distinction. Someone who remembers a subscription perfectly well might have been putting off the bother of cancelling it. Someone else might have been putting off the bother of updating their card.</p>
+<p>Either way, there’s an interesting question here for anyone who runs a subscription business. How many of your customers would still be customers next month if they had to click “Renew”?</p>
+<h2 id="how-to-cancel-a-subscription-when-you-cant-find-the-button">How to cancel a subscription when you can’t find the button</h2>
+<p>I’d start by looking for the last receipt. It can save you quite a bit of time going through the settings of an app that has no control over your subscription.</p>
+<h3 id="1-find-out-whos-billing-you">1. Find out who’s billing you</h3>
+<p>Search your inbox for the name of the service and the amount you paid. Check which company issued the receipt and which email address it went to.</p>
+<ul>
+<li><strong>Google Play:</strong> On a computer, open <a target="_blank" rel="noopener" href="https://play.google.com/store/account/subscriptions">your Play subscriptions</a> with the Google account you used to pay. Choose the subscription, select Manage and then Cancel subscription. Follow the prompts.</li>
+<li><strong>Apple:</strong> On an iPhone, open Settings, tap your name and select Subscriptions. Choose the service and tap Cancel Subscription. If the service isn’t listed, <a target="_blank" rel="noopener" href="https://support.apple.com/en-us/118428">Apple recommends checking the account on the receipt</a>.</li>
+<li><strong>The website itself:</strong> Sign in with the email address on the receipt and look under Billing, Membership or Manage plan. If the receipt came from a different provider, check that provider’s instructions.</li>
+</ul>
+<p><a target="_blank" rel="noopener" href="https://help.netflix.com/en/node/407">Netflix gives a useful example</a>. If your account doesn’t show the cancellation option, Netflix says you’ll need to cancel through your payment partner. You could spend a good half hour looking for a button that was never going to be there.</p>
+<h3 id="2-check-what-you-actually-signed-up-for">2. Check what you actually signed up for</h3>
+<p>There’s a difference between a monthly plan and an annual plan billed monthly. Your bank statement can look exactly the same in both cases.</p>
+<p>Take <a target="_blank" rel="noopener" href="https://helpx.adobe.com/in/account/individual/terms-policies-and-regulations/adobe-subscription-terms.html">Adobe’s cancellation terms</a>. For an annual plan billed monthly and purchased directly from Adobe, cancelling more than 14 days after the initial purchase can attract a fee of 50% of the remaining contract balance.</p>
+<p>With six instalments of ₹1,000 left, that could mean a ₹3,000 cancellation fee. Those are example figures. Check the amount shown for your plan before you confirm.</p>
+<p>If you’re comparing plans, the word I’d look for on the pricing page is “annual”. It can make quite a difference to the cost of using a piece of software for a month.</p>
+<h3 id="3-look-for-an-end-date">3. Look for an end date</h3>
+<p>A button labelled “Cancel” can take you to another screen. On Netflix, for instance, there’s a further step called “Finish Cancellation”.</p>
+<p>Look for a message confirming when your access ends and whether another payment is due. Save the email or take a screenshot. If the page gives you a date when billing will resume, check whether you’ve paused the subscription instead.</p>
+<figure><h4>Is another payment due?</h4><div class="slip"><b>Your access ends on 31 March.</b>Renewal is off. You can use the service until then.</div><div class="slip"><b>Your payments resume on 31 March.</b>The pause ends that day. Expect another charge.</div><figcaption>Illustrative account messages. Check the date and what happens on that date.</figcaption></figure>
+
+<p>If you’re still being charged, send the billing company the confirmation and the date and amount of the new charge. Ask it to explain the charge and request a refund if it was made in error.</p>
+<p>In India, you can also <a target="_blank" rel="noopener" href="https://consumerhelpline.gov.in/public/contact">register a grievance with the National Consumer Helpline</a> online or by calling <strong>1915</strong>.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>I don’t particularly mind a company trying to talk me out of cancelling a subscription. If the price is the reason I’m leaving and you can do something about it, by all means, let me know.</p>
+<p>What I’d like to be able to do is close the offer, put my phone down and know whether I’m going to be charged next month.</p>
+<p>Incidentally, if you’re going to ask me why I’m leaving, I’d put the survey on the page confirming that I’ve left. I’ll have a considerably better idea by then of whether I’d recommend the service to a friend.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="does-deleting-an-app-cancel-my-subscription">Does deleting an app cancel my subscription?</h3>
+<p>No. <a target="_blank" rel="noopener" href="https://support.google.com/googleplay/answer/7018481?hl=en-IN">Google Play specifically warns about this</a>. Uninstalling the app removes it from your device. You still need to cancel the subscription with whoever bills you.</p>
+<h3 id="why-can-i-still-use-a-service-after-cancelling-it">Why can I still use a service after cancelling it?</h3>
+<p>You may have already paid for the rest of the billing period. Netflix, for instance, generally lets you keep watching until that period ends. Check the end date on your confirmation.</p>
+<h3 id="is-pausing-a-subscription-the-same-as-cancelling-it">Is pausing a subscription the same as cancelling it?</h3>
+<p>No. A pause can end automatically. On Netflix’s standard one-month pause, billing resumes after the month unless you take further action. Check the restart date before accepting a pause.</p>
+<h3 id="will-i-get-a-refund-if-i-cancel-a-subscription">Will I get a refund if I cancel a subscription?</h3>
+<p>That depends on the plan, who sold it to you and when you cancel. A confirmation that your subscription won’t renew tells you what happens to the next payment. Check the refund terms separately for the payment you’ve already made.</p>
+<script>(()=>{const el=id=>document.getElementById(id),slider=el('months');function refresh(){const n=Number(slider.value);el('duration').textContent=n;el('cost0').textContent='₹'+(999*n).toLocaleString('en-IN');el('cost1').textContent='₹'+(499.5*n).toLocaleString('en-IN',{minimumFractionDigits:2})}slider.addEventListener('input',refresh);refresh()})();</script></div>
